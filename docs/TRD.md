@@ -525,7 +525,7 @@ Repetição: até 3 tentativas com intervalo nas chamadas de IA. Se a saída con
 
 `after()` roda no mesmo processo do site. Se o servidor cair no meio, a submissão é encerrada pela regra de 10 minutos (seção 7.5). Ao publicar, a hospedagem precisa aceitar funções de até 300 segundos.
 
-**Publicação (Vercel):** pasta raiz `web`, funções em São Paulo (`gru1`, em `web/vercel.json`), a mesma região do banco. As variáveis ficam só no ambiente Production, para que versões de teste não usem o banco real. O build de produção para se faltar alguma variável ou se `SITE_URL` não for `https://` (`web/next.config.ts`). Só questões `validada` aparecem no site publicado.
+**Publicação (Vercel):** pasta raiz `web`, funções em São Paulo (`gru1`, em `web/vercel.json`), a mesma região do banco. As variáveis ficam só no ambiente Production, para que versões de teste não usem o banco real. O build de produção para se faltar alguma variável ou se `SITE_URL` não for `https://` (`web/next.config.ts`). Só questões `validada` aparecem no site publicado, salvo com `MOSTRAR_PENDENTES=1`, que mostra também as `pendente`, com aviso. É só para a fase de teste: desligue e publique de novo antes de abrir para outras pessoas.
 
 ### 7.3 Servidor MCP (a fazer)
 Rota `/api/mcp` no próprio site, com autenticação Bearer.

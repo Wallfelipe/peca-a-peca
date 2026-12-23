@@ -1,10 +1,11 @@
 import "server-only";
 import { banco } from "./supabase";
 
-// Só questões validadas aparecem. No computador de desenvolvimento, as
-// pendentes também, com aviso na tela.
+// Só questões validadas aparecem. As pendentes também, com aviso na tela, no
+// computador de desenvolvimento e enquanto MOSTRAR_PENDENTES=1 (fase de teste).
 export const STATUS_VISIVEIS =
-  process.env.NODE_ENV === "development" ? ["validada", "pendente"] : ["validada"];
+  process.env.NODE_ENV === "development" || process.env.MOSTRAR_PENDENTES === "1"
+    ? ["validada", "pendente"] : ["validada"];
 
 // Nunca inclua aqui texto_espelho, peca_esperada, temas nem criterios:
 // o espelho só pode sair do servidor depois do envio.
