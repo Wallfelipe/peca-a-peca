@@ -1,0 +1,12 @@
+.env
+.env.*
+!.env.example
+dados/pdfs/*
+!dados/pdfs/.gitkeep
+.venv/
+__pycache__/
+node_modules/
+.next/
+.DS_Store
+supabase/.temp/
+supabase/.branches/

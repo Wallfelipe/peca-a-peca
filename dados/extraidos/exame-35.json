@@ -1,0 +1,431 @@
+{
+  "exame": 35,
+  "area": "constitucional",
+  "data_prova": "2022-08-28",
+  "arquivo_prova": "OAB 35 - 2022-08-28 - 1 - Prova.pdf",
+  "arquivo_espelho": "OAB 35 - 2022-08-28 - 2 - Espelho definitivo.pdf",
+  "questoes": [
+    {
+      "tipo": "peca",
+      "ordem": 0,
+      "enunciado": "O Estado Alfa, com o declarado objetivo de uniformizar a atividade e zelar pela qualidade do serviço de transporte coletivo municipal, de modo a proteger os interesses do consumidor, promulgou a Lei nº XX, que entrará em vigor dentro de 30 (trinta) dias.\nDe acordo com o Art. 1º desse diploma normativo, o serviço de transporte coletivo municipal prestado em cada Município situado no território do Estado deverá atender ao extenso rol de especificações previstas nos incisos desse preceito, que variavam desde o tamanho e o conforto dos veículos até o número mínimo de linhas e de veículos em circulação nos finais de semana. O Art. 2º dispôs sobre as normas gerais para a licitação do serviço, que poderiam ser suplementadas pelos Municípios, de modo a atender às peculiaridades locais. Por fim, o Art. 3º determinou que o Art. 1º da Lei nº XX deveria ser imediatamente aplicado aos contratos de concessão em curso, realizando-se as adaptações que se fizessem necessárias na prestação do serviço.\nO Partido Político Beta, com representação na Câmara dos Deputados e que defende fortemente o liberalismo econômico, fez severas críticas à Lei estadual nº XX, pois, ao seu ver, além de ser flagrantemente inconstitucional, a sua implementação poderia levar à ruína econômica das sociedades empresárias que se dedicam à exploração dessa atividade, que teriam seus custos potencializados e seriam obrigadas a paralisar o seu funcionamento. Com isso, o efeito seria contrário àquele preconizado pelos idealizadores da lei, pois o usuário do serviço, ao invés de ser beneficiado, seria severamente prejudicado.\nConsiderando a narrativa acima, na condição de advogado(a) do Partido Político Beta, elabore a peça processual cabível de controle concentrado de constitucionalidade, de modo que seja realizado o cotejo da Lei estadual nº XX com a Constituição da República, perante o órgão constitucional diretamente incumbido de sua guarda. (Valor: 5,00).\nObs.: a peça deve abranger todos os fundamentos de Direito que possam ser utilizados para dar respaldo à pretensão. A simples menção ou transcrição do dispositivo legal não confere pontuação.",
+      "peca_esperada": "petição inicial de ação direta de inconstitucionalidade",
+      "texto_espelho": "A peça adequada é a petição inicial de ação direta de inconstitucionalidade. A petição deve ser endereçada ao Ministro Presidente do Supremo Tribunal Federal, órgão jurisdicional competente para processar e julgar a referida ação, conforme o Art. 102, inciso I, alínea a, da CRFB/88 c/c. o Art. 1º da Lei nº 9.868/99.\nA ação deve ser proposta pelo Partido Político Beta. A legitimidade do Partido decorre do disposto no Art. 103, inciso VIII, ou no Art. 2º, inciso VIII, ambos da Lei nº 9.868/99.\nDeve ser indicado que o ato normativo foi editado com o concurso do Governador e da Assembleia Legislativa do Estado Alfa.\nDeve ser informado o teor do ato normativo estadual impugnado, mais especificamente dos Arts. 1º, 2º e 3º da Lei estadual nº XX.\nDeve ser justificado o cabimento da ADI, pois se está perante ato normativo estadual dissonante da Constituição da República, conforme previsto no Art. 102, inciso I, alínea a, da CRFB/88.\nO examinando deve informar e demonstrar, justificadamente, as normas da CRFB/88 violadas, quais sejam:\n(i) pelos Arts. 1º e 3º da Lei estadual nº XX, o Art. 30, inciso I, que confere competência aos Municípios para legislar sobre assuntos de interesse local;\n(ii) pelos Arts. 1º e 3º da Lei estadual nº XX, o Art. 30, inciso V, que confere competência aos Municípios para organizar os serviços públicos de interesse local, incluindo o de transporte coletivo;\n(iii) pelo Art. 2º da Lei estadual nº XX, o Art. 22, inciso XXVII, que confere competência privativa à União para legislar sobre normas gerais de licitações;\n(iv) os três fundamentos acima caracterizam a inconstitucionalidade formal;\n(v) pelo Art. 3º da Lei estadual nº XX, o Art. 5º, inciso XXXVI, segundo o qual a lei não prejudicará o ato jurídico perfeito;\n(vi) o fundamento acima caracteriza a inconstitucionalidade material.\nAlém dos fundamentos de mérito, também deve ser indicado o embasamento da medida cautelar a ser pleiteada, já que, além da patente inconstitucionalidade, há risco na demora, pois a aplicação da Lei estadual nº XX pode inviabilizar a continuidade das sociedades empresárias que se dedicam à exploração dessa atividade, já que os seus custos serão potencializados, o que prejudicará o usuário do serviço.\nDeve ser formulado pedido de medida cautelar, com fundamento no Art. 10 da Lei 9.868/99, com o objetivo específico de sustar a eficácia da Lei estadual nº XX.\nO pedido principal deve ser a declaração de inconstitucionalidade da Lei estadual nº XX.\nPor fim, deve haver o fechamento da petição com a individualização do advogado.",
+      "valor_maximo": 5.0,
+      "limite_linhas": 150,
+      "temas": [
+        "controle de constitucionalidade",
+        "competências federativas"
+      ],
+      "status_validacao": "pendente",
+      "nota_atualizacao": null,
+      "criterios": [
+        {
+          "ordem": 1,
+          "item": "Endereçamento",
+          "descricao": "1. A petição deve ser encaminhada ao Ministro Presidente do Supremo Tribunal Federal (0,10).",
+          "valores_permitidos": [
+            0.0,
+            0.1
+          ],
+          "valor_maximo": 0.1,
+          "fundamentos": []
+        },
+        {
+          "ordem": 2,
+          "item": "Endereçamento",
+          "descricao": "2. Autor: a ação deve ser proposta pelo Partido Político Beta (0,10).",
+          "valores_permitidos": [
+            0.0,
+            0.1
+          ],
+          "valor_maximo": 0.1,
+          "fundamentos": []
+        },
+        {
+          "ordem": 3,
+          "item": "Endereçamento",
+          "descricao": "3. Legitimidade ativa: decorre do disposto no Art. 103, inciso VIII da CRFB/88, ou no Art. 2º, inciso VIII, da Lei nº 9.868/99 (0,10).",
+          "valores_permitidos": [
+            0.0,
+            0.1
+          ],
+          "valor_maximo": 0.1,
+          "fundamentos": [
+            "Art. 103, inciso VIII, CRFB/88",
+            "Art. 2º, inciso VIII, Lei nº 9.868/99"
+          ]
+        },
+        {
+          "ordem": 4,
+          "item": "Endereçamento",
+          "descricao": "4. Deve ser indicado que o ato normativo foi editado com o concurso do Governador (0,20) e da Assembleia Legislativa do Estado Alfa (0,10).",
+          "valores_permitidos": [
+            0.0,
+            0.2,
+            0.3
+          ],
+          "valor_maximo": 0.3,
+          "fundamentos": []
+        },
+        {
+          "ordem": 5,
+          "item": "Endereçamento",
+          "descricao": "5. Ato normativo impugnado: Lei estadual nº XX (0,20).",
+          "valores_permitidos": [
+            0.0,
+            0.2
+          ],
+          "valor_maximo": 0.2,
+          "fundamentos": []
+        },
+        {
+          "ordem": 6,
+          "item": "Endereçamento",
+          "descricao": "6. Cabimento da ADI: ato normativo estadual dissonante da Constituição da República (0,20), conforme previsto no Art. 102, inciso I, alínea a, da CRFB/88 (0,10).",
+          "valores_permitidos": [
+            0.0,
+            0.2,
+            0.3
+          ],
+          "valor_maximo": 0.3,
+          "fundamentos": [
+            "Art. 102, inciso I, alínea a, CRFB/88"
+          ]
+        },
+        {
+          "ordem": 7,
+          "item": "Fundamentos de mérito",
+          "descricao": "7. O Art. 1º da Lei estadual nº XX viola o Art. 30, inciso I ou inciso V, da CRFB/88 (0,20), que confere competência aos Municípios para legislar sobre assuntos de interesse local ou para organizar e prestar os serviços públicos de interesse local, incluindo o de transporte coletivo (0,40).",
+          "valores_permitidos": [
+            0.0,
+            0.2,
+            0.4,
+            0.6
+          ],
+          "valor_maximo": 0.6,
+          "fundamentos": [
+            "Art. 30, inciso I ou inciso V, CRFB/88"
+          ]
+        },
+        {
+          "ordem": 8,
+          "item": "Fundamentos de mérito",
+          "descricao": "8. O Art. 3º da Lei estadual nº XX viola o Art. 30, inciso V, da CRFB/88 (0,20), que confere competência aos Municípios para organizar e prestar por meio de concessão os serviços públicos de interesse local, incluindo o de transporte coletivo (0,40).",
+          "valores_permitidos": [
+            0.0,
+            0.2,
+            0.4,
+            0.6
+          ],
+          "valor_maximo": 0.6,
+          "fundamentos": [
+            "Art. 30, inciso V, CRFB/88"
+          ]
+        },
+        {
+          "ordem": 9,
+          "item": "Fundamentos de mérito",
+          "descricao": "9. O Art. 2º da Lei estadual nº XX viola o Art. 22, inciso XXVII, da CRFB/88, (0,20), que confere competência privativa à União para legislar sobre normas gerais de licitações (0,40).",
+          "valores_permitidos": [
+            0.0,
+            0.2,
+            0.4,
+            0.6
+          ],
+          "valor_maximo": 0.6,
+          "fundamentos": [
+            "Art. 22, inciso XXVII, CRFB/88"
+          ]
+        },
+        {
+          "ordem": 10,
+          "item": "Fundamentos de mérito",
+          "descricao": "10. Os vícios dos Arts. 1º, 2º e 3º da Lei estadual nº XX configuram inconstitucionalidade formal (0,10).",
+          "valores_permitidos": [
+            0.0,
+            0.1
+          ],
+          "valor_maximo": 0.1,
+          "fundamentos": []
+        },
+        {
+          "ordem": 11,
+          "item": "Fundamentos de mérito",
+          "descricao": "11. O Art. 3º da Lei estadual nº XX viola o Art. 5º, inciso XXXVI, da CRFB/88, (0,20), segundo o qual a lei não prejudicará o ato jurídico perfeito (0,40).",
+          "valores_permitidos": [
+            0.0,
+            0.2,
+            0.4,
+            0.6
+          ],
+          "valor_maximo": 0.6,
+          "fundamentos": [
+            "Art. 5º, inciso XXXVI, CRFB/88"
+          ]
+        },
+        {
+          "ordem": 12,
+          "item": "Fundamentos de mérito",
+          "descricao": "12. O vício do Art. 3º da Lei estadual nº XX configura inconstitucionalidade material (0,10).",
+          "valores_permitidos": [
+            0.0,
+            0.1
+          ],
+          "valor_maximo": 0.1,
+          "fundamentos": []
+        },
+        {
+          "ordem": 13,
+          "item": "Fundamentos da cautelar",
+          "descricao": "13. A patente inconstitucionalidade demonstrada nos fundamentos de mérito (0,20).",
+          "valores_permitidos": [
+            0.0,
+            0.2
+          ],
+          "valor_maximo": 0.2,
+          "fundamentos": []
+        },
+        {
+          "ordem": 14,
+          "item": "Fundamentos da cautelar",
+          "descricao": "14. O risco na demora (0,10), pois a aplicação da Lei estadual nº XX pode inviabilizar a continuidade das sociedades empresárias que se dedicam à exploração dessa atividade (0,10), já que os seus custos serão potencializados, o que prejudicará o usuário do serviço (0,10).",
+          "valores_permitidos": [
+            0.0,
+            0.1,
+            0.2,
+            0.3
+          ],
+          "valor_maximo": 0.3,
+          "fundamentos": []
+        },
+        {
+          "ordem": 15,
+          "item": "Pedidos",
+          "descricao": "15. Pedido cautelar, embasado no Art. 10 da Lei nº 9.868/99 (0,10), com o objetivo específico de sustar a eficácia da Lei estadual nº XX (0,30).",
+          "valores_permitidos": [
+            0.0,
+            0.3,
+            0.4
+          ],
+          "valor_maximo": 0.4,
+          "fundamentos": [
+            "Art. 10, Lei nº 9.868/99"
+          ]
+        },
+        {
+          "ordem": 16,
+          "item": "Pedidos",
+          "descricao": "16. Pedido principal, visando à declaração de inconstitucionalidade da Lei estadual nº XX (0,30).",
+          "valores_permitidos": [
+            0.0,
+            0.3
+          ],
+          "valor_maximo": 0.3,
+          "fundamentos": []
+        },
+        {
+          "ordem": 17,
+          "item": "Fechamento",
+          "descricao": "17. Data..., local ..., Advogado..., OAB... (0,10)",
+          "valores_permitidos": [
+            0.0,
+            0.1
+          ],
+          "valor_maximo": 0.1,
+          "fundamentos": []
+        }
+      ]
+    },
+    {
+      "tipo": "questao",
+      "ordem": 1,
+      "enunciado": "O Governador do Estado Alfa foi intimado, pelo Tribunal de Justiça local, de acórdão proferido pelo colegiado competente, o qual, com fundamento na isonomia, confirmou sentença de primeiro grau e determinou o reajuste dos vencimentos dos servidores públicos estaduais, com base no índice federal de correção monetária utilizado, por determinação legal, para os servidores federais.\nÀ luz da narrativa acima, responda aos questionamentos a seguir.\nA) O acórdão do Tribunal de Justiça do Estado Alfa é compatível com a ordem constitucional? (Valor: 0,60)\nB) Considerando a ausência de prequestionamento de norma constitucional na instância ordinária, qual é a medida constitucional cabível para que a causa seja submetida à apreciação do Supremo Tribunal Federal? (Valor: 0,65)\nObs.: o(a) examinando(a) deve fundamentar suas respostas. A mera citação do dispositivo legal não confere pontuação.",
+      "peca_esperada": null,
+      "texto_espelho": "A) Não. Ao utilizar, para os servidores estaduais, o índice de correção monetária empregado para os servidores federais, o acórdão afrontou a vedação constitucional à vinculação de espécies remuneratórias Art. 37, inciso XIII, da CRFB/88 OU Súmula 339 ou Súmula Vinculante 37 ou Súmula 681 ou Súmula Vinculante 42 todas do STF.\nB) A medida constitucional cabível, nos termos do Art. 103-A, § 3º, da CRFB/88 ou do Art. 7º, caput, da Lei nº 11.417/06 ou do Art. 988, inciso III, do CPC, é a reclamação, pois restou violada Súmula Vinculante do STF.",
+      "valor_maximo": 1.25,
+      "limite_linhas": 30,
+      "temas": [
+        "súmula vinculante e reclamação",
+        "administração pública"
+      ],
+      "status_validacao": "pendente",
+      "nota_atualizacao": null,
+      "criterios": [
+        {
+          "ordem": 1,
+          "item": "A",
+          "descricao": "A. Não. Ao utilizar, para os servidores estaduais, o índice de correção monetária empregado para os servidores federais, o acórdão afrontou a vedação constitucional à vinculação de espécies remuneratórias (0,50), conforme Art. 37, inciso XIII, da CRFB/88 ou Súmula 339 ou Súmula Vinculante 37 ou Súmula 681 ou Súmula Vinculante 42, todas do STF (0,10).",
+          "valores_permitidos": [
+            0.0,
+            0.5,
+            0.6
+          ],
+          "valor_maximo": 0.6,
+          "fundamentos": [
+            "Art. 37, inciso XIII, CRFB/88"
+          ]
+        },
+        {
+          "ordem": 2,
+          "item": "B",
+          "descricao": "B. A medida constitucional cabível é a reclamação (0,40), por violar Súmula Vinculante (0,15), nos termos do Art. 103-A, § 3º, da CRFB/88 ou do Art. 7º, caput, da Lei nº 11.417/06 ou do Art. 988, inciso III, do CPC (0,10).",
+          "valores_permitidos": [
+            0.0,
+            0.4,
+            0.5,
+            0.55,
+            0.65
+          ],
+          "valor_maximo": 0.65,
+          "fundamentos": [
+            "Art. 103-A, § 3º, CRFB/88",
+            "Art. 7º, caput, Lei nº 11.417/06",
+            "Art. 988, inciso III, CPC"
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "questao",
+      "ordem": 2,
+      "enunciado": "Com o objetivo de estimular o crescimento econômico e aumentar a oferta de empregos, a Lei nº XX, do Município Alfa, grande metrópole brasileira, dispôs que os órgãos administrativos, ao analisarem os requerimentos de instalação de indústrias no território do Município, não devem solicitar quaisquer documentos que possam postergar a concessão da licença. Entre esses documentos, foi expressamente mencionada a análise técnica prévia da atividade que tenha potencial para causar grave degradação ambiental.\nInconformado com essa situação, o Partido Político WW, que conta com representação no Senado Federal, solicitou que seu(sua) advogado(a) respondesse aos questionamentos a seguir.\nA) A Lei nº XX, do Município Alfa, é materialmente compatível com a Constituição da República de 1988?\n(Valor: 0,65)\nB) Qual é a ação cabível para que o Partido submeta a Lei nº XX do Município Alfa ao controle concentrado de constitucionalidade diretamente perante o Supremo Tribunal Federal? (Valor: 0,60)\nObs.: o(a) examinando(a) deve fundamentar suas respostas. A mera citação do dispositivo legal não confere pontuação.",
+      "peca_esperada": null,
+      "texto_espelho": "A) Não. A Lei nº XX do Município Alfa é materialmente inconstitucional por violar a exigência de que seja apresentado estudo prévio de impacto ambiental para a instalação dessa espécie de atividade, nos termos do Art. 225, § 1º, inciso IV, da CRFB/88\nB) É cabível o ajuizamento de arguição de descumprimento de preceito fundamental, consoante o Art. 1º, parágrafo único, inciso I, da Lei nº 9.882/99.",
+      "valor_maximo": 1.25,
+      "limite_linhas": 30,
+      "temas": [
+        "meio ambiente",
+        "controle de constitucionalidade"
+      ],
+      "status_validacao": "pendente",
+      "nota_atualizacao": null,
+      "criterios": [
+        {
+          "ordem": 1,
+          "item": "A",
+          "descricao": "A. Não. A Lei nº XX do Município Alfa é materialmente inconstitucional por violar a exigência de que seja apresentado estudo prévio de impacto ambiental para a instalação dessa espécie de atividade (0,55), nos termos do Art. 225, § 1º, inciso IV, da CRFB/88 (0,10).",
+          "valores_permitidos": [
+            0.0,
+            0.55,
+            0.65
+          ],
+          "valor_maximo": 0.65,
+          "fundamentos": [
+            "Art. 225, § 1º, inciso IV, CRFB/88"
+          ]
+        },
+        {
+          "ordem": 2,
+          "item": "B",
+          "descricao": "B. É cabível o ajuizamento de arguição de descumprimento de preceito fundamental (0,50), consoante o Art. 1º, parágrafo único, inciso I, da Lei nº 9.882/99 (0,10).",
+          "valores_permitidos": [
+            0.0,
+            0.5,
+            0.6
+          ],
+          "valor_maximo": 0.6,
+          "fundamentos": [
+            "Art. 1º, parágrafo único, inciso I, Lei nº 9.882/99"
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "questao",
+      "ordem": 3,
+      "enunciado": "O Estado Alfa editou a Lei nº XX, estatuindo comandos direcionados à estruturação do sistema de proteção a determinado animal silvestre que estava ameaçado de extinção. Pouco tempo depois, sobreveio a Lei federal nº YY, dispondo em sentido diametralmente oposto à Lei nº XX, sendo certo que, até então, a União não legislara sobre a matéria.\nSobre a hipótese apresentada, responda aos questionamentos a seguir:\nA) A Lei federal nº YY é formalmente compatível com a CRFB/88? (Valor: 0,60)\nB) Caso a Lei federal nº YY seja revogada, os comandos da Lei nº XX deverão ser cumpridos? (Valor: 0,65)\nObs.: o(a) examinando(a) deve fundamentar suas respostas. A mera citação do dispositivo legal não confere pontuação.",
+      "peca_esperada": null,
+      "texto_espelho": "A) Sim. A Lei federal nº YY é formalmente constitucional, pois a União possui competência concorrente com os Estados e o Distrito Federal para legislar sobre fauna, nos termos do Art. 24, inciso VI, da CRFB/88. Como a estruturação do sistema de proteção a que se refere o enunciado se enquadra no conceito de normas gerais, a União pode editá-las, nos termos do Art. 24, § 1º, da CRFB/88.\nB) Sim. A superveniência da Lei nº YY apenas suspendeu a eficácia da Lei nº XX, que lhe era contrária, nos termos do art. 24, § 4º, da CRFB/88, logo, caso aquela lei seja revogada, esta última irá readquirir a sua eficácia.",
+      "valor_maximo": 1.25,
+      "limite_linhas": 30,
+      "temas": [
+        "competências federativas",
+        "meio ambiente"
+      ],
+      "status_validacao": "pendente",
+      "nota_atualizacao": null,
+      "criterios": [
+        {
+          "ordem": 1,
+          "item": "A",
+          "descricao": "A. Sim. A Lei federal nº YY é formalmente constitucional, pois a União possui competência concorrente com os Estados e o Distrito Federal para legislar sobre fauna (0,20), nos termos do Art. 24, inciso VI, da CRFB/88 (0,10).Como a estruturação do sistema de proteção a que se refere o enunciado se enquadra no conceito de normas gerais, a União pode editá-las (0,20), nos termos do Art. 24, § 1º, da CRFB/88 (0,10).",
+          "valores_permitidos": [
+            0.0,
+            0.2,
+            0.3,
+            0.5,
+            0.6
+          ],
+          "valor_maximo": 0.6,
+          "fundamentos": [
+            "Art. 24, inciso VI, CRFB/88",
+            "Art. 24, § 1º, CRFB/88"
+          ]
+        },
+        {
+          "ordem": 2,
+          "item": "B",
+          "descricao": "B. Sim. A superveniência da Lei nº YY apenas suspendeu a eficácia da Lei nº XX, que lhe era contrária (0,35), nos termos do Art. 24, § 4º, da CRFB/88 (0,10), logo, caso aquela lei seja revogada, esta última irá readquirir a sua eficácia (0,20).",
+          "valores_permitidos": [
+            0.0,
+            0.35,
+            0.45,
+            0.55,
+            0.65
+          ],
+          "valor_maximo": 0.65,
+          "fundamentos": [
+            "Art. 24, § 4º, CRFB/88"
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "questao",
+      "ordem": 4,
+      "enunciado": "João foi condenado, em sentença transitada em julgado, à pena privativa de liberdade pela prática de crime hediondo. Após cumprir a pena, o que foi devidamente declarado pelo órgão competente, compareceu perante a Justiça Eleitoral e requereu o restabelecimento dos seus direitos políticos.\nO requerimento, no entanto, foi administrativamente denegado, por escrito, sob o fundamento de que João continuaria impossibilitado de exercer os seus direitos políticos enquanto o registro da condenação constasse de sua folha penal. Acresça-se que, contra a referida decisão, não era cabível recurso que permitisse a João a imediata fruição dos direitos políticos.\nSobre a hipótese apresentada, responda aos questionamentos a seguir.\nA) A decisão administrativa de indeferimento é compatível com a ordem constitucional? (Valor: 0,65)\nB) Qual ação constitucional pode ser ajuizada por João para se insurgir contra a decisão administrativa que denegou o seu requerimento e readquirir os direitos políticos? (Valor: 0,60)\nObs.: o(a) examinando(a) deve fundamentar suas respostas. A mera citação do dispositivo legal não confere pontuação.",
+      "peca_esperada": null,
+      "texto_espelho": "A) Não, pois os direitos políticos de João somente permaneceram suspensos enquanto a condenação criminal transitada em julgado produziu efeitos, nos termos do Art. 15, inciso III, da CRFB/88.\nB) A ação constitucional cabível é o mandado de segurança, nos termos do Art. 5º, inciso LXIX, da CRFB/88 ou Art. 1º, caput, da Lei nº 12.016/2009.",
+      "valor_maximo": 1.25,
+      "limite_linhas": 30,
+      "temas": [
+        "direitos políticos",
+        "ações constitucionais"
+      ],
+      "status_validacao": "pendente",
+      "nota_atualizacao": null,
+      "criterios": [
+        {
+          "ordem": 1,
+          "item": "A",
+          "descricao": "A. Não, pois os direitos políticos de João somente permaneceram suspensos enquanto a condenação criminal transitada em julgado produziu efeitos (0,55), nos termos do Art. 15, inciso III, da CRFB/88 (0,10).",
+          "valores_permitidos": [
+            0.0,
+            0.55,
+            0.65
+          ],
+          "valor_maximo": 0.65,
+          "fundamentos": [
+            "Art. 15, inciso III, CRFB/88"
+          ]
+        },
+        {
+          "ordem": 2,
+          "item": "B",
+          "descricao": "B. A ação constitucional cabível é o mandado de segurança (0,50), nos termos do Art. 5º, inciso LXIX, da CRFB/1988 ou Art. 1º, caput, da Lei nº 12.016/2009 (0,10).",
+          "valores_permitidos": [
+            0.0,
+            0.5,
+            0.6
+          ],
+          "valor_maximo": 0.6,
+          "fundamentos": [
+            "Art. 5º, inciso LXIX, CRFB/1988",
+            "Art. 1º, caput, Lei nº 12.016/2009"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,483 @@
+{
+  "exame": 47,
+  "area": "constitucional",
+  "data_prova": "2026-10-18",
+  "arquivo_prova": "OAB 47 - 2026-10-18 - 1 - Prova.pdf",
+  "arquivo_espelho": "OAB 47 - 2026-10-18 - 2 - Espelho definitivo.pdf",
+  "questoes": [
+    {
+      "tipo": "peca",
+      "ordem": 0,
+      "enunciado": "Em razão do alegado aumento do custo de vida no Município Beta, de 8 mil habitantes, a Câmara de Vereadores, pela escassa maioria de um voto, deliberou, em 2025, em ato normativo próprio, pela alteração da forma de composição da contraprestação pecuniária mensal devida aos Vereadores, que passaria a ser composta por vencimento-base e pela verba de representação, além de adicional por ano de exercício da atividade legislativa. Foi estatuído, ainda, que o valor do vencimento-base corresponderia a 25% do subsídio dos Deputados Estaduais. Essa deliberação foi tomada no primeiro mês após a posse dos novos Vereadores, decidindo-se que a nova sistemática, que acarretaria a majoração dos valores que recebiam, seria eficaz a partir do exercício financeiro subsequente, dentro, portanto, da mesma legislatura.\nNo exercício financeiro subsequente, vale dizer, em 2026, foi implementada por E, Presidente da Câmara, a nova sistemática. Por entenderem que ela é dissonante da ordem constitucional, os Vereadores A, B, C e D, desde o início, devolveram aos cofres públicos, mês a mês, a diferença entre o que entendiam ser correto, consoante a interpretação deles da Constituição da República, e o valor que efetivamente recebiam. Já os vereadores E, F, G, H e I, efetivamente, permaneceram com os valores recebidos.\nFortes na premissa de que os cofres públicos estavam sendo mensalmente lesados, despendendo valores que dificilmente seriam recuperados, o que ocorria de modo doloso pelos cinco Vereadores que recebiam os valores indevidos, justamente aqueles que votaram favoravelmente à sua fixação, A, B, C e D, na condição de cidadãos, decidiram procurar os seus serviços como advogado(a) para o ajuizamento da ação constitucional cabível, visando à cessação do ato lesivo e à correlata reparação dos danos causados.\nA partir da narrativa acima, elabore a peça processual adequada. (Valor: 5,00)\nObs.: a peça deve abranger todos os fundamentos de Direito que possam ser utilizados para dar respaldo à pretensão. A simples menção ou transcrição do dispositivo legal não confere pontuação.",
+      "peca_esperada": "Petição Inicial de Ação Popular",
+      "texto_espelho": "A peça adequada nesta situação é a Petição Inicial de Ação Popular.\nA petição deve ser endereçada ao Juízo Cível da Comarca X ou ao Juízo de Fazenda Pública da Comarca X, que abranja a esfera territorial do Município Beta, já que os dados constantes do enunciado não permitem identificar a organização judiciária do local.\nO examinando deve indicar, na qualificação das partes, os autores A, B, C e D e, como demandados, E, F, G, H e I. A legitimidade ativa de A, B, C e D decorre do fato de serem cidadãos, conforme dispõe o Art. 5º, inciso LXXIII, da CRFB/88 ou o Art. 1º, caput, da Lei nº 4.717/1965.\nA legitimidade passiva de E decorre do fato de ser o responsável pelos pagamentos, conforme dispõe o Art. 6º, caput, da Lei nº 4.717/1965; a de F, G, H e I, do fato de serem os beneficiários dos valores recebidos indevidamente (Art. 6º, caput, da Lei nº 4.717/1965); e a do Município Beta de almejar a cessação dos pagamentos e a declaração de nulidade de pagamentos promovidos pelo seu Poder Legislativo (Art. 6º, caput, da Lei nº 4.717/1965).\nComo o ato é lesivo ao patrimônio público, é possível a declaração de sua nulidade via Ação Popular (Art. 5º, inciso LXXIII, da CRFB/88, ou Art. 1º, caput, da Lei nº 4.717/1965).\nO examinando deve indicar, no mérito, que a nova sistemática remuneratória afronta:\n(a) a exigência de que os Vereadores sejam remunerados por subsídio, nos termos do Art. 29, inciso VI, ou Art. 39, § 4º, ambos da CRFB/1988;\n(b) a exigência de que o subsídio dos Vereadores de Beta corresponda a 20% do subsídio dos Deputados Estaduais, nos termos do Art. 29, inciso VI, alínea a, da CRFB/88;\n(c) e a determinação de que a fixação do subsídio deve ser realizada em uma legislatura para ser eficaz na subsequente, conforme determina o Art. 29, inciso VI, da CRFB/88.\nEm consequência, a fixação da nova sistemática remuneratória é nula, em razão da sua manifesta dissonância das normas constitucionais, aplicando-se o disposto no Art. 2º, alínea c e parágrafo único, da Lei nº 4.717/65.\nO reconhecimento da inconstitucionalidade do ato normativo da Câmara de Vereadores de Beta deve ser requerido em caráter incidental.\nO examinando deve requerer a concessão de provimento liminar, para fazer cessar o pagamento dos valores que superem o balizamento constitucional. O fumus boni iuris decorre da flagrante ofensa aos comandos constitucionais, o que acarreta a nulidade do ato normativo que embasa os pagamentos, por ser inconstitucional, e o periculum in mora, da iminência de novos danos serem causados, mês a mês, ao patrimônio público, com o dispêndio de valores que dificilmente seriam recuperados.\nO examinando deve formular o pedido de declaração de nulidade dos pagamentos realizados com base no ato normativo da Câmara de Vereadores de Beta, que superem o balizamento constitucional, e de devolução das diferenças recebidas indevidamente.\nO examinando ainda deve:\n- juntar aos autos o título de eleitor de A, B, C e D;\n- atribuir valor à causa; e\n- qualificar-se como advogado.",
+      "valor_maximo": 5.0,
+      "limite_linhas": 150,
+      "temas": [
+        "ações constitucionais",
+        "Poder Legislativo",
+        "administração pública"
+      ],
+      "status_validacao": "pendente",
+      "nota_atualizacao": null,
+      "criterios": [
+        {
+          "ordem": 1,
+          "item": "Endereçamento",
+          "descricao": "1. A Petição Inicial de Ação Popular deve ser endereçada ao Juízo Cível da Comarca X ou ao Juízo de Fazenda Pública da Comarca X (0,10).",
+          "valores_permitidos": [
+            0.0,
+            0.1
+          ],
+          "valor_maximo": 0.1,
+          "fundamentos": []
+        },
+        {
+          "ordem": 2,
+          "item": "Endereçamento",
+          "descricao": "2. Demandantes: A, B, C e D (0,10).",
+          "valores_permitidos": [
+            0.0,
+            0.1
+          ],
+          "valor_maximo": 0.1,
+          "fundamentos": []
+        },
+        {
+          "ordem": 3,
+          "item": "Endereçamento",
+          "descricao": "3. Demandados: E (0,10); F, G, H e I (0,10) e o Município Beta (0,10).",
+          "valores_permitidos": [
+            0.0,
+            0.1,
+            0.2,
+            0.3
+          ],
+          "valor_maximo": 0.3,
+          "fundamentos": []
+        },
+        {
+          "ordem": 4,
+          "item": "Endereçamento",
+          "descricao": "4. A legitimidade ativa de A, B, C e D, decorre do fato de serem cidadãos (0,10), conforme dispõe o Art. 5º, inciso LXXIII, da CRFB/88 ou o Art. 1º, caput, da Lei nº 4.717/1965 (0,10).",
+          "valores_permitidos": [
+            0.0,
+            0.1,
+            0.2
+          ],
+          "valor_maximo": 0.2,
+          "fundamentos": [
+            "Art. 5º, inciso LXXIII, CRFB/88",
+            "Art. 1º, caput, Lei nº 4.717/1965"
+          ]
+        },
+        {
+          "ordem": 5,
+          "item": "Legitimidade passiva",
+          "descricao": "5. de E, por ser o responsável pelos pagamentos (0,10).",
+          "valores_permitidos": [
+            0.0,
+            0.1
+          ],
+          "valor_maximo": 0.1,
+          "fundamentos": []
+        },
+        {
+          "ordem": 6,
+          "item": "Legitimidade passiva",
+          "descricao": "6. de F, G, H e I, por terem se beneficiado dos pagamentos (0,10).",
+          "valores_permitidos": [
+            0.0,
+            0.1
+          ],
+          "valor_maximo": 0.1,
+          "fundamentos": []
+        },
+        {
+          "ordem": 7,
+          "item": "Legitimidade passiva",
+          "descricao": "7. do Município Beta, por se almejar a cessação dos pagamentos (0,10) e a declaração de nulidade de pagamentos promovidos pelo seu Poder Legislativo (0,10).",
+          "valores_permitidos": [
+            0.0,
+            0.1,
+            0.2
+          ],
+          "valor_maximo": 0.2,
+          "fundamentos": []
+        },
+        {
+          "ordem": 8,
+          "item": "Legitimidade passiva",
+          "descricao": "8. Nos termos do Art. 6º, caput, da Lei nº 4.717/1965 (0,10) OBS: A simples menção ao dispositivo não pontua, é necessária a fundamentação em algum dos itens 5, 6 ou 7.",
+          "valores_permitidos": [
+            0.0,
+            0.1
+          ],
+          "valor_maximo": 0.1,
+          "fundamentos": [
+            "Art. 6º, caput, Lei nº 4.717/1965"
+          ]
+        },
+        {
+          "ordem": 9,
+          "item": "Cabimento da ação",
+          "descricao": "9. É possível o uso da Ação Popular porque os pagamentos são lesivos ao patrimônio público (0,10), nos termos do Art. 5º, inciso LXXIII, da CRFB/88 (0,10), isto por serem nulos (0,10), com base no Art. 2º, alínea c e parágrafo único, da Lei nº 4.717/1965 (0,10).",
+          "valores_permitidos": [
+            0.0,
+            0.1,
+            0.2,
+            0.3,
+            0.4
+          ],
+          "valor_maximo": 0.4,
+          "fundamentos": [
+            "Art. 5º, inciso LXXIII, CRFB/88",
+            "Art. 2º, alínea c e parágrafo único, Lei nº 4.717/1965"
+          ]
+        },
+        {
+          "ordem": 10,
+          "item": "Fundamentos de mérito",
+          "descricao": "10. A nova sistemática remuneratória afronta a exigência de que os Vereadores sejam remunerados por subsídio, (0,40) nos termos do Art. 29, inciso VI, ou do Art. 39, § 4º, ambos da CRFB/88 (0,10).",
+          "valores_permitidos": [
+            0.0,
+            0.4,
+            0.5
+          ],
+          "valor_maximo": 0.5,
+          "fundamentos": [
+            "Art. 29, inciso VI, CRFB/88",
+            "Art. 39, § 4º, CRFB/88"
+          ]
+        },
+        {
+          "ordem": 11,
+          "item": "Fundamentos de mérito",
+          "descricao": "11. a exigência de que o subsídio dos Vereadores de Beta corresponda a 20% do subsídio dos Deputados Estaduais (0,40) Art. 29, inciso VI, alínea a, da CRFB/88 (0,10).",
+          "valores_permitidos": [
+            0.0,
+            0.4,
+            0.5
+          ],
+          "valor_maximo": 0.5,
+          "fundamentos": [
+            "Art. 29, inciso VI, alínea a, CRFB/88"
+          ]
+        },
+        {
+          "ordem": 12,
+          "item": "Fundamentos de mérito",
+          "descricao": "12. e a determinação de que a fixação do subsídio deve ser realizada em uma legislatura para ser eficaz na subsequente, (0,40).",
+          "valores_permitidos": [
+            0.0,
+            0.4
+          ],
+          "valor_maximo": 0.4,
+          "fundamentos": []
+        },
+        {
+          "ordem": 13,
+          "item": "Fundamentos de mérito",
+          "descricao": "13. Deve ser requerido o reconhecimento incidental da inconstitucionalidade do ato normativo da Câmara de Vereadores de Beta (0,40).",
+          "valores_permitidos": [
+            0.0,
+            0.4
+          ],
+          "valor_maximo": 0.4,
+          "fundamentos": []
+        },
+        {
+          "ordem": 14,
+          "item": "Pedido liminar",
+          "descricao": "14. Concessão de provimento liminar, para fazer cessar o pagamento dos valores que superem o balizamento constitucional (0,30).",
+          "valores_permitidos": [
+            0.0,
+            0.3
+          ],
+          "valor_maximo": 0.3,
+          "fundamentos": []
+        },
+        {
+          "ordem": 15,
+          "item": "Pedido liminar",
+          "descricao": "15. O fumus boni iuris decorre da flagrante ofensa aos comandos constitucionais (0,20).",
+          "valores_permitidos": [
+            0.0,
+            0.2
+          ],
+          "valor_maximo": 0.2,
+          "fundamentos": []
+        },
+        {
+          "ordem": 16,
+          "item": "Pedido liminar",
+          "descricao": "16. O periculum in mora decorre da iminência de novos danos serem causados, mês a mês, ao patrimônio público, com o dispêndio de valores que dificilmente seriam recuperados (0,20).",
+          "valores_permitidos": [
+            0.0,
+            0.2
+          ],
+          "valor_maximo": 0.2,
+          "fundamentos": []
+        },
+        {
+          "ordem": 17,
+          "item": "Pedidos",
+          "descricao": "17.1 Declaração de nulidade dos pagamentos que ultrapassem o balizamento constitucional (0,30).",
+          "valores_permitidos": [
+            0.0,
+            0.3
+          ],
+          "valor_maximo": 0.3,
+          "fundamentos": []
+        },
+        {
+          "ordem": 18,
+          "item": "Pedidos",
+          "descricao": "17.2. Devolução das diferenças recebidas indevidamente (0,30).",
+          "valores_permitidos": [
+            0.0,
+            0.3
+          ],
+          "valor_maximo": 0.3,
+          "fundamentos": []
+        },
+        {
+          "ordem": 19,
+          "item": "Fechamento",
+          "descricao": "18. Valor da causa (0,10).",
+          "valores_permitidos": [
+            0.0,
+            0.1
+          ],
+          "valor_maximo": 0.1,
+          "fundamentos": []
+        },
+        {
+          "ordem": 20,
+          "item": "Fechamento",
+          "descricao": "19. Local, data, advogado e OAB (0,10).",
+          "valores_permitidos": [
+            0.0,
+            0.1
+          ],
+          "valor_maximo": 0.1,
+          "fundamentos": []
+        },
+        {
+          "ordem": 21,
+          "item": "Fechamento",
+          "descricao": "20. Juntada dos títulos de eleitor de A, B, C e D (0,10).",
+          "valores_permitidos": [
+            0.0,
+            0.1
+          ],
+          "valor_maximo": 0.1,
+          "fundamentos": []
+        }
+      ]
+    },
+    {
+      "tipo": "questao",
+      "ordem": 1,
+      "enunciado": "A população indígena existente no território do Estado Alfa, alinhada com autoridades estaduais, iniciou um grande movimento de sensibilização da opinião pública com o objetivo de demonstrar a existência de peculiaridades de ordem geográfica, demográfica e antropológica, que a distinguiam de outras populações indígenas e tornavam inadequada a aplicação de certas normas de caráter nacional.\nPor essa razão, foi solicitado ao Presidente da República que adotasse as medidas necessárias para contornar esse quadro, de modo que o Estado Alfa seja autorizado a legislar sobre as matérias afetas à população indígena.\nÀ luz desse quadro, o Chefe do Poder Executivo Federal solicitou que a Advocacia-Geral da União respondesse aos questionamentos a seguir.\nA) Pode ser editada medida provisória autorizando que o Estado Alfa legisle sobre a matéria alvitrada? Justifique. (Valor: 0,65)\nB) A medida provisória que venha a ser editada pode ser objeto de controle concentrado de constitucionalidade? Justifique. (Valor: 0,60)\nObs.: o(a) examinando(a) deve fundamentar suas respostas. A mera citação do dispositivo legal não confere pontuação.",
+      "peca_esperada": null,
+      "texto_espelho": "A) Não. Por se tratar de matéria de competência legislativa privativa da União, nos termos do Art. 22, inciso XIV, da CRFB/88, a autorização deve ser concedida por meio de lei complementar, conforme prevê o Art. 22, parágrafo único, da CRFB/88, o que impede a edição de medida provisória, como preceitua o Art. 62, §1º, inciso III, da CRFB/88.\nB) Sim. A medida provisória tem força de lei, o que permite a realização do controle concentrado de constitucionalidade, nos termos do Art. 102, inciso I, alínea a, da CRFB/88.",
+      "valor_maximo": 1.25,
+      "limite_linhas": 30,
+      "temas": [
+        "processo legislativo",
+        "controle de constitucionalidade"
+      ],
+      "status_validacao": "pendente",
+      "nota_atualizacao": null,
+      "criterios": [
+        {
+          "ordem": 1,
+          "item": "A1",
+          "descricao": "A. Não. Por se tratar de matéria de competência legislativa privativa da União (0,10), nos termos do Art. 22, inciso XIV, da CRFB/88 (0,10), a autorização deve ser concedida por meio de Lei Complementar (0,10), conforme prevê o Art. 22, parágrafo único, da CRFB/88 (0,10).",
+          "valores_permitidos": [
+            0.0,
+            0.1,
+            0.2,
+            0.3,
+            0.4
+          ],
+          "valor_maximo": 0.4,
+          "fundamentos": [
+            "Art. 22, inciso XIV, CRFB/88",
+            "Art. 22, parágrafo único, CRFB/88"
+          ]
+        },
+        {
+          "ordem": 2,
+          "item": "A2",
+          "descricao": "A. O que impede a edição de medida provisória (0,15), como preceitua o Art. 62, §1º, inciso III, da CRFB/88 (0,10).",
+          "valores_permitidos": [
+            0.0,
+            0.15,
+            0.25
+          ],
+          "valor_maximo": 0.25,
+          "fundamentos": [
+            "Art. 62, §1º, inciso III, CRFB/88"
+          ]
+        },
+        {
+          "ordem": 3,
+          "item": "B",
+          "descricao": "B. Sim. A medida provisória tem força de lei ou a medida provisória é ato normativo federal, o que permite a realização do controle concentrado de constitucionalidade, (0,50) nos termos do Art. 102, inciso I, alínea a, da CRFB/88 (0,10).",
+          "valores_permitidos": [
+            0.0,
+            0.5,
+            0.6
+          ],
+          "valor_maximo": 0.6,
+          "fundamentos": [
+            "Art. 102, inciso I, alínea a, CRFB/88"
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "questao",
+      "ordem": 2,
+      "enunciado": "João adquiriu uma propriedade rural e após promover a limpeza do terreno constatou a existência de uma grande acumulação natural de calcário, que aflorava à superfície. Ao pesquisar em ferramentas de busca na internet, constatou que a extração do calcário, a depender das suas propriedades e da profundidade da cava, poderia ser muito rentável, o que, considerando a sua percepção, indicava o valor econômico da referida acumulação de calcário.\nÀ luz desse quadro, João consultou você, como advogado(a), e formulou os seguintes questionamentos.\nA) Deve ser reconhecido que ele, João, é o proprietário dessa acumulação natural de calcário que apresenta valor econômico? Justifique. (Valor: 0,65)\nB) Caso João decida realizar uma investigação, com o auxílio de profissionais qualificados, com o objetivo de obter informações sobre as propriedades e a quantidade de calcário existente na propriedade rural, é necessário que obtenha a aquiescência de algum ente federativo? Justifique. (Valor: 0,60)\nObs.: o(a) examinando(a) deve fundamentar suas respostas. A mera citação do dispositivo legal não confere pontuação.",
+      "peca_esperada": null,
+      "texto_espelho": "A) Não. Por ser um recurso mineral, o calcário não pertence a João, mas, sim, à União, nos termos do Art. 20, inciso IX, ou do Art. 176, caput, ambos da CRFB/88.\nB) Sim. É necessário que obtenha autorização da União para a pesquisa do calcário, nos termos do Art. 176, §1º, da CRFB/88.",
+      "valor_maximo": 1.25,
+      "limite_linhas": 30,
+      "temas": [
+        "bens públicos",
+        "ordem econômica"
+      ],
+      "status_validacao": "pendente",
+      "nota_atualizacao": null,
+      "criterios": [
+        {
+          "ordem": 1,
+          "item": "A",
+          "descricao": "A. Não. Por ser um recurso mineral, o calcário não pertence a João, mas, sim, à União (0,55), nos termos do Art. 20, inciso IX, ou do Art. 176, caput, ambos da CRFB/88 (0,10).",
+          "valores_permitidos": [
+            0.0,
+            0.55,
+            0.65
+          ],
+          "valor_maximo": 0.65,
+          "fundamentos": [
+            "Art. 20, inciso IX, CRFB/88",
+            "Art. 176, caput, CRFB/88"
+          ]
+        },
+        {
+          "ordem": 2,
+          "item": "B",
+          "descricao": "B. Sim. É necessário que obtenha autorização da União para a pesquisa do calcário (0,50), nos termos do Art. 176, §1º, da CRFB/88 (0,10).",
+          "valores_permitidos": [
+            0.0,
+            0.5,
+            0.6
+          ],
+          "valor_maximo": 0.6,
+          "fundamentos": [
+            "Art. 176, §1º, CRFB/88"
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "questao",
+      "ordem": 3,
+      "enunciado": "Maria ajuizou Mandado de Injunção perante o Tribunal de Justiça do Estado Alfa sob o argumento de que a ausência de norma estadual a impedia de fruir determinado direito social previsto em norma de eficácia limitada de princípio programático, contido na Constituição Estadual. O pedido foi jugado procedente, tendo o Tribunal estabelecido as condições em que se daria o exercício do direito.\nCom a publicação do acórdão, Joana, que estava na mesma situação de Maria, cogitou ser beneficiada pelos seus termos. A Procuradoria-Geral do Estado Alfa, por sua vez, divulgou nota informando que o acórdão colidia com uma convenção internacional celebrada pela República Federativa do Brasil, devidamente promulgada na ordem interna, e, por tal razão, ingressaria com o recurso cabível para que matéria fosse reexaminada pelo Tribunal Superior competente.\nJoana procurou você, como advogado(a), e solicitou que fossem respondidos os seguintes questionamentos.\nA) É possível que ela, Joana, venha a requerer, no momento oportuno, que os efeitos do acórdão proferido no Mandado de Injunção sejam estendidos à sua situação pessoal? Justifique. (Valor: 0,65)\nB) O acórdão proferido pelo Tribunal de Justiça do Estado Alfa pode ser revisto por um Tribunal Superior, como afirmado pela Procuradoria-Geral do Estado Alfa? Justifique. (Valor: 0,60)\nObs.: o(a) examinando(a) deve fundamentar suas respostas. A mera citação do dispositivo legal não confere pontuação.",
+      "peca_esperada": null,
+      "texto_espelho": "A) Sim. Após o trânsito em julgado, os efeitos do acórdão podem ser estendidos à situação de Joana por decisão monocrática do relator, nos termos do Art. 9º, §2º, da Lei nº 13.300/2016.\nB) Sim. O Superior Tribunal de Justiça pode rever o acórdão caso seja interposto recurso especial, nos termos do Art. 105, iniso III, alínea a, da CRFB/88.",
+      "valor_maximo": 1.25,
+      "limite_linhas": 30,
+      "temas": [
+        "ações constitucionais",
+        "Poder Judiciário"
+      ],
+      "status_validacao": "pendente",
+      "nota_atualizacao": null,
+      "criterios": [
+        {
+          "ordem": 1,
+          "item": "A",
+          "descricao": "A. Sim. Após o trânsito em julgado (0,20), os efeitos do acórdão podem ser estendidos à situação de Joana por decisão monocrática do relator (0,35), nos termos do Art. 9º, §2º, da Lei nº 13.300/2016 (0,10).",
+          "valores_permitidos": [
+            0.0,
+            0.2,
+            0.3,
+            0.35,
+            0.45,
+            0.55,
+            0.65
+          ],
+          "valor_maximo": 0.65,
+          "fundamentos": [
+            "Art. 9º, §2º, Lei nº 13.300/2016"
+          ]
+        },
+        {
+          "ordem": 2,
+          "item": "B",
+          "descricao": "B. Sim. O Superior Tribunal de Justiça pode rever o acórdão, caso seja interposto recurso especial (0,50), nos termos do Art. 105, inciso III, alíne a, da CRFB/88 (0,10).",
+          "valores_permitidos": [
+            0.0,
+            0.5,
+            0.6
+          ],
+          "valor_maximo": 0.6,
+          "fundamentos": [
+            "Art. 105, inciso III, alíne a, CRFB/88"
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "questao",
+      "ordem": 4,
+      "enunciado": "O Supremo Tribunal Federal, ao julgar procedente o pedido formulado em Ação Direta de Inconstitucionalidade, que tinha por objeto uma lei do Estado Alfa, proferiu acórdão que se mostrou favorável aos interesses do Estado Beta, acórdão este que transitou em julgado.\nApesar disso, autoridades administrativas de Alfa continuavam a cumprir a lei considerada inconstitucional pelo julgado, com o argumento de que a situação fática presente no início da tramitação da ação, o que perdurou por duas décadas, não mais subsistia.\nEm razão da negativa, representantes do Estado Beta procuraram você, como advogado(a), e solicitaram que fossem respondidos os seguintes questionamentos.\nA) Há alguma medida judicial passível de ser adotada pelo Estado Beta para que o Estado Alfa seja instado a cumprir o que fora decidido pelo Supremo Tribunal Federal na Ação Direta de Inconstitucionalidade? Justifique. (Valor: 0,65)\nB) O proceder das autoridades administrativas do Estado Alfa pode ensejar a decretação de intervenção federal nesse ente federativo? Justifique. (Valor: 0,60)\nObs.: o(a) examinando(a) deve fundamentar suas respostas. A mera citação do dispositivo legal não confere pontuação.",
+      "peca_esperada": null,
+      "texto_espelho": "A) Sim. É cabível a reclamação, nos termos do Art. 102, inciso I, alínea l, da CRFB/88, ou Art. 988, inciso III, do CPC.\nB) Sim. É cabível a decretação da intervenção federal para prover a execução de decisão judicial, nos termos do Art. 34, inciso VI, da CRFB/88.",
+      "valor_maximo": 1.25,
+      "limite_linhas": 30,
+      "temas": [
+        "súmula vinculante e reclamação",
+        "intervenção"
+      ],
+      "status_validacao": "pendente",
+      "nota_atualizacao": null,
+      "criterios": [
+        {
+          "ordem": 1,
+          "item": "A",
+          "descricao": "A. Sim. É cabível a reclamação (0,55), nos termos do Art. 102, inciso I, alínea l, da CRFB/88, ou Art. 988, inciso III, do CPC (0,10).",
+          "valores_permitidos": [
+            0.0,
+            0.55,
+            0.65
+          ],
+          "valor_maximo": 0.65,
+          "fundamentos": [
+            "Art. 102, inciso I, alínea l, CRFB/88",
+            "Art. 988, inciso III, CPC"
+          ]
+        },
+        {
+          "ordem": 2,
+          "item": "B",
+          "descricao": "B. Sim. É cabível a decretação da intervenção federal para prover a execução de decisão judicial (0,50), nos termos do Art. 34, inciso VI, da CRFB/88 (0,10).",
+          "valores_permitidos": [
+            0.0,
+            0.5,
+            0.6
+          ],
+          "valor_maximo": 0.6,
+          "fundamentos": [
+            "Art. 34, inciso VI, CRFB/88"
+          ]
+        }
+      ]
+    }
+  ]
+}

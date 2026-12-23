@@ -1,0 +1,451 @@
+{
+  "exame": 34,
+  "area": "constitucional",
+  "data_prova": "2022-04-24",
+  "arquivo_prova": "OAB 34 - 2022-04-24 - 1 - Prova.pdf",
+  "arquivo_espelho": "OAB 34 - 2022-04-24 - 2 - Espelho definitivo.pdf",
+  "questoes": [
+    {
+      "tipo": "peca",
+      "ordem": 0,
+      "enunciado": "João, pessoa de muita fé, com estrita observância das regras legais vigentes, construiu um templo para que pudesse realizar as reuniões de oração afetas à religião que professava.\nEm razão da seriedade de sua atividade, as reuniões passaram a ser frequentadas por um elevado quantitativo de pessoas, as quais também passaram a organizar, no interior do templo, no intervalo das orações, as denominadas “reuniões de civilidade”. Nessas reuniões, eram discutidos temas de interesse geral, especialmente a qualidade dos serviços públicos, daí resultando a criação de um “boletim”, editado pelo próprio João, no qual era descrita a situação desses serviços, principalmente a respeito de suas instalações, do nível do atendimento e do tempo de espera.\nNa medida em que tanto as reuniões como o boletim passaram a ter grande influência junto à coletividade, ocorreu o aumento exponencial das cobranças sobre as autoridades constituídas. Em razão desse quadro e da grande insatisfação de alguns gestores, o Prefeito Municipal instaurou um processo administrativo para apurar as atividades desenvolvidas no templo. Por fim, decidiu cassar o alvará concedido a João, que deverá paralisar imediatamente todas as atividades, sob pena de aplicação de multa. Ao fundamentar sua decisão, ressaltou que: (i) o alvará de localização somente permitia a realização de atividades religiosas no local; (ii) as reuniões não foram antecedidas de autorização específica; e (iii) o boletim não fora legalizado junto ao Município, sendo, portanto, ilícito.\nAo ser formalmente notificado do inteiro teor da decisão, a ser imediatamente cumprida, João, que estava impedido de exercer suas atividades sob pena de receber uma multa, procurou você, como advogado(a), para ajuizar a ação constitucional cabível.\nElabore a peça processual cabível. (Valor: 5,00)\nObs.: a peça deve abranger todos os fundamentos de Direito que possam ser utilizados para dar respaldo à pretensão. A simples menção ou transcrição do dispositivo legal não confere pontuação.",
+      "peca_esperada": "petição inicial de Mandado de Segurança",
+      "texto_espelho": "A peça adequada nesta situação é a petição inicial de Mandado de Segurança.\nA petição deve ser endereçada ao Juízo Cível da Comarca X ou ao Juízo de Fazenda Pública da Comarca X, já que os dados constantes do enunciado não permitem identificar a organização judiciária do local, portanto, o X não indica uma localidade específica.\nO examinando deve indicar, na qualificação das partes, o impetrante João e, como autoridade coatora, o Prefeito Municipal. A legitimidade ativa de João decorre do fato de ser o titular do direito de cuja proteção postula. A legitimidade passiva do Prefeito Municipal, por sua vez, é justificada pelo fato de ser o responsável pela decisão que afronta o direito de João.\nO examinando deve indicar, no mérito, que a decisão proferida afrontou:\n(I) o livre exercício dos cultos religiosos, amparado pelo Art. 5º, inciso VI, da CRFB/88, pois foi determinado o fechamento do templo;\n(II) a liberdade de reunião, nos termos do Art. 5º, inciso XVI, da CRFB/88, que independe de qualquer autorização para a sua realização;\n(III) a liberdade de expressão, consoante o Art. 5º, inciso IX, da CRFB/88, que independe de autorização; e (IV) a liberdade de publicação de veículo impresso de comunicação, nos termos do Art. 220, § 6º, da CRFB/88, que não é condicionada à licença de autoridade.\nEssa base normativa justifica a escolha do instrumento processual (MS) previsto no Art. 5º, inciso LXIX, da CRFB ou no Art. 1º, caput, da Lei nº 12.016/09. Há direito líquido e certo lastreado em prova pré-constituída, o que decorre da notificação formal de João, realizada pelo Prefeito Municipal.\nO examinando deve sustentar que, além do fundamento relevante do direito de João, ele continuará a ser violado se a liminar não for deferida, tendo em vista que as reuniões foram paralisadas e o boletim não mais poderá ser editado.\nA peça deve conter os requerimentos de\n(i) concessão da medida liminar, para que João possa continuar a desenvolver as suas atividades e a autoridade coatora se abstenha de aplicar-lhe multa; e, ao final,\n(ii) procedência do pedido, com confirmação da concessão da ordem, atribuindo-se caráter definitivo à tutela liminar.\nO examinando deve, ainda, qualificar-se como advogado e atribuir valor à causa.",
+      "valor_maximo": 5.0,
+      "limite_linhas": 150,
+      "temas": [
+        "ações constitucionais",
+        "direitos fundamentais"
+      ],
+      "status_validacao": "pendente",
+      "nota_atualizacao": null,
+      "criterios": [
+        {
+          "ordem": 1,
+          "item": "Endereçamento",
+          "descricao": "1. A petição deve ser endereçada ao Juízo Cível da Comarca X ou ao Juízo de Fazenda Pública da Comarca X (0,10).",
+          "valores_permitidos": [
+            0.0,
+            0.1
+          ],
+          "valor_maximo": 0.1,
+          "fundamentos": []
+        },
+        {
+          "ordem": 2,
+          "item": "Endereçamento",
+          "descricao": "2. Impetrante: João (0,10).",
+          "valores_permitidos": [
+            0.0,
+            0.1
+          ],
+          "valor_maximo": 0.1,
+          "fundamentos": []
+        },
+        {
+          "ordem": 3,
+          "item": "Endereçamento",
+          "descricao": "3. Autoridade coatora: Prefeito Municipal (0,10).",
+          "valores_permitidos": [
+            0.0,
+            0.1
+          ],
+          "valor_maximo": 0.1,
+          "fundamentos": []
+        },
+        {
+          "ordem": 4,
+          "item": "Endereçamento",
+          "descricao": "4. Legitimidade ativa de João: decorre do fato de ser o titular do direito que postula (0,10).",
+          "valores_permitidos": [
+            0.0,
+            0.1
+          ],
+          "valor_maximo": 0.1,
+          "fundamentos": []
+        },
+        {
+          "ordem": 5,
+          "item": "Endereçamento",
+          "descricao": "5. Legitimidade passiva do Prefeito Municipal é justificada pelo fato de ter proferido a decisão que afronta o direito de João (0,10).",
+          "valores_permitidos": [
+            0.0,
+            0.1
+          ],
+          "valor_maximo": 0.1,
+          "fundamentos": []
+        },
+        {
+          "ordem": 6,
+          "item": "Cabimento",
+          "descricao": "6. Há prova pré-constituída, já que foi feita uma notificação formal a João (0,20).",
+          "valores_permitidos": [
+            0.0,
+            0.2
+          ],
+          "valor_maximo": 0.2,
+          "fundamentos": []
+        },
+        {
+          "ordem": 7,
+          "item": "Cabimento",
+          "descricao": "7. Ofensa ao direito líquido e certo (0,20), conforme Art. 5º, inciso LXIX, da CRFB ou no Art. 1º, caput, da Lei nº 12.016/09 (0,10).",
+          "valores_permitidos": [
+            0.0,
+            0.2,
+            0.3
+          ],
+          "valor_maximo": 0.3,
+          "fundamentos": [
+            "Art. 5º, inciso LXIX, CRFB",
+            "Art. 1º, caput, Lei nº 12.016/09"
+          ]
+        },
+        {
+          "ordem": 8,
+          "item": "8. A decisão afrontou:",
+          "descricao": "8.1. o livre exercício dos cultos religiosos (0,40), nos termos do Art. 5º, inciso VI, da CRFB/88 (0,10), pois foi determinado o fechamento do templo (0,10);",
+          "valores_permitidos": [
+            0.0,
+            0.2,
+            0.4,
+            0.5,
+            0.6
+          ],
+          "valor_maximo": 0.6,
+          "fundamentos": [
+            "Art. 5º, inciso VI, CRFB/88"
+          ]
+        },
+        {
+          "ordem": 9,
+          "item": "8. A decisão afrontou:",
+          "descricao": "8.2 a liberdade de reunião (0,40), nos termos do Art. 5º, inciso XVI, da CRFB/88(0,10), que independe de qualquer autorização para a sua realização (0,10);",
+          "valores_permitidos": [
+            0.0,
+            0.2,
+            0.4,
+            0.5,
+            0.6
+          ],
+          "valor_maximo": 0.6,
+          "fundamentos": [
+            "Art. 5º, inciso XVI, CRFB/88"
+          ]
+        },
+        {
+          "ordem": 10,
+          "item": "8. A decisão afrontou:",
+          "descricao": "8.3. a liberdade de expressão (0,40), consoante o Art. 5º, inciso IX, da CRFB/88 (0,10), que independe de autorização (0,10);",
+          "valores_permitidos": [
+            0.0,
+            0.2,
+            0.4,
+            0.5,
+            0.6
+          ],
+          "valor_maximo": 0.6,
+          "fundamentos": [
+            "Art. 5º, inciso IX, CRFB/88"
+          ]
+        },
+        {
+          "ordem": 11,
+          "item": "8. A decisão afrontou:",
+          "descricao": "8.4. a liberdade de publicação de veículo impresso de comunicação (0,40), nos termos do Art. 220, § 6º, da CRFB/88 (0,10), que independe de licença de autoridade (0,10).",
+          "valores_permitidos": [
+            0.0,
+            0.2,
+            0.4,
+            0.5,
+            0.6
+          ],
+          "valor_maximo": 0.6,
+          "fundamentos": [
+            "Art. 220, § 6º, CRFB/88"
+          ]
+        },
+        {
+          "ordem": 12,
+          "item": "Fundamentos da liminar",
+          "descricao": "9. A solidez do direito está expressa nos fundamentos de mérito (0,20).",
+          "valores_permitidos": [
+            0.0,
+            0.2
+          ],
+          "valor_maximo": 0.2,
+          "fundamentos": []
+        },
+        {
+          "ordem": 13,
+          "item": "Fundamentos da liminar",
+          "descricao": "10. Risco de dano: paralisação das atividades (0,15) sob pena de aplicação de multa (0,15) com base no Art. 7º, inciso III, da Lei 12016/09 ou Art. 300, do CPC (0,10).",
+          "valores_permitidos": [
+            0.0,
+            0.15,
+            0.25,
+            0.3,
+            0.4
+          ],
+          "valor_maximo": 0.4,
+          "fundamentos": [
+            "Art. 7º, inciso III, Lei 12016/09",
+            "Art. 300, CPC"
+          ]
+        },
+        {
+          "ordem": 14,
+          "item": "Pedidos",
+          "descricao": "11. Notificação da autoridade coatora (0,10).",
+          "valores_permitidos": [
+            0.0,
+            0.1
+          ],
+          "valor_maximo": 0.1,
+          "fundamentos": []
+        },
+        {
+          "ordem": 15,
+          "item": "Pedidos",
+          "descricao": "12. Concessão da medida liminar, para que João possa continuar a desenvolver as suas atividades (0,20) e a autoridade coatora se abstenha de aplicar-lhe multa (0,20).",
+          "valores_permitidos": [
+            0.0,
+            0.2,
+            0.4
+          ],
+          "valor_maximo": 0.4,
+          "fundamentos": []
+        },
+        {
+          "ordem": 16,
+          "item": "Pedidos",
+          "descricao": "13. Ao final, procedência do pedido, com confirmação da concessão da ordem, atribuindo-se caráter definitivo à tutela liminar (0,30).",
+          "valores_permitidos": [
+            0.0,
+            0.3
+          ],
+          "valor_maximo": 0.3,
+          "fundamentos": []
+        },
+        {
+          "ordem": 17,
+          "item": "Pedidos",
+          "descricao": "14. Valor da causa (0,10).",
+          "valores_permitidos": [
+            0.0,
+            0.1
+          ],
+          "valor_maximo": 0.1,
+          "fundamentos": []
+        },
+        {
+          "ordem": 18,
+          "item": "Fechamento",
+          "descricao": "15. Local, data, advogado e OAB (0,10).",
+          "valores_permitidos": [
+            0.0,
+            0.1
+          ],
+          "valor_maximo": 0.1,
+          "fundamentos": []
+        }
+      ]
+    },
+    {
+      "tipo": "questao",
+      "ordem": 1,
+      "enunciado": "A Lei nº 123/18, do Município Alfa, estatuiu padrões de segurança a serem observados pelas concessionárias que exploram o serviço de gás canalizado no território do referido Município, fixando o prazo de 2 anos para o seu pleno cumprimento, sob pena de multa diária.\nFindo o referido prazo, a concessionária W recebeu um documento de arrecadação municipal, expedido pelo Secretário Municipal de Fazenda, contendo a multa que deveria pagar por não ter cumprido o disposto na Lei nº 123/18.\nSobre a hipótese apresentada, responda aos itens a seguir.\nA) A Lei nº 123/18, do Município Alfa, é compatível com a CRFB/88? (Valor: 0,60)\nB) Observados os requisitos exigidos, qual é a ação constitucional passível de ser ajuizada pela concessionária W para eximir-se de pagar a multa que lhe fora aplicada? (Valor: 0,65)\nObs.: o(a) examinando(a) deve fundamentar suas respostas. A mera citação do dispositivo legal não confere pontuação.",
+      "peca_esperada": null,
+      "texto_espelho": "A) Não. A Lei nº 123/18 é formalmente inconstitucional, pois a exploração do serviço local de gás canalizado é de competência do Estado, nos termos do Art. 25, § 2º, da CRFB/88.\nB) A ação cabível é o mandado de segurança, pois a inconstitucionalidade da Lei nº 123, do Município Alfa, afasta a legalidade do ato do Secretário Municipal de Fazenda, atraindo a incidência do Art. 5º, inciso LXIX, da CRFB/88 ou do Art. 1º, caput, da Lei nº 12.016/09.",
+      "valor_maximo": 1.25,
+      "limite_linhas": 30,
+      "temas": [
+        "competências federativas",
+        "ações constitucionais"
+      ],
+      "status_validacao": "pendente",
+      "nota_atualizacao": null,
+      "criterios": [
+        {
+          "ordem": 1,
+          "item": "A",
+          "descricao": "A. Não, pois a exploração do serviço local de gás canalizado é de competência do Estado (0,50), nos termos do Art. 25, § 2º, da CRFB/88 (0,10).",
+          "valores_permitidos": [
+            0.0,
+            0.5,
+            0.6
+          ],
+          "valor_maximo": 0.6,
+          "fundamentos": [
+            "Art. 25, § 2º, CRFB/88"
+          ]
+        },
+        {
+          "ordem": 2,
+          "item": "B",
+          "descricao": "B. A ação cabível é o mandado de segurança (0,40), em razão da ilegalidade do ato do Secretário Municipal de Fazenda (0,15), com base no Art. 5º, inciso LXIX, da CRFB/88 ou do Art. 1º, caput, da Lei nº 12.016/09 (0,10).",
+          "valores_permitidos": [
+            0.0,
+            0.4,
+            0.5,
+            0.55,
+            0.65
+          ],
+          "valor_maximo": 0.65,
+          "fundamentos": [
+            "Art. 5º, inciso LXIX, CRFB/88",
+            "Art. 1º, caput, Lei nº 12.016/09"
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "questao",
+      "ordem": 2,
+      "enunciado": "O Supremo Tribunal Federal julgou procedente o pedido formulado em Ação Direta de Inconstitucionalidade e declarou, no início de 2018, a inconstitucionalidade da Lei XX do Estado Teta. Apesar de a decisão ter sido comunicada às autoridades estaduais e o acórdão ter sido regularmente publicado, a Lei XX continuou a ser aplicada pelos órgãos do Poder Executivo do Estado Teta, sob o argumento de que circunstâncias fáticas posteriores teriam afastado o fundamento de sua inconstitucionalidade.\nApesar de ter impugnado esse entendimento perante as instâncias locais do Poder Judiciário, a sociedade empresária Beta não teve o seu pleito acolhido, deixando de fruir certo benefício tributário.\nSobre a hipótese apresentada, responda aos itens a seguir.\nA) Qual é o instrumento processual passível de ser utilizado para que o Supremo Tribunal Federal possa determinar o cumprimento, pelos órgãos do Poder Executivo do Estado Teta, do acórdão proferido na Ação Direta de Inconstitucionalidade? Justifique. (Valor: 0,60)\nB) A sociedade empresária Beta tem legitimidade para utilizar o instrumento objeto do questionamento anterior? Justifique. (Valor: 0,65)\nObs.: o(a) examinando(a) deve fundamentar suas respostas. A mera citação do dispositivo legal não confere pontuação.",
+      "peca_esperada": null,
+      "texto_espelho": "A) O instrumento a ser utilizado para assegurar a autoridade da decisão do Supremo Tribunal Federal é a reclamação, nos termos do Art. 102, inciso I, alínea l, da CRFB/88, porque a utilização da reclamação decorre do descumprimento da ADI.\nB) A sociedade empresária Beta, por ter interesse na observância do acórdão proferido na Ação Direta de Inconstitucionalidade, tem legitimidade para utilizar a reclamação, conforme dispõe o Art. 988 do CPC.",
+      "valor_maximo": 1.25,
+      "limite_linhas": 30,
+      "temas": [
+        "súmula vinculante e reclamação",
+        "controle de constitucionalidade"
+      ],
+      "status_validacao": "pendente",
+      "nota_atualizacao": null,
+      "criterios": [
+        {
+          "ordem": 1,
+          "item": "A",
+          "descricao": "A. Reclamação (0,30), porque sua utilização decorre do descumprimento da ADI (0,20), nos termos do Art. 102, inciso I, alínea l, da CRFB/88 ou Art. 988, inciso III, do CPC (0,10).",
+          "valores_permitidos": [
+            0.0,
+            0.3,
+            0.4,
+            0.5,
+            0.6
+          ],
+          "valor_maximo": 0.6,
+          "fundamentos": [
+            "Art. 102, inciso I, alínea l, CRFB/88",
+            "Art. 988, inciso III, CPC"
+          ]
+        },
+        {
+          "ordem": 2,
+          "item": "B",
+          "descricao": "B. Sim, por ter interesse na observância do acórdão proferido na Ação Direta de Inconstitucionalidade, tem legitimidade para utilizar a reclamação (0,55), conforme dispõe o Art. 988 do CPC (0,10).",
+          "valores_permitidos": [
+            0.0,
+            0.55,
+            0.65
+          ],
+          "valor_maximo": 0.65,
+          "fundamentos": [
+            "Art. 988, CPC"
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "questao",
+      "ordem": 3,
+      "enunciado": "Joana, cidadã atuante, no uso dos instrumentos de democracia participativa, requereu ao Prefeito do Município Alfa, no exercício do direito de petição, que praticasse os atos necessários à conservação do Centro Cultural do Município, cuja construção remontava ao Império e apresentava diversas infiltrações, correndo risco de desabamento.\nAo receber o requerimento, o Prefeito Municipal o indeferiu de plano, sob o argumento de que as obras de conservação e reforma dos prédios públicos observavam um cronograma, que já fora por ele delineado há poucos meses, detalhando o que será feito nos próximos anos. Como o Chefe do Poder Executivo municipal, ao seu ver, pode decidir, livremente, que bens reformar, ou não, concluiu que o prédio indicado por Joana não seria reformado em sua gestão.\nSobre a hipótese apresentada, responda aos itens a seguir.\nA) Nas circunstâncias indicadas, o argumento de que o Prefeito Municipal pode escolher livremente os prédios públicos a serem reformados pode prevalecer? (Valor: 0,60)\nB) Qual a ação constitucional passível de ser ajuizada por Joana para que seu objetivo seja alcançado? (Valor: 0,65)\nObs.: o(a) examinando(a) deve fundamentar suas respostas. A mera citação do dispositivo legal não confere pontuação.",
+      "peca_esperada": null,
+      "texto_espelho": "A) Não, pois afronta o dever do Município de promover a proteção do patrimônio histórico-cultural local, nos termos do Art. 30, inciso IX, da CRFB/88.\nB) Como a omissão do Prefeito Municipal mostra-se lesiva à conservação do patrimônio histórico-cultural, é cabível a ação popular, nos termos do Art. 5º, inciso LXXIII, da CRFB/88 ou do Art. 1º, § 1º, da Lei nº 4.717/1965.",
+      "valor_maximo": 1.25,
+      "limite_linhas": 30,
+      "temas": [
+        "cultura e patrimônio",
+        "ações constitucionais"
+      ],
+      "status_validacao": "pendente",
+      "nota_atualizacao": null,
+      "criterios": [
+        {
+          "ordem": 1,
+          "item": "A",
+          "descricao": "A. Não, pois afronta o dever do Município promover a proteção do patrimônio histórico-cultural local (0,50), nos termos do Art. 30, inciso IX ou Art. 23, inciso I ou Art. 23, inciso III ou Art. 23, inciso IV da CRFB/88 (0,10).",
+          "valores_permitidos": [
+            0.0,
+            0.5,
+            0.6
+          ],
+          "valor_maximo": 0.6,
+          "fundamentos": [
+            "Art. 30, inciso IX, CRFB/88",
+            "Art. 23, inciso I, CRFB/88",
+            "Art. 23, inciso III, CRFB/88",
+            "Art. 23, inciso IV, CRFB/88"
+          ]
+        },
+        {
+          "ordem": 2,
+          "item": "B",
+          "descricao": "B. Ação popular (0,40), por ser a omissão do Prefeito lesiva à conservação do patrimônio histórico-cultural (0,15), nos termos do Art. 5º, inciso LXXIII, da CRFB/88 ou do Art. 1º, § 1º, da Lei nº 4.717/1965 (0,10).",
+          "valores_permitidos": [
+            0.0,
+            0.4,
+            0.5,
+            0.55,
+            0.65
+          ],
+          "valor_maximo": 0.65,
+          "fundamentos": [
+            "Art. 5º, inciso LXXIII, CRFB/88",
+            "Art. 1º, § 1º, Lei nº 4.717/1965"
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "questao",
+      "ordem": 4,
+      "enunciado": "A Lei nº XX, do Município Beta, dispôs que são bens do Município todas as terras públicas em seu território sem destinação, que nunca integraram o patrimônio de um particular, ainda que possam estar na sua posse de maneira ilícita, tidas como indispensáveis à proteção de ecossistemas naturais.\nA partir da narrativa acima, responda aos questionamentos a seguir.\nA) A Lei nº XX, do Município Beta, ao atribuir os referidos bens ao Município, é materialmente constitucional? (Valor: 0,65)\nB) Bens da natureza dos descritos na narrativa podem ser objeto de doação a um particular? (Valor: 0,60)\nObs.: o(a) examinando(a) deve fundamentar suas respostas. A mera citação do dispositivo legal não confere pontuação.",
+      "peca_esperada": null,
+      "texto_espelho": "A) Não. A Lei nº XX, do Município Beta, é materialmente inconstitucional, pois os bens descritos são terras devolutas, que podem pertencer à União, nos termos do Art. 20, inciso II, da CRFB/88, ou aos Estados, conforme o Art. 26, inciso IV, da CRFB/88.\nB) Não. Os bens descritos são indisponíveis, nos termos do Art. 225, § 5º, da CRFB/88.",
+      "valor_maximo": 1.25,
+      "limite_linhas": 30,
+      "temas": [
+        "bens públicos",
+        "meio ambiente"
+      ],
+      "status_validacao": "pendente",
+      "nota_atualizacao": null,
+      "criterios": [
+        {
+          "ordem": 1,
+          "item": "A",
+          "descricao": "A. Não. A Lei nº XX, do Município Beta, é materialmente inconstitucional, pois os bens descritos são terras devolutas (0,25), que podem pertencer à União (0,10) ou aos Estados (0,10), nos termos do Art. 20, inciso II, da CRFB/88 (0,10) e conforme o Art. 26, inciso IV, da CRFB/88 (0,10).",
+          "valores_permitidos": [
+            0.0,
+            0.25,
+            0.35,
+            0.45,
+            0.55,
+            0.65
+          ],
+          "valor_maximo": 0.65,
+          "fundamentos": [
+            "Art. 20, inciso II, CRFB/88",
+            "Art. 26, inciso IV, CRFB/88"
+          ]
+        },
+        {
+          "ordem": 2,
+          "item": "B",
+          "descricao": "B. Não. Os bens descritos são indisponíveis (0,50), nos termos do Art. 225, § 5º, da CRFB/88 (0,10).",
+          "valores_permitidos": [
+            0.0,
+            0.5,
+            0.6
+          ],
+          "valor_maximo": 0.6,
+          "fundamentos": [
+            "Art. 225, § 5º, CRFB/88"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,408 @@
+{
+  "exame": 41,
+  "area": "constitucional",
+  "data_prova": "2024-09-22",
+  "arquivo_prova": "OAB 41 - 2024-09-22 - 1 - Prova.pdf",
+  "arquivo_espelho": "OAB 41 - 2024-09-22 - 2 - Espelho definitivo.pdf",
+  "questoes": [
+    {
+      "tipo": "peca",
+      "ordem": 0,
+      "enunciado": "Diversas instituições de ensino brasileiras uniram esforços para o desenvolvimento científico do país, o que acarretaria benefícios não só no plano econômico como também no ambiente social. Como fruto desse movimento, foi submetido à apreciação do Presidente da República um anteprojeto de lei, que veio a ser apresentado ao Poder Legislativo e deu origem à Lei nº XX.\nNos termos do Art. 1º da Lei nº XX, a União deveria alocar mais recursos, observadas as políticas públicas adotadas por esse ente federativo, nos projetos direcionados ao aperfeiçoamento das teorias científicas, o que consubstancia a pesquisa científica básica, e nos projetos que buscam estabelecer padrões de inovação em atividade de interesse da coletividade, o que aponta para a pesquisa científica tecnológica. O Art. 2º, por sua vez, autorizou que a União celebrasse ajustes com os órgãos e as entidades públicas, bem como com entidades privadas, visando, entre outros objetivos, ao compartilhamento de recursos humanos especializados para a execução de projetos de pesquisa, o que ocorreria mediante contrapartida do beneficiário, não necessariamente financeira. Por fim, o Art. 3º estatuiu que a União poderia oferecer estímulos creditícios para a atuação de inventores independentes, de modo a aprimorar o processo criativo e a favorecer o aproveitamento econômico das invenções.\nA publicação da Lei nº XX acarretou uma grande repulsa de setores econômicos, que passaram a defender a sua inconstitucionalidade. Eram basicamente três os argumentos que invocavam para sustentar a sua conclusão: (I) normas dessa natureza deveriam ter sido veiculadas em lei complementar, não em lei ordinária; (II) a isonomia foi flagrantemente afrontada ao se permitir tratamento diferenciado em relação a certos aspectos do saber; e, (III) especificamente em relação ao denominado “compartilhamento de recursos humanos especializados”, alegava-se a ausência de previsão constitucional e a consequente afronta à exigência de prévia aprovação em concurso público para o provimento de cargos públicos, sempre que esse compartilhamento ocorresse entre órgãos públicos.\nEsses argumentos encontraram ressonância em diversos pontos do país, com o correlato ajuizamento de inúmeras ações individuais e coletivas, nas quais a inconstitucionalidade dos artigos 1º a 3º da Lei nº XX era incidentalmente reconhecida, em primeiro e em segundo graus de jurisdição, o que vinha inviabilizando a sua efetiva projeção na realidade.\nSensível aos prejuízos para o interesse social que a não aplicação da Lei nº XX vinha acarretando, o Partido Político Alfa, que contava com representantes no Senado Federal, contratou os seus serviços como advogado(a) e solicitou o ajuizamento da ação constitucional cabível, com o objetivo de que fosse requerido o reconhecimento da plena compatibilidade da Lei nº XX com a CRFB/88.\nRedija a peça processual adequada aos objetivos almejados pelo Partido Político Alfa. (Valor: 5,00)\nObs: a peça deve abranger todos os fundamentos de Direito que possam ser utilizados para dar respaldo à pretensão. A simples menção ou transcrição do dispositivo legal não confere pontuação.",
+      "peca_esperada": "petição inicial de ação declaratória de constitucionalidade",
+      "texto_espelho": "A peça adequada é a petição inicial de ação declaratória de constitucionalidade. A petição deve ser endereçada ao Ministro Presidente do Supremo Tribunal Federal, órgão jurisdicional competente para processar e julgar a referida ação, conforme o Art. 102, inciso I, alínea a, da CRFB/88.\nA ação deve ser proposta pelo Partido Político Alfa. A legitimidade do Partido decorre do disposto no Art. 103, inciso VIII, da CRFB/88.\nDevem ser indicados, na petição inicial, os artigos 1º, 2º e 3º da Lei nº XX, dispositivos cuja constitucionalidade tem sido questionada.\nDeve ser justificado o cabimento da ADC, por se tratar de lei federal, nos ternos do Art. 102, inciso I, alínea a, da CRFB/88 em razão da controvérsia judicial relevante, presente nas diversas decisões que negaram aplicação aos artigos 1º a 3º da Lei nº XX, conforme é exigido pelo Art. 14, inciso III, da Lei nº 9.868/99.\nO examinando deve informar e demonstrar, justificadamente, as normas da CRFB/88 que embasam a constitucionalidade dos artigos 1º a 3º da Lei nº XX, quais sejam:\n(i) A Lei nº XX é constitucional porque:\n(i.i) a matéria inserida na Lei nº XX foi corretamente veiculada em lei ordinária, considerando a não exigência de lei complementar pelo Art. 219-B, § 1º, da CRFB/88;\nA Lei Ordinária nº XX é igualmente constitucional porque:\n(ii.i) em relação ao Art. 1º, o tratamento prioritário da pesquisa científica básica e tecnológica é expressamente determinado pela ordem constitucional, nos termos do Art. 218, § 1º, da CRFB/88; (ii.ii) quanto ao Art. 2º, a União pode firmar instrumentos de cooperação com órgãos e entidades públicos e com entidades privadas, para o compartilhamento de recursos humanos especializados, visando à execução de projetos de pesquisa, conforme dispõe o Art. 219-A da CRFB/88;\n(ii.iii) no que diz respeito ao Art. 3º, o Estado deve estimular a atuação dos inventores independentes, de acordo com o Art. 219, parágrafo único, da CRFB/88;\n(ii.iv) o tratamento diferenciado preconizado pela ordem constitucional não acarreta qualquer mácula à isonomia.\nDeve ser formulado pedido de medida cautelar, com fundamento no Art. 21 da Lei nº 9.868/99, com o objetivo de suspender os processos judiciais em curso até o julgamento do mérito.\nO pedido principal deve ser a declaração de constitucionalidade dos Artigos 1º a 3º da Lei nº XX.\nA petição inicial deve ser instruída com cópias do ato normativo impugnado e dos documentos que comprovem a prolação de decisões judiciais contrárias à constitucionalidade dos Artigos 1º a 3º da Lei nº XX, nos termos do Art. 14, parágrafo único, da Lei nº 9.868/1999.\nPor fim, deve haver o fechamento da petição pelo advogado.",
+      "valor_maximo": 5.0,
+      "limite_linhas": 150,
+      "temas": [
+        "controle de constitucionalidade",
+        "ciência e tecnologia"
+      ],
+      "status_validacao": "pendente",
+      "nota_atualizacao": null,
+      "criterios": [
+        {
+          "ordem": 1,
+          "item": "Endereçamento",
+          "descricao": "1. A petição deve ser encaminhada ao Ministro Presidente do Supremo Tribunal Federal (0,10).",
+          "valores_permitidos": [
+            0.0,
+            0.1
+          ],
+          "valor_maximo": 0.1,
+          "fundamentos": []
+        },
+        {
+          "ordem": 2,
+          "item": "Endereçamento",
+          "descricao": "2. Legitimidade ativa: a ação deve ser proposta pelo Partido Político Alfa (0,10), conforme o disposto no Art. 103, inciso VIII, da CRFB/88 ou Art. 2º, inciso VIII, da Lei nº 9.868/99 (0,10).",
+          "valores_permitidos": [
+            0.0,
+            0.1,
+            0.2
+          ],
+          "valor_maximo": 0.2,
+          "fundamentos": [
+            "Art. 103, inciso VIII, CRFB/88",
+            "Art. 2º, inciso VIII, Lei nº 9.868/99"
+          ]
+        },
+        {
+          "ordem": 3,
+          "item": "Endereçamento",
+          "descricao": "3. Devem ser indicados, na petição inicial, os artigos 1º a 3º da Lei nº XX, dispositivos cuja constitucionalidade tem sido questionada (0,10).",
+          "valores_permitidos": [
+            0.0,
+            0.1
+          ],
+          "valor_maximo": 0.1,
+          "fundamentos": []
+        },
+        {
+          "ordem": 4,
+          "item": "Endereçamento",
+          "descricao": "4. Cabimento da ADC: Medida prevista no Art. 102, inciso I, alínea a, da CRFB/88 (0,10), em razão da controvérsia judicial relevante (0,10), presente nas diversas decisões que negaram aplicação aos artigos 1º a 3º da Lei nº XX, ato normativo federal (0,10), o que atende ao requisito do Art. 14, inciso III, da Lei nº 9.869/99 (0,10). Fundamentos de mérito, em relação à constitucionalidade da Lei federal nº XX",
+          "valores_permitidos": [
+            0.0,
+            0.1,
+            0.2,
+            0.3,
+            0.4
+          ],
+          "valor_maximo": 0.4,
+          "fundamentos": [
+            "Art. 102, inciso I, alínea a, CRFB/88",
+            "Art. 14, inciso III, Lei nº 9.869/99"
+          ]
+        },
+        {
+          "ordem": 5,
+          "item": "Endereçamento",
+          "descricao": "5. A matéria inserida na Lei nº XX foi corretamente veiculada em lei ordinária, considerando a não exigência de lei complementar (0,40), conforme dispõe o Art. 219-B, § 1º, da CRFB/88 (0,10).",
+          "valores_permitidos": [
+            0.0,
+            0.4,
+            0.5
+          ],
+          "valor_maximo": 0.5,
+          "fundamentos": [
+            "Art. 219-B, § 1º, CRFB/88"
+          ]
+        },
+        {
+          "ordem": 6,
+          "item": "Endereçamento",
+          "descricao": "6. Em relação ao Art. 1º, o tratamento prioritário da pesquisa científica básica e tecnológica é expressamente determinado pela ordem constitucional (0,40), nos termos do Art. 218, § 1º, da CRFB/88 (0,10).",
+          "valores_permitidos": [
+            0.0,
+            0.4,
+            0.5
+          ],
+          "valor_maximo": 0.5,
+          "fundamentos": [
+            "Art. 218, § 1º, CRFB/88"
+          ]
+        },
+        {
+          "ordem": 7,
+          "item": "Endereçamento",
+          "descricao": "7. Q uanto ao Art. 2º, a União pode firmar instrumentos de cooperação com órgãos públicos e entidades públicas e privadas, para o compartilhamento de recursos humanos especializados, visando à execução de projetos de pesquisa (0,40), conforme dispõe o Art. 219-A da CRFB/88 (0,10).",
+          "valores_permitidos": [
+            0.0,
+            0.4,
+            0.5
+          ],
+          "valor_maximo": 0.5,
+          "fundamentos": [
+            "Art. 219-A, CRFB/88"
+          ]
+        },
+        {
+          "ordem": 8,
+          "item": "Endereçamento",
+          "descricao": "8. No que diz respeito ao Art. 3º, o Estado deve estimular a atuação dos inventores independentes (0,40), de acordo com o Art. 219, parágrafo único, da CRFB/88 (0,10);",
+          "valores_permitidos": [
+            0.0,
+            0.4,
+            0.5
+          ],
+          "valor_maximo": 0.5,
+          "fundamentos": [
+            "Art. 219, parágrafo único, CRFB/88"
+          ]
+        },
+        {
+          "ordem": 9,
+          "item": "Endereçamento",
+          "descricao": "9. O tratamento diferenciado preconizado pela ordem constitucional não acarreta qualquer mácula à isonomia (0,50). Fundamentos da cautelar",
+          "valores_permitidos": [
+            0.0,
+            0.5
+          ],
+          "valor_maximo": 0.5,
+          "fundamentos": []
+        },
+        {
+          "ordem": 10,
+          "item": "Endereçamento",
+          "descricao": "10. A patente constitucionalidade demonstrada nos fundamentos de mérito (0,20).",
+          "valores_permitidos": [
+            0.0,
+            0.2
+          ],
+          "valor_maximo": 0.2,
+          "fundamentos": []
+        },
+        {
+          "ordem": 11,
+          "item": "Endereçamento",
+          "descricao": "11. O risco na demora, pois estão sendo descumpridas as normas afetas à pesquisa, o que gera grandes prejuízos para o interesse social, considerando a diminuição das pesquisas (0,40). Pedidos:",
+          "valores_permitidos": [
+            0.0,
+            0.4
+          ],
+          "valor_maximo": 0.4,
+          "fundamentos": []
+        },
+        {
+          "ordem": 12,
+          "item": "Endereçamento",
+          "descricao": "12. Pedido cautelar, com o objetivo específico de suspender os processos judiciais em curso (0,20), embasado no Art. 21 da Lei nº 9.868/1999 (0,10).",
+          "valores_permitidos": [
+            0.0,
+            0.2,
+            0.3
+          ],
+          "valor_maximo": 0.3,
+          "fundamentos": [
+            "Art. 21, Lei nº 9.868/1999"
+          ]
+        },
+        {
+          "ordem": 13,
+          "item": "Endereçamento",
+          "descricao": "13. Pedido principal, visando à declaração de constitucionalidade dos artigos 1º a 3º da Lei nº XX (0,30).",
+          "valores_permitidos": [
+            0.0,
+            0.3
+          ],
+          "valor_maximo": 0.3,
+          "fundamentos": []
+        },
+        {
+          "ordem": 14,
+          "item": "Endereçamento",
+          "descricao": "14. A petição inicial deve ser instruída com cópias do ato normativo impugnado (0,10) e dos documentos que comprovem a prolação de decisões judiciais contrárias à constitucionalidade dos artigos 1º a 3º da Lei federal nº XX (0,20), nos termos do Art. 14, parágrafo único, da Lei nº 9.868/1999 (0,10). Fechamento",
+          "valores_permitidos": [
+            0.0,
+            0.1,
+            0.2,
+            0.3,
+            0.4
+          ],
+          "valor_maximo": 0.4,
+          "fundamentos": [
+            "Art. 14, parágrafo único, Lei nº 9.868/1999"
+          ]
+        },
+        {
+          "ordem": 15,
+          "item": "Endereçamento",
+          "descricao": "15. Local ..., Data..., Advogado... e OAB... (0,10).",
+          "valores_permitidos": [
+            0.0,
+            0.1
+          ],
+          "valor_maximo": 0.1,
+          "fundamentos": []
+        }
+      ]
+    },
+    {
+      "tipo": "questao",
+      "ordem": 1,
+      "enunciado": "João dos Santos, vereador no Município Alfa, participou, em Brasília, de um grande evento organizado pelo Partido Político Delta, ao qual estava filiado. Na ocasião, criticou duramente a gestão do prefeito municipal de Alfa, principalmente por direcionar recursos públicos para escolas vinculadas a certas religiões, que não tivessem finalidade lucrativa, e que aplicassem seus excedentes em educação e assegurassem a destinação do seu patrimônio, no caso de encerramento de suas atividades, às escolas comunitárias, filantrópicas ou confessionais, ou ao Poder Público. Para João, apesar da tentativa de atribuir ares de licitude à medida, ela seria francamente contrária ao caráter laico das estruturas estatais de poder, configurando, portanto, ato ilícito.\nAo tomar conhecimento dos fatos, o prefeito informou que adotaria as medidas necessárias para a responsabilização de João, tendo este último afirmado que não poderia ser responsabilizado por suas opiniões.\nSobre o quadro fático narrado, responda aos itens a seguir.\nA) João, nas circunstâncias indicadas, pode vir a ser responsabilizado por suas opiniões a respeito do prefeito do Município Alfa? Justifique. (Valor: 0,65)\nB) Os recursos públicos, na forma descrita no enunciado, podem ser direcionados a escolas vinculadas a certas religiões? Justifique. (Valor: 0,60)\nObs.: o(a) examinando(a) deve fundamentar suas respostas. A mera citação do dispositivo legal não confere pontuação.",
+      "peca_esperada": null,
+      "texto_espelho": "A) Sim, pois as opiniões não foram exaradas na circunscrição do Município Alfa, nos termos do Art. 29, inciso VIII, da CRFB/88.\nB) Sim. A destinação de recursos públicos a escolas confessionais, na forma indicada, é admitida, nos termos do Art. 213, incisos I e II, e/ou do Art. 19, inciso I, ambos da CRFB/88.",
+      "valor_maximo": 1.25,
+      "limite_linhas": 30,
+      "temas": [
+        "Poder Legislativo",
+        "educação"
+      ],
+      "status_validacao": "pendente",
+      "nota_atualizacao": null,
+      "criterios": [
+        {
+          "ordem": 1,
+          "item": "A",
+          "descricao": "A. Sim, pois as opiniões não foram exaradas na circunscrição do Município Alfa (0,55), nos termos do Art. 29, inciso VIII, da CRFB/88 (0,10).",
+          "valores_permitidos": [
+            0.0,
+            0.55,
+            0.65
+          ],
+          "valor_maximo": 0.65,
+          "fundamentos": [
+            "Art. 29, inciso VIII, CRFB/88"
+          ]
+        },
+        {
+          "ordem": 2,
+          "item": "B",
+          "descricao": "B. Sim. A destinação de recursos públicos a escolas confessionais, na forma indicada, é admitida (0,50), nos termos do Art. 213, incisos I e II, e/ou do Art. 19, inciso I, ambos da CRFB/88. (0,10).",
+          "valores_permitidos": [
+            0.0,
+            0.5,
+            0.6
+          ],
+          "valor_maximo": 0.6,
+          "fundamentos": [
+            "Art. 19, inciso I, CRFB/88"
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "questao",
+      "ordem": 2,
+      "enunciado": "A Assembleia Legislativa do Estado Alfa instituiu uma Comissão Parlamentar de Inquérito (CPI) com o objetivo de apurar informações a respeito da desconformidade constitucional dos programas de rádio X, Y e Z, veiculados pelas emissoras Delta, Beta e Gama nos limites do território de Alfa.\nDe acordo com as referidas informações, os programas, em vez de promover a cultura nacional e regional, as ridicularizavam. Havia notícia, ademais, de que estava prestes a ser votado pela CPI requerimento para que fossem ouvidos os proprietários das emissoras, que estariam sujeitos à prisão na hipótese de não comparecimento.\nOs proprietários das emissoras Delta, Beta e Gama contrataram você, como advogado(a), e formularam os questionamentos a seguir.\nA) A Assembleia Legislativa do Estado Alfa pode instituir CPI com o objeto descrito na narrativa? Justifique. (Valor: 0,65)\nB) Em razão dos termos do requerimento que será votado, há alguma ação constitucional passível de ser ajuizada pelos proprietários para que deixem de atender a uma futura convocação da CPI? Justifique. (Valor: 0,60)\nObs.: o(a) examinando(a) deve fundamentar suas respostas. A mera citação do dispositivo legal não confere pontuação.",
+      "peca_esperada": null,
+      "texto_espelho": "A) Não. Como compete ao Congresso Nacional atuar na área de radiodifusão, nos termos do Art. 48, inciso XII, ou do Art. 223, ambos da CRFB/88, não pode ser instaurada Comissão Parlamentar de Inquérito no âmbito da Assembleia Legislativa do Estado Alfa para investigar atividades realizadas nessa área.\nB) Sim. Como há ameaça à liberdade de locomoção, realizada por órgão incompetente, pode ser impetrado habeas corpus, nos termos do Art. 5º, inciso LXVIII, da CRFB/88.",
+      "valor_maximo": 1.25,
+      "limite_linhas": 30,
+      "temas": [
+        "Poder Legislativo",
+        "ações constitucionais"
+      ],
+      "status_validacao": "pendente",
+      "nota_atualizacao": null,
+      "criterios": [
+        {
+          "ordem": 1,
+          "item": "A",
+          "descricao": "A. Não. Compete ao Congresso Nacional, não à Assembleia Legislativa do Estado Alfa, atuar na área de radiodifusão (0,55), nos termos do Art. 48, inciso XII, ou do Art. 223, ambos da CRFB/88 (0,10).",
+          "valores_permitidos": [
+            0.0,
+            0.55,
+            0.65
+          ],
+          "valor_maximo": 0.65,
+          "fundamentos": [
+            "Art. 48, inciso XII, CRFB/88",
+            "Art. 223, CRFB/88"
+          ]
+        },
+        {
+          "ordem": 2,
+          "item": "B",
+          "descricao": "B. Sim. Como há ameaça inconstitucional à liberdade de locomoção (0,15), pode ser impetrado habeas corpus (0,35), nos termos do Art. 5º, inciso LXVIII, da CRFB/88 (0,10).",
+          "valores_permitidos": [
+            0.0,
+            0.15,
+            0.25,
+            0.35,
+            0.45,
+            0.5,
+            0.6
+          ],
+          "valor_maximo": 0.6,
+          "fundamentos": [
+            "Art. 5º, inciso LXVIII, CRFB/88"
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "questao",
+      "ordem": 3,
+      "enunciado": "Maria, jornalista, figurava como demandada em uma ação que tramitava perante a Vara Federal da Seção Judiciária de Alfa.\nEm razão das peculiaridades da causa de pedir, o magistrado titular determinou que Maria apresentasse os dados de identificação das pessoas que lhe forneceram as informações que subsidiaram a realização da reportagem de repercussão internacional, da qual fora a autora.\nPor entender que a determinação não se compatibilizava com a ordem constitucional, o(a) advogado(a) de Maria decidiu impetrar mandado de segurança contra esse ato, o que, pelas peculiaridades do caso, foi considerada a medida mais adequada.\nSobre a hipótese apresentada, responda aos questionamentos a seguir.\nA) Qual é o direito constitucional violado a ser tutelado por meio do mandado de segurança? Justifique. (Valor: 0,60)\nB) Caso a decisão de mérito, a ser proferida no mandado de segurança pelo órgão jurisdicional competente, seja denegatória, qual será o recurso constitucional passível de ser interposto para que a causa seja reapreciada em outra instância? Justifique. (Valor: 0,65)\nObs.: o(a) examinando(a) deve fundamentar suas respostas. A mera citação do dispositivo legal não confere pontuação.",
+      "peca_esperada": null,
+      "texto_espelho": "A) Nos termos do Art. 5º, inciso XIV, ou do Art. 220, § 1º, ambos da CRFB/88, foi violado o direito ao sigilo da fonte.\nB) Poderá ser interposto o recurso ordinário, nos termos do Art. 105, inciso II, alínea b, da CRFB/88, ou Art. 18 da Lei nº 12.016/2009.",
+      "valor_maximo": 1.25,
+      "limite_linhas": 30,
+      "temas": [
+        "direitos fundamentais",
+        "Poder Judiciário"
+      ],
+      "status_validacao": "pendente",
+      "nota_atualizacao": null,
+      "criterios": [
+        {
+          "ordem": 1,
+          "item": "A",
+          "descricao": "A. Foi violado o direito ao sigilo da fonte (0,50), nos termos do Art. 5º, inciso XIV, ou do Art. 220, § 1º, ambos da CRFB/88 (0,10).",
+          "valores_permitidos": [
+            0.0,
+            0.5,
+            0.6
+          ],
+          "valor_maximo": 0.6,
+          "fundamentos": [
+            "Art. 5º, inciso XIV, CRFB/88",
+            "Art. 220, § 1º, CRFB/88"
+          ]
+        },
+        {
+          "ordem": 2,
+          "item": "B",
+          "descricao": "B. Poderá ser interposto o recurso ordinário (0,55), nos termos do Art. 105, inciso II, alínea b, da CRFB/88, ou Art. 18 da Lei nº 12.016/2009 (0,10).",
+          "valores_permitidos": [
+            0.0,
+            0.55,
+            0.65
+          ],
+          "valor_maximo": 0.65,
+          "fundamentos": [
+            "Art. 105, inciso II, alínea b, CRFB/88",
+            "Art. 18, Lei nº 12.016/2009"
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "questao",
+      "ordem": 4,
+      "enunciado": "A sociedade empresária XX, por identificar uma ótima oportunidade de negócios, decidiu instalar uma unidade hospitalar no território do Município Alfa, pois era de conhecimento público a precariedade do serviço oferecido pelo hospital público existente no local.\nCom o objetivo de traçar o devido planejamento, contratou seus serviços como advogado(a) e formulou os questionamentos a seguir.\nA) A exploração econômica da atividade hospitalar é privativa do Poder Público, de modo que deve explorá-la diretamente ou anuir que outrem, como a sociedade empresária XX, o faça? Justifique. (Valor: 0,65)\nB) De modo a aumentar a qualidade do serviço médico prestado às pessoas que contratem seus serviços, a sociedade empresária XX pode obter recursos financeiros do Poder Público, de qualquer esfera de governo? Justifique. (Valor: 0,60)\nObs.: o(a) examinando(a) deve fundamentar suas respostas. A mera citação do dispositivo legal não confere pontuação.",
+      "peca_esperada": null,
+      "texto_espelho": "A) Não. A exploração econômica da atividade hospitalar é livre para a iniciativa privada, nos termos do Art. 199, caput, da CRFB/88.\nB) Não. O Poder Público não pode destinar recursos financeiros à sociedade empresária XX, pois ela tem fins lucrativos, o que decorre do disposto no Art. 199, § 2º, da CRFB/88.",
+      "valor_maximo": 1.25,
+      "limite_linhas": 30,
+      "temas": [
+        "saúde e seguridade social",
+        "ordem econômica"
+      ],
+      "status_validacao": "pendente",
+      "nota_atualizacao": null,
+      "criterios": [
+        {
+          "ordem": 1,
+          "item": "A",
+          "descricao": "A. Não. A exploração econômica da atividade hospitalar é livre para a iniciativa privada (0,55), nos termos do Art. 199, caput, da CRFB/88 (0,10).",
+          "valores_permitidos": [
+            0.0,
+            0.55,
+            0.65
+          ],
+          "valor_maximo": 0.65,
+          "fundamentos": [
+            "Art. 199, caput, CRFB/88"
+          ]
+        },
+        {
+          "ordem": 2,
+          "item": "B",
+          "descricao": "B. Não. O Poder Público não pode destinar recursos financeiros à sociedade empresária XX, pois ela tem fins lucrativos (0,50), o que decorre do disposto no Art. 199, § 2º, da CRFB/88 (0,10).",
+          "valores_permitidos": [
+            0.0,
+            0.5,
+            0.6
+          ],
+          "valor_maximo": 0.6,
+          "fundamentos": [
+            "Art. 199, § 2º, CRFB/88"
+          ]
+        }
+      ]
+    }
+  ]
+}

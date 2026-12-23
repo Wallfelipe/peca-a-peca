@@ -1,0 +1,451 @@
+{
+  "exame": 36,
+  "area": "constitucional",
+  "data_prova": "2022-12-11",
+  "arquivo_prova": "OAB 36 - 2022-12-11 - 1 - Prova.pdf",
+  "arquivo_espelho": "OAB 36 - 2022-12-11 - 2 - Espelho definitivo.pdf",
+  "questoes": [
+    {
+      "tipo": "peca",
+      "ordem": 0,
+      "enunciado": "O potencial turístico do Estado Ômega foi sensivelmente abalado, em decorrência do crescimento da extração de inúmeras substâncias minerais úteis encontradas em seu subsolo. A atividade assim desenvolvida enseja o surgimento de grandes montes, quer de detritos, quer das substâncias minerais extraídas, o que se mostra visualmente incompatível com as belezas naturais existentes nas localidades próximas.\nEm razão desse quadro, foi promulgada a Lei Estadual XX, que dispôs, em seu Art. 1º, que a exploração das referidas atividades econômicas, nas regiões geográficas classificadas como de potencial turístico pela Secretaria de Estado de Turismo, dependeria de prévia autorização ou concessão desse órgão, que somente seria deferida após a realização de audiências públicas com a população diretamente interessada. O Art. 2º, por sua vez, estabeleceu um procedimento abreviado para a expropriação das propriedades privadas, nas quais as substâncias minerais úteis fossem encontradas no subsolo, em montante superior a 50% da área total, preceito no qual se enquadrava a quase totalidade das propriedades existentes. Ressalta-se que o Art. 2º ainda era expresso no sentido de que a indenização devida aos proprietários privados também abrangeria o potencial econômico oferecido pelas substâncias minerais. As sociedades empresárias que exploravam essas atividades econômicas, bem como os proprietários das áreas nas quais eram encontradas as substâncias minerais úteis, constataram que a Lei Estadual XX lhes causaria um imenso impacto: as primeiras por serem obrigadas a paralisar suas atividades, enquanto não obtivessem a autorização exigida no Art. 1º, isto se lograssem êxito em obtê-la; os últimos, corriam o risco de perder suas propriedades, conforme dispunha o Art. 2º.\nPor essa razão, no dia seguinte à publicação desse diploma normativo, procuraram o Partido Político YYY, que contava com representatividade apenas no Senado Federal, e pleitearam o ajuizamento da ação judicial cabível, de modo que a Lei Estadual XX fosse submetida ao controle concentrado de constitucionalidade, permitindo o seu cotejo com a Constituição da República.\nConsiderando a narrativa acima, elabore a petição inicial da medida judicial cabível. (Valor: 5,00)\nObs.: a peça deve abranger todos os fundamentos de Direito que possam ser utilizados para dar respaldo à pretensão. A simples menção ou transcrição do dispositivo legal não confere pontuação.",
+      "peca_esperada": "petição inicial de Ação Direta de Inconstitucionalidade (ADI)",
+      "texto_espelho": "A peça adequada é a petição inicial de Ação Direta de Inconstitucionalidade (ADI).\nA petição deve ser endereçada ao Ministro Presidente do Supremo Tribunal Federal, órgão jurisdicional competente para processar e julgar a referida ação, conforme o Art. 102, inciso I, alínea a, da CRFB/88 c/c. o Art. 1º da Lei nº 9.868/99.\nA ação deve ser proposta pelo Partido Político YYY. A legitimidade do Partido decorre do disposto no Art. 103, inciso VIII, da CRFB/88 ou do Art. 2º, inciso VIII, da Lei nº 9.868/99.\nDeve ser indicado que o ato normativo foi editado com o concurso do Governador e da Assembleia Legislativa do Estado Ômega.\nDeve ser informado o teor do ato normativo estadual impugnado, mais especificamente dos artigos 1º e 2º da Lei Estadual nº XX.\nDeve ser justificado o cabimento da ADI, pois se está perante ato normativo estadual dissonante da Constituição da República, conforme previsto no Art. 102, inciso I, alínea a, da CRFB/88.\nO examinando deve informar e demonstrar, justificadamente, as normas da CRFB/88 violadas, quais sejam:\n(i) pelo Art. 1º da Lei XX, o Art. 22, inciso XII, que confere competência privativa à União para legislar sobre jazidas, minas e outros recursos minerais, pois foi outorgada atribuição, à Secretaria de Estado de Turismo, para autorizar a exploração econômica das substâncias minerais úteis encontradas nas áreas de potencial turístico do Estado;\n(ii) pelo Art. 2º da Lei XX, o Art. 22, inciso II, que confere competência privativa à União para legislar sobre desapropriação, já que o preceito criou um procedimento abreviado de desapropriação;\n(iii) os dois fundamentos acima caracterizam a inconstitucionalidade formal;\n(iv) pelo Art. 1º da Lei XX, o Art. 176, § 1º, ao condicionar a lavra dos recursos minerais à autorização ou concessão da Secretaria de Estado de Turismo, enquanto essa competência é da União.\n(v) Pelo Art. 2º da Lei XX, ao dispor que seria devida aos proprietários privados a indenização pelo potencial econômico das substâncias minerais úteis, quando é sabido que estas últimas pertencem à União, nos termos do Art. 176, caput, ou do Art. 20, inciso IX, ambos da CRFB/88, constituindo propriedade distinta da do solo.\n(vi) Os dois fundamentos acima caracterizam a inconstitucionalidade material.\nAlém dos fundamentos de mérito, também deve ser indicado o embasamento da medida cautelar a ser pleiteada, já que, além da patente inconstitucionalidade, há risco na demora, pois as sociedades empresárias que exploram essas atividades econômicas terão que paralisá-las e os proprietários das áreas nas quais são encontradas as substâncias minerais úteis correm o risco de perder suas propriedades.\nDeve ser formulado pedido de medida cautelar, com fundamento no Art. 10 da Lei nº 9.868/99, com o objetivo específico de sustar a eficácia da Lei Estadual nº XX.\nO pedido principal deve ser a declaração de inconstitucionalidade da Lei Estadual nº XX.\nPor fim, deve haver o fechamento da petição.",
+      "valor_maximo": 5.0,
+      "limite_linhas": 150,
+      "temas": [
+        "controle de constitucionalidade",
+        "competências federativas",
+        "ordem econômica"
+      ],
+      "status_validacao": "pendente",
+      "nota_atualizacao": null,
+      "criterios": [
+        {
+          "ordem": 1,
+          "item": "Endereçamento",
+          "descricao": "1. Ministro Presidente do Supremo Tribunal Federal (0,10).",
+          "valores_permitidos": [
+            0.0,
+            0.1
+          ],
+          "valor_maximo": 0.1,
+          "fundamentos": []
+        },
+        {
+          "ordem": 2,
+          "item": "Endereçamento",
+          "descricao": "2. Autor: a ação deve ser proposta pelo Partido Político YYY (0,20).",
+          "valores_permitidos": [
+            0.0,
+            0.2
+          ],
+          "valor_maximo": 0.2,
+          "fundamentos": []
+        },
+        {
+          "ordem": 3,
+          "item": "Endereçamento",
+          "descricao": "3. Legitimidade ativa: decorre do disposto no Art. 103, inciso VIII, ou no Art. 2º, inciso VIII, da Lei nº 9.868/99 (0,10).",
+          "valores_permitidos": [
+            0.0,
+            0.1
+          ],
+          "valor_maximo": 0.1,
+          "fundamentos": [
+            "Art. 103, inciso VIII, Lei nº 9.868/99",
+            "Art. 2º, inciso VIII, Lei nº 9.868/99"
+          ]
+        },
+        {
+          "ordem": 4,
+          "item": "Endereçamento",
+          "descricao": "4. Deve ser indicado que o ato normativo foi editado com o concurso do Governador (0,10) e da Assembleia Legislativa do Estado Ômega (0,10).",
+          "valores_permitidos": [
+            0.0,
+            0.1,
+            0.2
+          ],
+          "valor_maximo": 0.2,
+          "fundamentos": []
+        },
+        {
+          "ordem": 5,
+          "item": "Endereçamento",
+          "descricao": "5. Ato normativo impugnado: Lei XX do Estado Ômega (0,20).",
+          "valores_permitidos": [
+            0.0,
+            0.2
+          ],
+          "valor_maximo": 0.2,
+          "fundamentos": []
+        },
+        {
+          "ordem": 6,
+          "item": "Endereçamento",
+          "descricao": "6. Cabimento da ADI: ato normativo estadual dissonante da Constituição da República (0,20), conforme previsto no Art. 102, inciso I, alínea a, da CRFB/88 (0,10).",
+          "valores_permitidos": [
+            0.0,
+            0.2,
+            0.3
+          ],
+          "valor_maximo": 0.3,
+          "fundamentos": [
+            "Art. 102, inciso I, alínea a, CRFB/88"
+          ]
+        },
+        {
+          "ordem": 7,
+          "item": "Fundamentos de mérito",
+          "descricao": "7. O Art. 1º da Lei XX violou o Art. 22, inciso XII, da CRFB/88 (0,10), que confere competência privativa à União para legislar sobre jazidas, minas e outros recursos minerais (0,20), pois foi outorgada atribuição à Secretaria de Estado de Turismo, para autorizar a exploração econômica das substâncias minerais úteis encontradas nas áreas de potencial turístico do Estado (0,30);",
+          "valores_permitidos": [
+            0.0,
+            0.2,
+            0.3,
+            0.4,
+            0.5,
+            0.6
+          ],
+          "valor_maximo": 0.6,
+          "fundamentos": [
+            "Art. 22, inciso XII, CRFB/88"
+          ]
+        },
+        {
+          "ordem": 8,
+          "item": "Fundamentos de mérito",
+          "descricao": "8. O Art. 2º da Lei XX violou o Art. 22, inciso II, da CRFB/88 (0,10), que confere competência privativa à União para legislar sobre desapropriação (0,20), já que o preceito criou um procedimento abreviado de desapropriação (0,30);",
+          "valores_permitidos": [
+            0.0,
+            0.2,
+            0.3,
+            0.4,
+            0.5,
+            0.6
+          ],
+          "valor_maximo": 0.6,
+          "fundamentos": [
+            "Art. 22, inciso II, CRFB/88"
+          ]
+        },
+        {
+          "ordem": 9,
+          "item": "Fundamentos de mérito",
+          "descricao": "9. Há vício de inconstitucionalidade formal (0,20).",
+          "valores_permitidos": [
+            0.0,
+            0.2
+          ],
+          "valor_maximo": 0.2,
+          "fundamentos": []
+        },
+        {
+          "ordem": 10,
+          "item": "Fundamentos de mérito",
+          "descricao": "10. O Art. 1º da Lei XX violou o Art. 176, § 1º, da CRFB/88 (0,10), ao condicionar a lavra dos recursos minerais à autorização ou concessão da Secretaria de Estado de Turismo (0,20), enquanto essa competência é da União (0,20).",
+          "valores_permitidos": [
+            0.0,
+            0.2,
+            0.3,
+            0.4,
+            0.5
+          ],
+          "valor_maximo": 0.5,
+          "fundamentos": [
+            "Art. 176, § 1º, CRFB/88"
+          ]
+        },
+        {
+          "ordem": 11,
+          "item": "Fundamentos de mérito",
+          "descricao": "11. O Art. 2º da Lei XX violou o Art. 176, caput, ou o Art. 20, inciso IX, ambos da CRFB/88 (0,10), ao dispor que seria devida aos proprietários privados a indenização pelo potencial econômico das substâncias minerais (0,20), quando é sabido que estas últimas pertencem à União (0,20), constituindo propriedade distinta da do solo (0,10).",
+          "valores_permitidos": [
+            0.0,
+            0.1,
+            0.2,
+            0.3,
+            0.4,
+            0.5,
+            0.6
+          ],
+          "valor_maximo": 0.6,
+          "fundamentos": [
+            "Art. 176, caput, CRFB/88",
+            "Art. 20, inciso IX, CRFB/88"
+          ]
+        },
+        {
+          "ordem": 12,
+          "item": "Fundamentos de mérito",
+          "descricao": "12. Há vício de inconstitucionalidade material (0,20).",
+          "valores_permitidos": [
+            0.0,
+            0.2
+          ],
+          "valor_maximo": 0.2,
+          "fundamentos": []
+        },
+        {
+          "ordem": 13,
+          "item": "Fundamentos da cautelar",
+          "descricao": "13. A patente inconstitucionalidade demonstrada nos fundamentos de mérito (0,10).",
+          "valores_permitidos": [
+            0.0,
+            0.1
+          ],
+          "valor_maximo": 0.1,
+          "fundamentos": []
+        },
+        {
+          "ordem": 14,
+          "item": "Fundamentos da cautelar",
+          "descricao": "14. O risco na demora (0,20), pois as sociedades empresárias que exploram essas atividades econômicas terão que paralisá-las (0,10) e os proprietários das áreas, nas quais se forem encontradas as substâncias minerais úteis, correm o risco de perder suas propriedades (0,10).",
+          "valores_permitidos": [
+            0.0,
+            0.1,
+            0.2,
+            0.3,
+            0.4
+          ],
+          "valor_maximo": 0.4,
+          "fundamentos": []
+        },
+        {
+          "ordem": 15,
+          "item": "Pedidos",
+          "descricao": "15. Pedido cautelar com o objetivo específico de sustar a eficácia da Lei Estadual XX (0,20), embasado no Art. 10 da Lei nº 9.868/99 (0,10).",
+          "valores_permitidos": [
+            0.0,
+            0.2,
+            0.3
+          ],
+          "valor_maximo": 0.3,
+          "fundamentos": [
+            "Art. 10, Lei nº 9.868/99"
+          ]
+        },
+        {
+          "ordem": 16,
+          "item": "Pedidos",
+          "descricao": "16. Pedido principal, visando à declaração de inconstitucionalidade da Lei Estadual XX (0,30).",
+          "valores_permitidos": [
+            0.0,
+            0.3
+          ],
+          "valor_maximo": 0.3,
+          "fundamentos": []
+        },
+        {
+          "ordem": 17,
+          "item": "Fechamento",
+          "descricao": "17. Data, local, advogado e OAB (0,10).",
+          "valores_permitidos": [
+            0.0,
+            0.1
+          ],
+          "valor_maximo": 0.1,
+          "fundamentos": []
+        }
+      ]
+    },
+    {
+      "tipo": "questao",
+      "ordem": 1,
+      "enunciado": "Maria, tendo preenchido os requisitos exigidos para o ingresso em curso de nível superior da Universidade Estadual do Estado Sigma, foi informada que deveria providenciar o pagamento da taxa de matrícula para que sua inscrição pudesse ser efetivada.\nIrresignada com a informação, Maria manejou todos os recursos administrativos existentes, esgotando a via administrativa, mas não obteve êxito no reconhecimento de que o pagamento era indevido, embora tivesse argumentado com a existência de súmula vinculante em sentido diverso.\nA) A taxa de matrícula cobrada pela Universidade Estadual do Estado Sigma é materialmente compatível com a CRFB/88? Justifique. (Valor: 0,60)\nB) A questão pode ser diretamente submetida à apreciação do Supremo Tribunal Federal? Justifique. (Valor: 0,65)\nObs.: o(a) examinando(a) deve fundamentar suas respostas. A mera citação do dispositivo legal não confere pontuação.",
+      "peca_esperada": null,
+      "texto_espelho": "A) Não, por violar o princípio da gratuidade do ensino público em estabelecimentos oficiais, nos termos do Art. 206, inciso IV, da CRFB/88 ou da Súmula Vinculante 12.\nB) Sim, é cabível a reclamação endereçada ao Supremo Tribunal Federal por ter sido violada a Súmula Vinculante 12, nos termos do Art. 103-A, § 2º, da CRFB/88 ou do Art. 7º, caput, da Lei nº 11.417/06 ou do Art. 988, inciso III, do CPC, e esgotada a instância administrativa, conforme dispõe o Art. 7º, § 1º, da Lei nº 11.417/06.",
+      "valor_maximo": 1.25,
+      "limite_linhas": 30,
+      "temas": [
+        "educação",
+        "súmula vinculante e reclamação"
+      ],
+      "status_validacao": "pendente",
+      "nota_atualizacao": null,
+      "criterios": [
+        {
+          "ordem": 1,
+          "item": "A",
+          "descricao": "A. Não. A cobrança viola o princípio da gratuidade do ensino público em estabelecimentos oficiais (0,50), nos termos do Art. 206, inciso IV, da CRFB/88 ou da Súmula Vinculante 12 (0,10).",
+          "valores_permitidos": [
+            0.0,
+            0.5,
+            0.6
+          ],
+          "valor_maximo": 0.6,
+          "fundamentos": [
+            "Art. 206, inciso IV, CRFB/88"
+          ]
+        },
+        {
+          "ordem": 2,
+          "item": "B",
+          "descricao": "B. Sim. Cabe a reclamação endereçada ao Supremo Tribunal Federal, por ter sido violada a Súmula Vinculante 12 (0,25), nos termos do Art. 103-A, § 2º, da CRFB/88 ou do Art. 7º, caput, da Lei nº 11.417/06 ou do Art. 988, inciso III, do CPC (0,10), e esgotada a instância administrativa (0,20), conforme dispõe o Art. 7º, § 1º, da Lei nº 11.417/06 (0,10).",
+          "valores_permitidos": [
+            0.0,
+            0.2,
+            0.25,
+            0.3,
+            0.35,
+            0.45,
+            0.55,
+            0.65
+          ],
+          "valor_maximo": 0.65,
+          "fundamentos": [
+            "Art. 103-A, § 2º, CRFB/88",
+            "Art. 7º, caput, Lei nº 11.417/06",
+            "Art. 988, inciso III, CPC",
+            "Art. 7º, § 1º, Lei nº 11.417/06"
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "questao",
+      "ordem": 2,
+      "enunciado": "Egberto, que residia no Município Alfa, teve sérios problemas de saúde e, em razão da precariedade do serviço disponibilizado à população nesse ente federativo, procurou atendimento médico no Município Beta, contíguo àquele em que residia.\nAo chegar ao posto de atendimento médico, o Diretor negou-se, por escrito, a recebê-lo, sob o argumento de que as despesas do posto eram custeadas pelos impostos pagos exclusivamente pelos munícipes de Beta. Como necessitava de um tratamento contínuo, por vários meses, Egberto ficou preocupado com a negativa.\nSobre o fato descrito, responda aos itens a seguir.\nA) Foi correta a decisão do Diretor, à luz da ordem constitucional, ao negar-se a atender Egberto? (Valor: 0,65)\nB) Com o objetivo de obter atendimento médico, qual é a ação constitucional que Egberto pode ajuizar? (Valor: 0,60)\nObs.: o(a) examinando(a) deve fundamentar suas respostas. A mera citação do dispositivo legal não confere pontuação.",
+      "peca_esperada": null,
+      "texto_espelho": "A) A decisão do Diretor foi incorreta. A saúde é direito de todos e dever do Estado, conforme o Art. 6º, caput, ou Art. 194, parágrafo único, inciso I ou Art. 196, caput, ou Art. 198, inciso II, todos da CRFB/88; ou todos devem ser tratados com igualdade, na forma do Art. 5º, caput, da CRFB/88; ou os entes federativos não podem criar preferências entre brasileiros, nos termos do Art. 19, III, da CRFB/88.\nB) Como a decisão afrontou a ordem constitucional, sendo violado o direito líquido e certo de Egberto a receber o atendimento médico, e há prova escrita de sua existência, é cabível a impetração do mandado de segurança, nos termos do Art. 5º, inciso LXIX, da CRFB/88 ou do Art. 1º da Lei nº 12.016/09.",
+      "valor_maximo": 1.25,
+      "limite_linhas": 30,
+      "temas": [
+        "saúde e seguridade social",
+        "direitos fundamentais"
+      ],
+      "status_validacao": "pendente",
+      "nota_atualizacao": null,
+      "criterios": [
+        {
+          "ordem": 1,
+          "item": "A",
+          "descricao": "A. Não, pois a saúde é direito de todos e dever do Estado, não podendo ser negada (0,55), conforme o Art. 6º, caput, ou Art. 194, parágrafo único, inciso I ou Art. 196, caput, ou Art. 198, inciso II, todos da CRFB/88 (0,10); ou Não, pois todos devem ser tratados com igualdade (0,55) na forma do Art. 5º, caput, da CRFB/88, (0,10); ou Não, pois os entes federativos não podem criar preferências entre brasileiros,(0,55) nos termos do Art. 19, inciso III, da CRFB/88 (0,10).",
+          "valores_permitidos": [
+            0.0,
+            0.55,
+            0.65
+          ],
+          "valor_maximo": 0.65,
+          "fundamentos": [
+            "Art. 6º, caput, CRFB/88",
+            "Art. 194, parágrafo único, inciso I, CRFB/88",
+            "Art. 196, caput, CRFB/88",
+            "Art. 198, inciso II, CRFB/88",
+            "Art. 5º, caput, CRFB/88",
+            "Art. 19, inciso III, CRFB/88"
+          ]
+        },
+        {
+          "ordem": 2,
+          "item": "B",
+          "descricao": "B. É cabível a impetração de mandado de segurança (0,20), pois houve violação de direito líquido e certo (0,20) e há prova escrita de sua existência (0,10), nos termos do Art. 5º, inciso LXIX, da CRFB/88 ou do Art. 1º da Lei nº 12.016/09 (0,10).",
+          "valores_permitidos": [
+            0.0,
+            0.2,
+            0.3,
+            0.4,
+            0.5,
+            0.6
+          ],
+          "valor_maximo": 0.6,
+          "fundamentos": [
+            "Art. 5º, inciso LXIX, CRFB/88",
+            "Art. 1º, Lei nº 12.016/09"
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "questao",
+      "ordem": 3,
+      "enunciado": "A Associação dos Empresários, constituída há dez anos, ingressou com ação popular em face do Prefeito do Município Beta, argumentando que causara dano ao meio ambiente, pois entendiam que a área estabelecida no território do referido Município, para o exercício da atividade de garimpagem, em forma associativa, comprometia a paisagem local, o que poderia gerar prejuízos para a atividade turística. Acresça-se que a definição da respectiva área fora realizada pelo ente federativo competente, conforme previsto na ordem constitucional, com observância da sistemática vigente.\nA) A Associação tem legitimidade para ajuizar a ação? (Valor: 0,60)\nB) O Prefeito Municipal pode figurar no polo passivo da ação? (Valor: 0,65)\nObs.: o(a) examinando(a) deve fundamentar suas respostas. A mera citação do dispositivo legal não confere pontuação.",
+      "peca_esperada": null,
+      "texto_espelho": "A) Não. A ação popular somente pode ser ajuizada pelos cidadãos, conforme dispõe o Art. 5º, inciso LXXIII, da CRFB/1988 ou o Art. 1º da Lei nº 4.717/1965.\nB) Não. O ato que estabelece as áreas para o exercício da atividade de garimpagem, em forma associativa, é de competência da União, nos termos do Art. 21, inciso XXV, da CRFB/88, logo não pode ser atribuído ao Prefeito Municipal.",
+      "valor_maximo": 1.25,
+      "limite_linhas": 30,
+      "temas": [
+        "ações constitucionais",
+        "competências federativas"
+      ],
+      "status_validacao": "pendente",
+      "nota_atualizacao": null,
+      "criterios": [
+        {
+          "ordem": 1,
+          "item": "A",
+          "descricao": "A. Não. A ação popular somente pode ser ajuizada pelos cidadãos (0,50), conforme dispõe o Art. 5º, inciso LXXIII, da CRFB/1988 ou o Art. 1º da Lei nº 4.717/1965 (0,10).",
+          "valores_permitidos": [
+            0.0,
+            0.5,
+            0.6
+          ],
+          "valor_maximo": 0.6,
+          "fundamentos": [
+            "Art. 5º, inciso LXXIII, CRFB/1988",
+            "Art. 1º, Lei nº 4.717/1965"
+          ]
+        },
+        {
+          "ordem": 2,
+          "item": "B",
+          "descricao": "B. Não. O ato que estabelece as áreas para o exercício da atividade de garimpagem, em forma associativa, é de competência da União (0,55), nos termos do Art. 21, inciso XXV, da CRFB/1988 (0,10).",
+          "valores_permitidos": [
+            0.0,
+            0.55,
+            0.65
+          ],
+          "valor_maximo": 0.65,
+          "fundamentos": [
+            "Art. 21, inciso XXV, CRFB/1988"
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "questao",
+      "ordem": 4,
+      "enunciado": "Maria, ao iniciar as tratativas para a obtenção de um empréstimo junto a uma instituição financeira, foi surpreendida com a informação de que não poderia ser beneficiada por um programa de juros mais baixos, que era oferecido às pessoas que não figuravam como proprietárias de nenhum imóvel. Afinal, de acordo com o cadastro mantido pelo Município Alfa, Maria figurava como proprietária de diversos imóveis.\nMaria, por tal razão, compareceu à repartição municipal competente e solicitou que fossem fornecidas todas as informações relacionadas a ela, o que foi negado sob o argumento de que, por força da Lei municipal nº XX, tais informações eram “sigilosas” para pessoas a que se referiam, somente sendo fornecidas às pessoas jurídicas cadastradas, públicas ou privadas. Irresignada, Maria interpôs todos os recursos administrativos cabíveis, mas não logrou êxito em reformar a decisão, que reputava ser manifestamente ilegal.\nA partir da narrativa acima, responda aos questionamentos a seguir.\nA) A Lei municipal nº XX, ao estabelecer o sigilo, é materialmente compatível com a Constituição da República de 1988? Justifique. (Valor: 0,65)\nB) Qual é a ação constitucional passível de ser utilizada por Maria para assegurar que ela tenha conhecimento das informações referidas na narrativa, considerando que a Lei municipal nº XX dispõe sobre o sigilo? Justifique. (Valor: 0,60)\nObs.: o(a) examinando(a) deve fundamentar suas respostas. A mera citação do dispositivo legal não confere pontuação.",
+      "peca_esperada": null,
+      "texto_espelho": "A) Não. A Lei municipal nº XX é materialmente inconstitucional, pois se trata de informação pessoal, de modo que o sigilo não pode ser oposto à própria pessoa a que se refere, o que afronta o Art. 5º, inciso XXXIII, da CRFB/88.\nB) A ação constitucional passível de ser utilizada por Maria é o habeas data, nos termos do Art. 5º, inciso LXXII, alínea a, da CRFB/88 ou do Art. 7º, inciso I, da Lei nº 9.507/97.",
+      "valor_maximo": 1.25,
+      "limite_linhas": 30,
+      "temas": [
+        "direitos fundamentais",
+        "ações constitucionais"
+      ],
+      "status_validacao": "pendente",
+      "nota_atualizacao": null,
+      "criterios": [
+        {
+          "ordem": 1,
+          "item": "A",
+          "descricao": "A. Não. A Lei municipal nº XX é materialmente inconstitucional, pois se trata de informação pessoal (0,55), conforme ressalta o Art. 5º, inciso XXXIII, da CRFB/88 (0,10).",
+          "valores_permitidos": [
+            0.0,
+            0.55,
+            0.65
+          ],
+          "valor_maximo": 0.65,
+          "fundamentos": [
+            "Art. 5º, inciso XXXIII, CRFB/88"
+          ]
+        },
+        {
+          "ordem": 2,
+          "item": "B",
+          "descricao": "B. A ação constitucional passível de ser utilizada por Maria é o habeas data, (0,50) nos termos do Art. 5º, inciso LXXII, alínea a, da CRFB/88 ou do Art. 7º, inciso I, da Lei nº 9.507/1997 (0,10).",
+          "valores_permitidos": [
+            0.0,
+            0.5,
+            0.6
+          ],
+          "valor_maximo": 0.6,
+          "fundamentos": [
+            "Art. 5º, inciso LXXII, alínea a, CRFB/88",
+            "Art. 7º, inciso I, Lei nº 9.507/1997"
+          ]
+        }
+      ]
+    }
+  ]
+}
