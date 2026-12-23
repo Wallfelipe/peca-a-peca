@@ -7,7 +7,7 @@ export const metadata: Metadata = { title: "Entrar" };
 
 const MOTIVOS: Record<string, EstadoAcesso> = {
   perfil: { erro: "Sua conta ainda não tem um perfil. Peça a liberação a quem administra." },
-  confirmado: { aviso: "E-mail confirmado. Entre com sua senha para começar." },
+  confirmado: { aviso: "E-mail confirmado. Entre com sua senha. O acesso é liberado depois da aprovação." },
   link: { erro: "Esse link venceu ou já foi usado. Entre com sua senha ou peça outro link.", reenviar: true },
 };
 

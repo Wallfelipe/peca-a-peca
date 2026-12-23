@@ -57,7 +57,7 @@ export async function criarConta(_: EstadoAcesso, dados: FormData): Promise<Esta
     redirect("/");
   }
   return {
-    aviso: "Enviamos um link de confirmação para o seu e-mail. Abra o link para começar a treinar. Se você já tem conta, use a aba Entrar.",
+    aviso: "Enviamos um link de confirmação para o seu e-mail. Depois de confirmar, sua conta passa por aprovação antes do primeiro treino. Se você já tem conta, use a aba Entrar.",
     nome, email, reenviar: true,
   };
 }

@@ -8,6 +8,7 @@ import { Resposta } from "@/componentes/resposta";
 import {
   buscarEnvio, buscarResultado, listarTentativas, pontosPorCriterio, type Envio, type Resultado,
 } from "@/lib/correcoes";
+import { ERROS } from "@/lib/erros";
 import { pontos } from "@/lib/formato";
 import { encerrarParadas } from "@/lib/motor/corrigir";
 import { maisRecente, situacaoRefazer, tentativaAnterior } from "@/lib/refazer";
@@ -23,13 +24,6 @@ const ETAPAS = [
   ["correcao", "Comparando com o espelho"],
   ["conferencia", "Conferindo a nota"],
 ];
-
-const ERROS: Record<string, string> = {
-  peca_inadequada: "Peça inadequada", enderecamento: "Endereçamento", legitimidade: "Legitimidade",
-  cabimento: "Cabimento", tese_ausente: "Tese ausente", tese_incorreta: "Tese incorreta",
-  fundamento_ausente: "Fundamento ausente", fundamento_incorreto: "Fundamento incorreto",
-  pedido_incompleto: "Pedido incompleto", fechamento: "Fechamento", resposta_incompleta: "Resposta incompleta",
-};
 
 const UUID = /^[0-9a-f]{8}(-[0-9a-f]{4}){3}-[0-9a-f]{12}$/i;
 

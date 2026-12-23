@@ -3,8 +3,9 @@
 Uso: python scripts/carregar_provas.py [45 46 ...]
 Lê SUPABASE_URL e SUPABASE_SERVICE_ROLE_KEY do ambiente ou do arquivo .env.
 
-Pode ser repetido. Uma questão que já tem respostas não tem enunciado,
-espelho nem critérios alterados: só o status, a nota e os temas.
+Pode ser repetido. Uma questão que já tem respostas, ou que um admin já
+conferiu, só tem os temas atualizados. A situação de uma questão que já está
+no banco nunca muda aqui: quem decide é o admin, em /admin/provas.
 """
 
 import json
@@ -75,12 +76,14 @@ def carregar(banco, exame):
     })[0]["id"]
     for q in exame["questoes"]:
         situacao = {k: q[k] for k in ("status_validacao", "nota_atualizacao", "temas")}
-        atual = banco.chamar("GET", f"questoes?select=id&exame_id=eq.{exame_id}&ordem=eq.{q['ordem']}")
+        atual = banco.chamar("GET", f"questoes?select=id,status_validacao&exame_id=eq.{exame_id}&ordem=eq.{q['ordem']}")
         questao_id = atual[0]["id"] if atual else None
         respondida = questao_id and banco.chamar(
             "GET", f"submissoes?select=id&questao_id=eq.{questao_id}&limit=1")
-        if respondida:
-            print(f"  ordem {q['ordem']}: já tem respostas, atualizo só status, nota e temas")
+        if atual:
+            situacao = {"temas": q["temas"]}
+        if respondida or (atual and atual[0]["status_validacao"] != "pendente"):
+            print(f"  ordem {q['ordem']}: já respondida ou conferida, atualizo só os temas")
         else:
             campos = ("tipo", "ordem", "enunciado", "peca_esperada", "texto_espelho",
                       "valor_maximo", "limite_linhas")

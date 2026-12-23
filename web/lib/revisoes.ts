@@ -23,7 +23,7 @@ const QUESTAO = "questoes!inner(tipo, ordem, exames!inner(numero)";
 const nomear = (q: { tipo: string; ordem: number; exames: { numero: number } }) =>
   `${q.tipo === "peca" ? "Peça" : `Questão ${q.ordem}`}, ${q.exames.numero}º Exame`;
 
-/** Pendentes, da mais antiga para a mais nova. Só chame depois de exigirRevisor. */
+/** Pendentes, da mais antiga para a mais nova. Só chame depois de exigirAdmin. */
 export async function listarFila(): Promise<ItemFila[]> {
   const { data, error } = await banco()
     .from("revisoes")

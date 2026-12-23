@@ -76,7 +76,7 @@ export function Formulario({ inicial }: { inicial: EstadoAcesso }) {
           <Reenviar estado={login} ocupado={entrando} />
         </div>
         <p className="text-apoio text-pretty text-cinza">
-          Ao criar sua conta, você recebe 1 correção completa gratuita para testar o espelho.
+          Depois da aprovação da sua conta, você recebe 1 correção completa gratuita para testar o espelho.
         </p>
       </form>
 
@@ -84,7 +84,7 @@ export function Formulario({ inicial }: { inicial: EstadoAcesso }) {
         action={acaoCriar} className="flex flex-col gap-4 lg:gap-6 [&[hidden]]:hidden">
         <div className="flex flex-col gap-1">
           <h2 className="text-titulo-m">Comece seu primeiro treino hoje</h2>
-          <p className="text-apoio text-cinza">Crie sua conta em menos de um minuto, sem cartão de crédito.</p>
+          <p className="text-apoio text-cinza">Crie sua conta sem cartão de crédito. O acesso é liberado depois da aprovação.</p>
         </div>
         <Campo rotulo="Nome completo" name="nome" autoComplete="name" maxLength={120}
           placeholder="Como prefere ser chamada" defaultValue={cadastro.nome} />

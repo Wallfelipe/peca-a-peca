@@ -52,7 +52,7 @@ combine ícone, palavra e preenchimento:
 - Barra superior branca com linha inferior fina: nome "Peça a Peça" à
   esquerda e menu Início, Provas, Progresso. O item ativo tem um traço
   vermelho embaixo.
-- Só o perfil de revisor vê também Revisão e Monitoramento.
+- Só o admin vê também Admin, com as abas Usuários, Provas e Revisão.
 - Espaçamento generoso, em múltiplos de 8px. Alinhamento à esquerda.
 - Textos longos com no máximo 70 caracteres por linha.
 

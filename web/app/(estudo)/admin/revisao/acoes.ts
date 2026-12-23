@@ -2,13 +2,13 @@
 
 import { revalidatePath } from "next/cache";
 import { redirect } from "next/navigation";
-import { exigirRevisor } from "@/lib/sessao";
+import { exigirAdmin } from "@/lib/sessao";
 import { banco } from "@/lib/supabase";
 
 export type EstadoRevisao = { erro: string } | null;
 
 export async function resolver(_: EstadoRevisao, dados: FormData): Promise<EstadoRevisao> {
-  const revisor = await exigirRevisor();
+  const admin = await exigirAdmin();
   const revisao = Number(dados.get("revisao"));
   const decisao = dados.get("decisao") === "alterada" ? "alterada" : "mantida";
   const comentario = String(dados.get("comentario") ?? "").trim().slice(0, 2000);
@@ -17,7 +17,7 @@ export async function resolver(_: EstadoRevisao, dados: FormData): Promise<Estad
     [...dados].filter(([k]) => k.startsWith("criterio-")).map(([k, v]) => [k.slice(9), Number(v)]));
   // As regras de nota ficam no banco, para valer em qualquer caminho.
   const { error } = await banco().rpc("resolver_revisao", {
-    revisao, revisor: revisor.id, nova_decisao: decisao, texto: comentario,
+    revisao, revisor: admin.id, nova_decisao: decisao, texto: comentario,
     pontos: decisao === "alterada" ? pontos : null,
   });
   if (error) {
@@ -27,6 +27,6 @@ export async function resolver(_: EstadoRevisao, dados: FormData): Promise<Estad
     console.error(`Revisão ${revisao}: ${error.message}`);
     return { erro: "Não foi possível salvar. Tente de novo." };
   }
-  revalidatePath("/revisao");
-  redirect("/revisao?salva=1");
+  revalidatePath("/admin/revisao");
+  redirect("/admin/revisao?salva=1");
 }

@@ -1,6 +1,6 @@
 import "server-only";
 import { STATUS_VISIVEIS } from "./questoes";
-import type { Tentativa } from "./refazer";
+import type { TentativaProva } from "./progresso";
 import { banco, clienteSessao } from "./supabase";
 
 // Dados de uma pessoa são lidos com o login dela: mesmo que uma consulta daqui
@@ -148,7 +148,7 @@ export async function buscarResultado(envio: Envio): Promise<Resultado> {
   };
 }
 
-export type TentativaNomeada = Tentativa & { titulo: string };
+export type TentativaNomeada = TentativaProva;
 
 /** Tentativas da própria pessoa, de uma questão ou de todas. */
 export async function listarTentativas(usuario: string, questao?: number): Promise<TentativaNomeada[]> {
@@ -166,8 +166,22 @@ export async function listarTentativas(usuario: string, questao?: number): Promi
   return (data as unknown as (Linha & { questao_id: number; criado_em: string })[]).map((l) => ({
     id: l.id, questaoId: l.questao_id, status: l.status, criadoEm: l.criado_em,
     nota: l.correcoes ? Number(l.correcoes.nota_final) : null, notaMaxima: Number(l.questoes.valor_maximo),
+    exame: l.questoes.exames.numero, ordem: l.questoes.ordem,
     titulo: `${l.questoes.tipo === "peca" ? "Peça" : `Questão ${l.questoes.ordem}`}, ${l.questoes.exames.numero}º Exame`,
   }));
+}
+
+export type ErroRecorrente = { tipo: string; pontos: number; respostas: number };
+
+/** O que mais tira pontos da própria pessoa, do maior para o menor. */
+export async function errosRecorrentes(usuario: string): Promise<ErroRecorrente[]> {
+  const { data, error } = await (await clienteSessao())
+    .from("vw_erros_recorrentes")
+    .select("tipo_erro, pontos_perdidos, respostas_afetadas")
+    .eq("usuario_id", usuario)
+    .order("pontos_perdidos", { ascending: false });
+  if (error) throw new Error(`Falha ao ler os erros recorrentes: ${error.message}`);
+  return data.map((l) => ({ tipo: l.tipo_erro, pontos: Number(l.pontos_perdidos), respostas: Number(l.respostas_afetadas) }));
 }
 
 /** Pontos por critério de uma tentativa que veio de listarTentativas. */

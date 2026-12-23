@@ -2,7 +2,7 @@ import { createServerClient } from "@supabase/ssr";
 import { NextResponse, type NextRequest } from "next/server";
 import { env, opcoesCookie } from "./lib/env";
 
-/** Renova a sessão e manda quem não entrou para /acesso. O papel é conferido nas páginas. */
+/** Renova a sessão e manda quem não entrou para /acesso. O papel e a aprovação são conferidos nas páginas. */
 export async function proxy(request: NextRequest) {
   const { pathname, searchParams } = request.nextUrl;
   // Se o endereço de retorno não estiver liberado no Supabase, o link de

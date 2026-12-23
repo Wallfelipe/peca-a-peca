@@ -14,7 +14,7 @@ export default async function Estudo({ children }: LayoutProps<"/">) {
             <span className="hidden max-w-48 truncate text-apoio text-cinza sm:block">{perfil.nome}</span>
             <button className="elo min-h-11 text-rotulo">Sair</button>
           </form>
-          <div className="col-span-2 md:col-span-1"><Menu revisor={perfil.papel === "revisor"} /></div>
+          <div className="col-span-2 md:col-span-1"><Menu admin={perfil.papel === "admin"} /></div>
         </div>
       </header>
       <main className="mx-auto flex max-w-[1200px] flex-col gap-8 px-4 py-6 md:gap-12 md:px-6 md:py-12">

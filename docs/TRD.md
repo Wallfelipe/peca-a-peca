@@ -390,10 +390,24 @@ grant execute on function match_documents to service_role;
 
 A migração `002_perfis.sql` (22/12/2026) acrescenta o login por perfil:
 
-- `perfis`: uma linha por pessoa, ligada a `auth.users`, com `nome` e `papel` (`estudante` ou `revisor`). O papel é dado à mão. Conta sem perfil não acessa nada.
+- `perfis`: uma linha por pessoa, ligada a `auth.users`, com `nome` e `papel` (`estudante` ou `revisor`). A migração `007_papeis.sql` troca esses papéis por `admin`, `user` e `pending_approval` (veja abaixo). Conta sem perfil não acessa nada.
 - `submissoes.usuario_id`: obrigatório quando `origem = 'estudante'`.
 - `revisoes.revisor_id`: quem decidiu a revisão.
 - `vw_erros_recorrentes`: ganha `usuario_id`. Leia com o login da pessoa e filtre por ele mesmo assim. A migração `005_ultima_tentativa.sql` faz a visão contar só a tentativa confiável mais recente de cada questão, para um erro já superado não continuar pesando.
+
+A migração `007_papeis.sql` (23/12/2026) define os três papéis:
+
+| Papel | O que faz |
+|---|---|
+| `admin` | Aprova e suspende pessoas, define outros admins, confere provas e resolve revisões. Também treina |
+| `user` | Responde questões e vê só as próprias correções e métricas |
+| `pending_approval` | Criou a conta e espera um admin. Só vê a tela de espera |
+
+- Toda conta nova nasce `pending_approval`. `revisor` virou `admin`, e `estudante` virou `user`.
+- Só `definir_papel` muda um papel. Ela confere se o autor é admin e impede alguém de mudar o próprio papel, então sempre sobra um admin.
+- `papel_alterado_em` e `papel_alterado_por` registram a última decisão. `pending_approval` com `papel_alterado_em` preenchido é acesso suspenso.
+- `private.acesso_liberado()` entra nas regras do banco: conta pendente ou suspensa não lê nada, nem o que era dela.
+- O primeiro admin é definido no banco: `update perfis set papel = 'admin' where id = '<id da pessoa>';`
 
 A migração `003_motor.sql` (22/12/2026) troca `execucoes.execucao_n8n` por `execucao_id`, cria `submissoes.etapa`, impede trecho repetido em `documents` e cria `gravar_correcao`, que grava correção, critérios, fontes e revisão em uma transação.
 
@@ -450,6 +464,8 @@ Depois, uma pessoa compara o JSON com o PDF e muda `status_validacao` para `vali
 ### 5.3 Ordem
 Os 15 exames (33 a 47) estão carregados como `pendente`. Confira primeiro os 3 mais recentes, que servem para testar a correção, e depois os outros 12.
 
+A situação de cada questão (`pendente`, `validada` ou `desatualizada`) é decidida pelo admin em `/admin/provas`. Recarregar com `carregar_provas.py` não muda a situação, e uma questão já conferida ou respondida só recebe temas novos.
+
 Os temas ficam em `dados/temas.json`, com o principal primeiro, e só podem usar os tópicos de `dados/topicos.json`, agrupados por área do Direito Constitucional. Foram classificados por IA a partir do enunciado e do espelho e precisam de conferência humana. O resumo por tópico e por exame está em `docs/TOPICOS.md`. O site nunca os mostra antes da correção.
 
 ---
@@ -500,7 +516,7 @@ Para `questao` e `espelho`, inclua `exame` e `questao_id`.
 | Corrigir resposta | `web/lib/motor/corrigir.ts` | Envio na tela Escrever | Pronto |
 | Tratar erros | `web/lib/motor/corrigir.ts` | Automático | Pronto, falta o aviso externo |
 | Servidor MCP | `web/app/api/mcp` | Cliente MCP | A fazer |
-| Resolver revisão | `web/app/(estudo)/revisao` | Revisor | Pronto |
+| Resolver revisão | `web/app/(estudo)/admin/revisao` | Admin | Pronto |
 | Avaliar qualidade | Script | Manual | A fazer |
 
 ### 7.1 Indexar conhecimento
@@ -570,7 +586,7 @@ Submissões paradas há mais de 10 minutos também viram `falhou`, na próxima v
 Falta definir o canal de aviso ao Wallace.
 
 ### 7.6 Resolver revisão
-A migração `004_revisao.sql` cria `contestar_correcao`, `resolver_revisao` e a coluna `revisoes.contestacao`. Cada pessoa contesta uma correção uma única vez, com motivo. O comentário do revisor é obrigatório quando a nota muda ou quando há contestação. Só `papel = 'revisor'` decide, e o banco confere isso.
+A migração `004_revisao.sql` cria `contestar_correcao`, `resolver_revisao` e a coluna `revisoes.contestacao`. Cada pessoa contesta uma correção uma única vez, com motivo. O comentário do admin é obrigatório quando a nota muda ou quando há contestação. Só `papel = 'admin'` decide, e o banco confere isso.
 
 Recebe `correcao_id`, `decisao`, `comentario` e os pontos ajustados. Valida cada valor em `valores_permitidos`, recalcula a nota final, preserva `pontos_ia` e `nota_ia`, e muda a situação para `revisada`. Em `peca_inadequada` confirmada, a nota final é zero.
 
@@ -653,10 +669,13 @@ Seguir `docs/DESIGN.md` e as telas do Stitch: Acesso, Início, Provas, Escrever,
 | Ação `enviar` | Grava a resposta com o `usuario_id` da sessão e inicia a correção |
 | Página `/correcao/:id` | Status e, quando pronta, correção com espelho |
 | Ação `contestar` | Cria revisão com o motivo informado |
-| `GET /api/progresso` | Evolução e erros recorrentes |
-| Página `/revisao` | Fila e detalhe (só revisor) |
-| Ação `resolver` | Grava a decisão (só revisor) |
-| `GET /api/monitoramento` | Indicadores (só revisor) |
+| Página `/progresso` | Evolução, erros recorrentes e último exame completo da própria pessoa |
+| Página `/aguardando` | Espera de quem ainda não foi aprovado ou foi suspenso |
+| Página `/admin/usuarios` | Aprovar, suspender e definir admin (só admin) |
+| Página `/admin/provas` | Conferir questão, espelho e critérios e marcar a situação (só admin) |
+| Página `/admin/revisao` | Fila e detalhe (só admin) |
+| Ação `resolver` | Grava a decisão (só admin) |
+| `GET /api/monitoramento` | Indicadores (só admin) |
 
 Toda rota, menos as de acesso, confere a sessão e o papel em `perfis` no servidor. A estudante só lê as próprias submissões, correções e progresso. O `usuario_id` vem sempre da sessão, nunca do corpo do pedido.
 
@@ -672,7 +691,7 @@ Exemplo de envio (do navegador):
 ```
 
 ### 9.3 Comportamento
-- **Acesso:** e-mail e senha, com recuperação de senha. Dois papéis: estudante e revisor. O revisor também vê Início, Provas e Progresso. Cadastro aberto pelo site, com confirmação por e-mail: toda conta nova é de estudante, e revisor só é definido no banco. Limitar tentativas.
+- **Acesso:** e-mail e senha, com recuperação de senha. Três papéis: admin, user e pending_approval. O admin também vê Início, Provas e Progresso. Cadastro aberto pelo site, com confirmação por e-mail: toda conta nova espera a aprovação de um admin. Limitar tentativas.
 - **Sorteio:** "Treinar perguntas" e "Treinar peças" sorteiam entre as questões que a pessoa ainda não respondeu, sem repetir até passar por todas.
 - **Refazer:** o Início mostra "Para refazer hoje", com até 3 questões corrigidas em dias anteriores (o dia vira à meia-noite de Brasília), da menor para a maior nota relativa. Ficam fora nota máxima, nota provisória e questão já refeita. O resultado oferece "Refazer" a partir do dia seguinte e compara com a tentativa corrigida anterior. No mesmo dia o site só recomenda esperar, sem bloquear. A folha começa em branco. Regras em `web/lib/refazer.ts`.
 - **Rascunho:** salvar no navegador a cada poucos segundos e recuperar ao voltar. Nunca perder texto por falha de rede.
@@ -729,7 +748,7 @@ A peça modelo precisa ser redigida como peça. O espelho comentado não serve c
 - Conferir que não há segredo no repositório antes de cada commit.
 - Nome, e-mail e dados pessoais da estudante não vão ao modelo.
 - Senhas ficam só no Supabase Auth. O site nunca as grava nem registra.
-- Cadastro público com confirmação de e-mail obrigatória. O perfil só é criado depois da confirmação, sempre como estudante.
+- Cadastro público com confirmação de e-mail obrigatória. O perfil só é criado depois da confirmação, sempre como `pending_approval`.
 - Aviso visível: **"Correção gerada por IA para treino. Não substitui a correção oficial."**
 
 ### `.env.example`
@@ -755,7 +774,7 @@ SITE_URL=
 - **Idempotência:** enviar a mesma chave duas vezes gera uma submissão só.
 - **Erros:** uma credencial inválida leva a `falhou`, com registro e aviso.
 - **Vazamento:** nenhuma rota devolve o espelho antes do envio.
-- **Permissão:** o perfil de estudante não abre Revisão nem Monitoramento, e uma estudante não lê respostas de outra. Conta sem perfil não entra.
+- **Permissão:** `user` não abre nada em `/admin`, e uma pessoa não lê respostas de outra. `pending_approval` só abre a tela de espera. Conta sem perfil não entra.
 - **Ponta a ponta:** escolher questão, escrever, receber nota, contestar, revisar e ver o histórico mudar.
 
 ---

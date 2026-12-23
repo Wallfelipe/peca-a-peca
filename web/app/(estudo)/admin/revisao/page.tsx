@@ -3,7 +3,7 @@ import Link from "next/link";
 import { Resposta } from "@/componentes/resposta";
 import { haQuanto, pontos } from "@/lib/formato";
 import { buscarRevisao, listarFila, type Revisao } from "@/lib/revisoes";
-import { exigirRevisor } from "@/lib/sessao";
+import { exigirAdmin } from "@/lib/sessao";
 import { Decisao } from "./decisao";
 
 export const metadata: Metadata = { title: "Revisão" };
@@ -33,8 +33,8 @@ function explicar(motivo: string, r: Revisao) {
   }
 }
 
-export default async function PaginaRevisao({ searchParams }: PageProps<"/revisao">) {
-  const revisor = await exigirRevisor();
+export default async function PaginaRevisao({ searchParams }: PageProps<"/admin/revisao">) {
+  const admin = await exigirAdmin();
   const { id, salva } = await searchParams;
   const fila = await listarFila();
   const escolhida = Number(id) || null;
@@ -44,7 +44,7 @@ export default async function PaginaRevisao({ searchParams }: PageProps<"/revisa
   return (
     <>
       <div className="flex flex-col gap-2">
-        <h1 className="text-titulo-g">Revisão</h1>
+        <h1 className="text-titulo-g">Revisão de correções</h1>
         <p role="status" className="text-cinza">
           {salva && "Decisão salva. "}
           {fila.length === 0 ? "Nenhuma correção para revisar."
@@ -58,7 +58,7 @@ export default async function PaginaRevisao({ searchParams }: PageProps<"/revisa
             <ul className="divide-y divide-linha border-y border-linha">
               {fila.map((f) => (
                 <li key={f.id}>
-                  <Link href={`/revisao?id=${f.id}`} aria-current={f.id === atual ? "true" : undefined}
+                  <Link href={`/admin/revisao?id=${f.id}`} aria-current={f.id === atual ? "true" : undefined}
                     className="flex flex-col gap-1 border-l-2 border-transparent py-3 pl-3 hover:bg-quente lg:aria-[current]:border-caneta lg:aria-[current]:bg-quente">
                     <span className="font-semibold">{f.titulo}</span>
                     <span className="text-apoio">{f.motivos.map((m) => MOTIVOS[m] ?? m).join(", ")}</span>
@@ -69,8 +69,8 @@ export default async function PaginaRevisao({ searchParams }: PageProps<"/revisa
             </ul>
           </nav>
           <div className={escolhida ? "" : "hidden lg:block"}>
-            <Link href="/revisao" className="elo mb-4 inline-flex min-h-11 items-center lg:hidden">Voltar à fila</Link>
-            {r ? <Detalhe key={r.id} r={r} propria={r.autor === revisor.id} />
+            <Link href="/admin/revisao" className="elo mb-4 inline-flex min-h-11 items-center lg:hidden">Voltar à fila</Link>
+            {r ? <Detalhe key={r.id} r={r} propria={r.autor === admin.id} />
               : <p>Esta revisão já foi resolvida ou não existe.</p>}
           </div>
         </div>

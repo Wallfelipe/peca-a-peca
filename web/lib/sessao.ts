@@ -4,22 +4,27 @@ import { notFound, redirect } from "next/navigation";
 import { cache } from "react";
 import { banco, clienteSessao } from "./supabase";
 
-export type Perfil = { id: string; nome: string; papel: "estudante" | "revisor" };
+/** admin gerencia, user treina, pending_approval espera a aprovação de um admin. */
+export type Papel = "admin" | "user" | "pending_approval";
+export type Perfil = { id: string; nome: string; papel: Papel; suspenso: boolean };
 
 export async function buscarPerfil(id: string): Promise<Perfil | null> {
   const { data, error } = await banco()
     .from("perfis")
-    .select("id, nome, papel")
+    .select("id, nome, papel, papel_alterado_em")
     .eq("id", id)
     .maybeSingle();
   if (error) throw new Error(`Falha ao ler o perfil: ${error.message}`);
-  return data as Perfil | null;
+  if (!data) return null;
+  // Voltou a pendente por decisão de um admin, e não por ser conta nova.
+  const suspenso = data.papel === "pending_approval" && data.papel_alterado_em !== null;
+  return { id: data.id, nome: data.nome, papel: data.papel as Papel, suspenso };
 }
 
 /**
  * Perfil de quem acabou de entrar. Quem se cadastrou pelo site ganha o perfil
- * aqui, já com o e-mail confirmado e sempre como estudante. Revisor só é
- * definido no banco.
+ * aqui, já com o e-mail confirmado e sempre esperando aprovação. Só um
+ * admin muda o papel.
  */
 export async function garantirPerfil(usuario: User): Promise<Perfil | null> {
   const perfil = await buscarPerfil(usuario.id);
@@ -28,13 +33,13 @@ export async function garantirPerfil(usuario: User): Promise<Perfil | null> {
   if (!nome || !usuario.email_confirmed_at) return null;
   const { error } = await banco()
     .from("perfis")
-    .upsert({ id: usuario.id, nome, papel: "estudante" }, { onConflict: "id", ignoreDuplicates: true });
+    .upsert({ id: usuario.id, nome, papel: "pending_approval" }, { onConflict: "id", ignoreDuplicates: true });
   if (error) throw new Error(`Falha ao criar o perfil: ${error.message}`);
   return buscarPerfil(usuario.id);
 }
 
-/** Confere sessão e perfil no servidor. Toda página protegida começa por aqui. */
-export const exigirPerfil = cache(async (): Promise<Perfil> => {
+/** Só confere quem é. Não libera nada: use apenas na tela de espera. */
+export const perfilDaSessao = cache(async (): Promise<Perfil> => {
   const supabase = await clienteSessao();
   const { data } = await supabase.auth.getUser();
   if (!data.user) redirect("/acesso");
@@ -43,9 +48,16 @@ export const exigirPerfil = cache(async (): Promise<Perfil> => {
   return perfil;
 });
 
-/** Para quem não é revisor, a página simplesmente não existe. */
-export async function exigirRevisor(): Promise<Perfil> {
+/** Confere sessão e aprovação no servidor. Toda página e ação protegida começa por aqui. */
+export async function exigirPerfil(): Promise<Perfil> {
+  const perfil = await perfilDaSessao();
+  if (perfil.papel !== "admin" && perfil.papel !== "user") redirect("/aguardando");
+  return perfil;
+}
+
+/** Para quem não é admin, a página simplesmente não existe. */
+export async function exigirAdmin(): Promise<Perfil> {
   const perfil = await exigirPerfil();
-  if (perfil.papel !== "revisor") notFound();
+  if (perfil.papel !== "admin") notFound();
   return perfil;
 }
