@@ -6,6 +6,14 @@ import type { NextConfig } from "next";
 const env = path.join(import.meta.dirname, "..", ".env");
 if (existsSync(env)) process.loadEnvFile(env);
 
+// Publicar sem isto quebraria o login ou mandaria o link de confirmação para localhost.
+if (process.env.VERCEL_ENV === "production") {
+  const faltam = ["SUPABASE_URL", "SUPABASE_PUBLISHABLE_KEY", "SUPABASE_SERVICE_ROLE_KEY", "OPENAI_API_KEY", "SITE_URL"]
+    .filter((nome) => !process.env[nome]);
+  if (faltam.length) throw new Error(`Preencha na Vercel, em Production: ${faltam.join(", ")}`);
+  if (!process.env.SITE_URL!.startsWith("https://")) throw new Error("SITE_URL precisa começar com https://");
+}
+
 const nextConfig: NextConfig = {
   // Toda página depende da sessão, então não há o que pré-renderizar.
   cacheComponents: false,
