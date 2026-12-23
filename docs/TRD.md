@@ -450,7 +450,7 @@ Depois, uma pessoa compara o JSON com o PDF e muda `status_validacao` para `vali
 ### 5.3 Ordem
 Os 15 exames (33 a 47) estão carregados como `pendente`. Confira primeiro os 3 mais recentes, que servem para testar a correção, e depois os outros 12.
 
-Os temas ficam em `dados/temas.json`. Foram sugeridos por IA a partir do espelho e precisam de conferência humana. O site nunca os mostra antes da correção.
+Os temas ficam em `dados/temas.json`, com o principal primeiro, e só podem usar os tópicos de `dados/topicos.json`, agrupados por área do Direito Constitucional. Foram classificados por IA a partir do enunciado e do espelho e precisam de conferência humana. O resumo por tópico e por exame está em `docs/TOPICOS.md`. O site nunca os mostra antes da correção.
 
 ---
 

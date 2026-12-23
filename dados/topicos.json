@@ -1,0 +1,79 @@
+{
+  "Princípios fundamentais": [
+    "idioma oficial e símbolos",
+    "redução das desigualdades"
+  ],
+  "Direitos e garantias fundamentais": [
+    "igualdade e não discriminação",
+    "liberdade de expressão e sigilo da fonte",
+    "liberdade de religião, reunião e associação",
+    "direito de informação e de petição",
+    "intimidade, sigilo e provas ilícitas",
+    "direitos da pessoa presa",
+    "segurança jurídica",
+    "direitos sociais",
+    "nacionalidade e extradição",
+    "direitos políticos e inelegibilidades",
+    "iniciativa e consulta popular"
+  ],
+  "Remédios constitucionais": [
+    "mandado de segurança",
+    "mandado de segurança coletivo",
+    "ação popular",
+    "habeas corpus",
+    "habeas data",
+    "mandado de injunção"
+  ],
+  "Controle de constitucionalidade": [
+    "ação direta de inconstitucionalidade",
+    "ação declaratória de constitucionalidade",
+    "ADI por omissão",
+    "arguição de descumprimento de preceito fundamental",
+    "controle incidental",
+    "controle estadual",
+    "reclamação ao STF"
+  ],
+  "Organização do Estado": [
+    "competências da União",
+    "competências concorrentes",
+    "competências dos Estados",
+    "competências dos Municípios",
+    "autonomia municipal e lei orgânica",
+    "intervenção",
+    "bens públicos"
+  ],
+  "Administração pública": [
+    "princípios da administração pública",
+    "remuneração de agentes públicos"
+  ],
+  "Poder Legislativo e processo legislativo": [
+    "imunidades parlamentares",
+    "funcionamento e fiscalização do Legislativo",
+    "comissão parlamentar de inquérito",
+    "iniciativa privativa e emenda parlamentar",
+    "espécies normativas",
+    "sanção, veto e promulgação"
+  ],
+  "Poder Executivo": [
+    "atribuições do chefe do Executivo",
+    "crime de responsabilidade"
+  ],
+  "Poder Judiciário": [
+    "competência dos tribunais",
+    "recursos constitucionais",
+    "precatórios"
+  ],
+  "Ordem econômica": [
+    "livre iniciativa e livre concorrência",
+    "recursos minerais e garimpo",
+    "transportes"
+  ],
+  "Ordem social": [
+    "saúde",
+    "assistência e seguridade social",
+    "educação",
+    "ciência e tecnologia",
+    "cultura e patrimônio histórico",
+    "meio ambiente"
+  ]
+}

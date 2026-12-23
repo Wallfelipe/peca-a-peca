@@ -14,8 +14,9 @@
       "valor_maximo": 5.0,
       "limite_linhas": 150,
       "temas": [
-        "ações constitucionais",
-        "direitos fundamentais"
+        "mandado de segurança",
+        "liberdade de religião, reunião e associação",
+        "liberdade de expressão e sigilo da fonte"
       ],
       "status_validacao": "pendente",
       "nota_atualizacao": null,
@@ -260,8 +261,8 @@
       "valor_maximo": 1.25,
       "limite_linhas": 30,
       "temas": [
-        "competências federativas",
-        "ações constitucionais"
+        "competências dos Estados",
+        "mandado de segurança"
       ],
       "status_validacao": "pendente",
       "nota_atualizacao": null,
@@ -308,8 +309,8 @@
       "valor_maximo": 1.25,
       "limite_linhas": 30,
       "temas": [
-        "súmula vinculante e reclamação",
-        "controle de constitucionalidade"
+        "reclamação ao STF",
+        "ação direta de inconstitucionalidade"
       ],
       "status_validacao": "pendente",
       "nota_atualizacao": null,
@@ -356,8 +357,9 @@
       "valor_maximo": 1.25,
       "limite_linhas": 30,
       "temas": [
-        "cultura e patrimônio",
-        "ações constitucionais"
+        "cultura e patrimônio histórico",
+        "competências dos Municípios",
+        "ação popular"
       ],
       "status_validacao": "pendente",
       "nota_atualizacao": null,

@@ -14,8 +14,10 @@
       "valor_maximo": 5.0,
       "limite_linhas": 150,
       "temas": [
-        "controle de constitucionalidade",
-        "ciência e tecnologia"
+        "ação declaratória de constitucionalidade",
+        "ciência e tecnologia",
+        "espécies normativas",
+        "igualdade e não discriminação"
       ],
       "status_validacao": "pendente",
       "nota_atualizacao": null,
@@ -226,7 +228,7 @@
       "valor_maximo": 1.25,
       "limite_linhas": 30,
       "temas": [
-        "Poder Legislativo",
+        "imunidades parlamentares",
         "educação"
       ],
       "status_validacao": "pendente",
@@ -271,8 +273,9 @@
       "valor_maximo": 1.25,
       "limite_linhas": 30,
       "temas": [
-        "Poder Legislativo",
-        "ações constitucionais"
+        "comissão parlamentar de inquérito",
+        "competências da União",
+        "habeas corpus"
       ],
       "status_validacao": "pendente",
       "nota_atualizacao": null,
@@ -321,8 +324,9 @@
       "valor_maximo": 1.25,
       "limite_linhas": 30,
       "temas": [
-        "direitos fundamentais",
-        "Poder Judiciário"
+        "liberdade de expressão e sigilo da fonte",
+        "mandado de segurança",
+        "recursos constitucionais"
       ],
       "status_validacao": "pendente",
       "nota_atualizacao": null,
@@ -368,8 +372,7 @@
       "valor_maximo": 1.25,
       "limite_linhas": 30,
       "temas": [
-        "saúde e seguridade social",
-        "ordem econômica"
+        "saúde"
       ],
       "status_validacao": "pendente",
       "nota_atualizacao": null,

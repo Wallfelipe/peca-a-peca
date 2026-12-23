@@ -14,9 +14,11 @@
       "valor_maximo": 5.0,
       "limite_linhas": 150,
       "temas": [
-        "ações constitucionais",
-        "direitos fundamentais",
-        "competências federativas"
+        "mandado de segurança",
+        "liberdade de religião, reunião e associação",
+        "competências da União",
+        "direitos sociais",
+        "controle incidental"
       ],
       "status_validacao": "pendente",
       "nota_atualizacao": null,
@@ -275,8 +277,9 @@
       "valor_maximo": 1.25,
       "limite_linhas": 30,
       "temas": [
-        "Poder Legislativo",
-        "administração pública"
+        "remuneração de agentes públicos",
+        "sanção, veto e promulgação",
+        "autonomia municipal e lei orgânica"
       ],
       "status_validacao": "pendente",
       "nota_atualizacao": null,
@@ -323,8 +326,9 @@
       "valor_maximo": 1.25,
       "limite_linhas": 30,
       "temas": [
-        "direitos fundamentais",
-        "controle de constitucionalidade"
+        "direitos da pessoa presa",
+        "arguição de descumprimento de preceito fundamental",
+        "ação direta de inconstitucionalidade"
       ],
       "status_validacao": "pendente",
       "nota_atualizacao": null,
@@ -374,8 +378,8 @@
       "valor_maximo": 1.25,
       "limite_linhas": 30,
       "temas": [
-        "competências federativas",
-        "ordem econômica"
+        "competências dos Municípios",
+        "livre iniciativa e livre concorrência"
       ],
       "status_validacao": "pendente",
       "nota_atualizacao": null,
@@ -428,7 +432,7 @@
       "valor_maximo": 1.25,
       "limite_linhas": 30,
       "temas": [
-        "Poder Judiciário"
+        "competência dos tribunais"
       ],
       "status_validacao": "pendente",
       "nota_atualizacao": null,

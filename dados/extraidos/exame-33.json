@@ -14,8 +14,10 @@
       "valor_maximo": 5.0,
       "limite_linhas": 150,
       "temas": [
-        "controle de constitucionalidade",
-        "ordem econômica",
+        "ação declaratória de constitucionalidade",
+        "redução das desigualdades",
+        "igualdade e não discriminação",
+        "livre iniciativa e livre concorrência",
         "meio ambiente"
       ],
       "status_validacao": "pendente",
@@ -231,8 +233,8 @@
       "valor_maximo": 1.25,
       "limite_linhas": 30,
       "temas": [
-        "competências federativas",
-        "controle de constitucionalidade"
+        "competências da União",
+        "arguição de descumprimento de preceito fundamental"
       ],
       "status_validacao": "pendente",
       "nota_atualizacao": null,
@@ -280,7 +282,7 @@
       "limite_linhas": 30,
       "temas": [
         "precatórios",
-        "súmula vinculante e reclamação"
+        "reclamação ao STF"
       ],
       "status_validacao": "pendente",
       "nota_atualizacao": null,
@@ -328,8 +330,8 @@
       "valor_maximo": 1.25,
       "limite_linhas": 30,
       "temas": [
-        "administração pública",
-        "ações constitucionais"
+        "remuneração de agentes públicos",
+        "ação popular"
       ],
       "status_validacao": "pendente",
       "nota_atualizacao": null,
@@ -382,8 +384,7 @@
       "valor_maximo": 1.25,
       "limite_linhas": 30,
       "temas": [
-        "direitos políticos",
-        "súmula vinculante e reclamação"
+        "direitos políticos e inelegibilidades"
       ],
       "status_validacao": "pendente",
       "nota_atualizacao": null,

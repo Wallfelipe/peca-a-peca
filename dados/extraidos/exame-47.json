@@ -14,9 +14,10 @@
       "valor_maximo": 5.0,
       "limite_linhas": 150,
       "temas": [
-        "ações constitucionais",
-        "Poder Legislativo",
-        "administração pública"
+        "ação popular",
+        "remuneração de agentes públicos",
+        "autonomia municipal e lei orgânica",
+        "controle incidental"
       ],
       "status_validacao": "pendente",
       "nota_atualizacao": null,
@@ -285,8 +286,9 @@
       "valor_maximo": 1.25,
       "limite_linhas": 30,
       "temas": [
-        "processo legislativo",
-        "controle de constitucionalidade"
+        "competências da União",
+        "espécies normativas",
+        "ação direta de inconstitucionalidade"
       ],
       "status_validacao": "pendente",
       "nota_atualizacao": null,
@@ -347,8 +349,8 @@
       "valor_maximo": 1.25,
       "limite_linhas": 30,
       "temas": [
-        "bens públicos",
-        "ordem econômica"
+        "recursos minerais e garimpo",
+        "bens públicos"
       ],
       "status_validacao": "pendente",
       "nota_atualizacao": null,
@@ -393,8 +395,8 @@
       "valor_maximo": 1.25,
       "limite_linhas": 30,
       "temas": [
-        "ações constitucionais",
-        "Poder Judiciário"
+        "mandado de injunção",
+        "recursos constitucionais"
       ],
       "status_validacao": "pendente",
       "nota_atualizacao": null,
@@ -442,8 +444,9 @@
       "valor_maximo": 1.25,
       "limite_linhas": 30,
       "temas": [
-        "súmula vinculante e reclamação",
-        "intervenção"
+        "reclamação ao STF",
+        "intervenção",
+        "ação direta de inconstitucionalidade"
       ],
       "status_validacao": "pendente",
       "nota_atualizacao": null,

@@ -14,9 +14,10 @@
       "valor_maximo": 5.0,
       "limite_linhas": 150,
       "temas": [
-        "controle de constitucionalidade",
-        "competências federativas",
-        "ordem econômica"
+        "ação direta de inconstitucionalidade",
+        "competências da União",
+        "recursos minerais e garimpo",
+        "bens públicos"
       ],
       "status_validacao": "pendente",
       "nota_atualizacao": null,
@@ -258,7 +259,7 @@
       "limite_linhas": 30,
       "temas": [
         "educação",
-        "súmula vinculante e reclamação"
+        "reclamação ao STF"
       ],
       "status_validacao": "pendente",
       "nota_atualizacao": null,
@@ -310,8 +311,9 @@
       "valor_maximo": 1.25,
       "limite_linhas": 30,
       "temas": [
-        "saúde e seguridade social",
-        "direitos fundamentais"
+        "saúde",
+        "igualdade e não discriminação",
+        "mandado de segurança"
       ],
       "status_validacao": "pendente",
       "nota_atualizacao": null,
@@ -364,8 +366,9 @@
       "valor_maximo": 1.25,
       "limite_linhas": 30,
       "temas": [
-        "ações constitucionais",
-        "competências federativas"
+        "ação popular",
+        "competências da União",
+        "recursos minerais e garimpo"
       ],
       "status_validacao": "pendente",
       "nota_atualizacao": null,
@@ -410,8 +413,8 @@
       "valor_maximo": 1.25,
       "limite_linhas": 30,
       "temas": [
-        "direitos fundamentais",
-        "ações constitucionais"
+        "direito de informação e de petição",
+        "habeas data"
       ],
       "status_validacao": "pendente",
       "nota_atualizacao": null,

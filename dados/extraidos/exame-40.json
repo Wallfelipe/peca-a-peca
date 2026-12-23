@@ -14,8 +14,10 @@
       "valor_maximo": 5.0,
       "limite_linhas": 150,
       "temas": [
-        "controle de constitucionalidade",
-        "Poder Legislativo"
+        "ação direta de inconstitucionalidade",
+        "imunidades parlamentares",
+        "competência dos tribunais",
+        "funcionamento e fiscalização do Legislativo"
       ],
       "status_validacao": "pendente",
       "nota_atualizacao": null,
@@ -224,8 +226,8 @@
       "valor_maximo": 1.25,
       "limite_linhas": 30,
       "temas": [
-        "Poder Executivo",
-        "ações constitucionais"
+        "crime de responsabilidade",
+        "mandado de segurança"
       ],
       "status_validacao": "pendente",
       "nota_atualizacao": null,
@@ -270,7 +272,7 @@
       "valor_maximo": 1.25,
       "limite_linhas": 30,
       "temas": [
-        "competências federativas"
+        "competências da União"
       ],
       "status_validacao": "pendente",
       "nota_atualizacao": null,
@@ -316,7 +318,7 @@
       "limite_linhas": 30,
       "temas": [
         "educação",
-        "controle de constitucionalidade"
+        "arguição de descumprimento de preceito fundamental"
       ],
       "status_validacao": "pendente",
       "nota_atualizacao": null,
@@ -361,7 +363,7 @@
       "valor_maximo": 1.25,
       "limite_linhas": 30,
       "temas": [
-        "saúde e seguridade social"
+        "assistência e seguridade social"
       ],
       "status_validacao": "pendente",
       "nota_atualizacao": null,

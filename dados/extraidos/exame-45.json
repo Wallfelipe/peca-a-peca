@@ -14,9 +14,9 @@
       "valor_maximo": 5.0,
       "limite_linhas": 150,
       "temas": [
-        "ações constitucionais",
-        "competências federativas",
-        "ordem econômica"
+        "mandado de segurança",
+        "competências da União",
+        "livre iniciativa e livre concorrência"
       ],
       "status_validacao": "pendente",
       "nota_atualizacao": null,
@@ -244,8 +244,8 @@
       "valor_maximo": 1.25,
       "limite_linhas": 30,
       "temas": [
-        "direitos fundamentais",
-        "ordem econômica"
+        "transportes",
+        "igualdade e não discriminação"
       ],
       "status_validacao": "pendente",
       "nota_atualizacao": null,
@@ -290,8 +290,9 @@
       "valor_maximo": 1.25,
       "limite_linhas": 30,
       "temas": [
-        "ações constitucionais",
-        "direitos políticos"
+        "ação popular",
+        "direitos políticos e inelegibilidades",
+        "espécies normativas"
       ],
       "status_validacao": "pendente",
       "nota_atualizacao": null,
@@ -336,8 +337,8 @@
       "valor_maximo": 1.25,
       "limite_linhas": 30,
       "temas": [
-        "direitos fundamentais",
-        "Poder Legislativo"
+        "intimidade, sigilo e provas ilícitas",
+        "imunidades parlamentares"
       ],
       "status_validacao": "pendente",
       "nota_atualizacao": null,
@@ -391,7 +392,7 @@
       "valor_maximo": 1.25,
       "limite_linhas": 30,
       "temas": [
-        "controle de constitucionalidade"
+        "ação direta de inconstitucionalidade"
       ],
       "status_validacao": "pendente",
       "nota_atualizacao": null,

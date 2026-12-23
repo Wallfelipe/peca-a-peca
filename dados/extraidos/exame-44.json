@@ -14,8 +14,8 @@
       "valor_maximo": 5.0,
       "limite_linhas": 150,
       "temas": [
-        "ações constitucionais",
-        "administração pública"
+        "ação popular",
+        "princípios da administração pública"
       ],
       "status_validacao": "pendente",
       "nota_atualizacao": null,
@@ -293,7 +293,9 @@
       "valor_maximo": 1.25,
       "limite_linhas": 30,
       "temas": [
-        "processo legislativo"
+        "iniciativa e consulta popular",
+        "iniciativa privativa e emenda parlamentar",
+        "autonomia municipal e lei orgânica"
       ],
       "status_validacao": "pendente",
       "nota_atualizacao": null,
@@ -337,7 +339,7 @@
       "valor_maximo": 1.25,
       "limite_linhas": 30,
       "temas": [
-        "direitos fundamentais"
+        "direitos da pessoa presa"
       ],
       "status_validacao": "pendente",
       "nota_atualizacao": null,
@@ -381,8 +383,9 @@
       "valor_maximo": 1.25,
       "limite_linhas": 30,
       "temas": [
-        "processo legislativo",
-        "controle de constitucionalidade"
+        "autonomia municipal e lei orgânica",
+        "sanção, veto e promulgação",
+        "arguição de descumprimento de preceito fundamental"
       ],
       "status_validacao": "pendente",
       "nota_atualizacao": null,
@@ -432,7 +435,8 @@
       "valor_maximo": 1.25,
       "limite_linhas": 30,
       "temas": [
-        "competências federativas"
+        "competências da União",
+        "competências dos Municípios"
       ],
       "status_validacao": "pendente",
       "nota_atualizacao": null,

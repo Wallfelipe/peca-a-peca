@@ -8,7 +8,9 @@ import sys
 from decimal import Decimal
 from pathlib import Path
 
-EXTRAIDOS = Path(__file__).resolve().parent.parent / "dados" / "extraidos"
+DADOS = Path(__file__).resolve().parent.parent / "dados"
+EXTRAIDOS = DADOS / "extraidos"
+TOPICOS = {t for area in json.loads((DADOS / "topicos.json").read_text("utf-8")).values() for t in area}
 STATUS = {"pendente", "validada", "desatualizada"}
 
 
@@ -42,6 +44,8 @@ def validar(exame):
             erros.append(f"{nome}: status {q['status_validacao']!r} inválido")
         if q["status_validacao"] == "desatualizada" and not q["nota_atualizacao"]:
             erros.append(f"{nome}: questão desatualizada sem nota_atualizacao")
+        if not q["temas"] or not set(q["temas"]) <= TOPICOS:
+            erros.append(f"{nome}: sem temas ou com tema fora de dados/topicos.json")
         if not q["criterios"]:
             erros.append(f"{nome}: sem critérios")
         if [c["ordem"] for c in q["criterios"]] != list(range(1, len(q["criterios"]) + 1)):

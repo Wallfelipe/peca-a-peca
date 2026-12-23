@@ -1,17 +1,107 @@
 {
-  "33": [["controle de constitucionalidade", "ordem econômica", "meio ambiente"], ["competências federativas", "controle de constitucionalidade"], ["precatórios", "súmula vinculante e reclamação"], ["administração pública", "ações constitucionais"], ["direitos políticos", "súmula vinculante e reclamação"]],
-  "34": [["ações constitucionais", "direitos fundamentais"], ["competências federativas", "ações constitucionais"], ["súmula vinculante e reclamação", "controle de constitucionalidade"], ["cultura e patrimônio", "ações constitucionais"], ["bens públicos", "meio ambiente"]],
-  "35": [["controle de constitucionalidade", "competências federativas"], ["súmula vinculante e reclamação", "administração pública"], ["meio ambiente", "controle de constitucionalidade"], ["competências federativas", "meio ambiente"], ["direitos políticos", "ações constitucionais"]],
-  "36": [["controle de constitucionalidade", "competências federativas", "ordem econômica"], ["educação", "súmula vinculante e reclamação"], ["saúde e seguridade social", "direitos fundamentais"], ["ações constitucionais", "competências federativas"], ["direitos fundamentais", "ações constitucionais"]],
-  "37": [["ações constitucionais", "administração pública", "meio ambiente"], ["competências federativas", "direitos políticos"], ["Poder Executivo", "competências federativas"], ["direitos fundamentais", "ações constitucionais"], ["direitos fundamentais", "ordem econômica"]],
-  "38": [["ações constitucionais", "direitos fundamentais"], ["nacionalidade", "controle de constitucionalidade"], ["nacionalidade", "direitos políticos", "ações constitucionais"], ["competências federativas", "direitos fundamentais"], ["processo legislativo", "ordem econômica"]],
-  "39": [["ações constitucionais", "direitos fundamentais", "cultura e patrimônio"], ["processo legislativo", "controle de constitucionalidade"], ["processo legislativo"], ["processo legislativo"], ["Poder Legislativo", "controle de constitucionalidade"]],
-  "40": [["controle de constitucionalidade", "Poder Legislativo"], ["Poder Executivo", "ações constitucionais"], ["competências federativas"], ["educação", "controle de constitucionalidade"], ["saúde e seguridade social"]],
-  "41": [["controle de constitucionalidade", "ciência e tecnologia"], ["Poder Legislativo", "educação"], ["Poder Legislativo", "ações constitucionais"], ["direitos fundamentais", "Poder Judiciário"], ["saúde e seguridade social", "ordem econômica"]],
-  "42": [["súmula vinculante e reclamação", "precatórios"], ["direitos fundamentais"], ["ações constitucionais", "controle de constitucionalidade"], ["competências federativas", "Poder Judiciário"], ["intervenção"]],
-  "43": [["ações constitucionais", "direitos fundamentais", "competências federativas"], ["Poder Legislativo", "administração pública"], ["direitos fundamentais", "controle de constitucionalidade"], ["competências federativas", "ordem econômica"], ["Poder Judiciário"]],
-  "44": [["ações constitucionais", "administração pública"], ["processo legislativo"], ["direitos fundamentais"], ["processo legislativo", "controle de constitucionalidade"], ["competências federativas"]],
-  "45": [["ações constitucionais", "competências federativas", "ordem econômica"], ["direitos fundamentais", "ordem econômica"], ["ações constitucionais", "direitos políticos"], ["direitos fundamentais", "Poder Legislativo"], ["controle de constitucionalidade"]],
-  "46": [["controle de constitucionalidade", "competências federativas"], ["competências federativas", "direitos fundamentais"], ["processo legislativo"], ["nacionalidade", "Poder Judiciário"], ["competências federativas", "controle de constitucionalidade"]],
-  "47": [["ações constitucionais", "Poder Legislativo", "administração pública"], ["processo legislativo", "controle de constitucionalidade"], ["bens públicos", "ordem econômica"], ["ações constitucionais", "Poder Judiciário"], ["súmula vinculante e reclamação", "intervenção"]]
+  "33": [
+    ["ação declaratória de constitucionalidade", "redução das desigualdades", "igualdade e não discriminação", "livre iniciativa e livre concorrência", "meio ambiente"],
+    ["competências da União", "arguição de descumprimento de preceito fundamental"],
+    ["precatórios", "reclamação ao STF"],
+    ["remuneração de agentes públicos", "ação popular"],
+    ["direitos políticos e inelegibilidades"]
+  ],
+  "34": [
+    ["mandado de segurança", "liberdade de religião, reunião e associação", "liberdade de expressão e sigilo da fonte"],
+    ["competências dos Estados", "mandado de segurança"],
+    ["reclamação ao STF", "ação direta de inconstitucionalidade"],
+    ["cultura e patrimônio histórico", "competências dos Municípios", "ação popular"],
+    ["bens públicos", "meio ambiente"]
+  ],
+  "35": [
+    ["ação direta de inconstitucionalidade", "competências dos Municípios", "competências da União", "segurança jurídica"],
+    ["remuneração de agentes públicos", "reclamação ao STF"],
+    ["meio ambiente", "arguição de descumprimento de preceito fundamental"],
+    ["competências concorrentes", "meio ambiente"],
+    ["direitos políticos e inelegibilidades", "mandado de segurança"]
+  ],
+  "36": [
+    ["ação direta de inconstitucionalidade", "competências da União", "recursos minerais e garimpo", "bens públicos"],
+    ["educação", "reclamação ao STF"],
+    ["saúde", "igualdade e não discriminação", "mandado de segurança"],
+    ["ação popular", "competências da União", "recursos minerais e garimpo"],
+    ["direito de informação e de petição", "habeas data"]
+  ],
+  "37": [
+    ["ação popular", "meio ambiente", "princípios da administração pública"],
+    ["iniciativa e consulta popular", "competências dos Municípios"],
+    ["atribuições do chefe do Executivo", "crime de responsabilidade", "competências da União"],
+    ["liberdade de expressão e sigilo da fonte", "habeas corpus", "comissão parlamentar de inquérito"],
+    ["recursos minerais e garimpo", "liberdade de religião, reunião e associação"]
+  ],
+  "38": [
+    ["mandado de injunção", "direitos sociais", "igualdade e não discriminação"],
+    ["idioma oficial e símbolos", "arguição de descumprimento de preceito fundamental"],
+    ["direitos políticos e inelegibilidades", "nacionalidade e extradição", "ação popular"],
+    ["competências da União", "direitos sociais"],
+    ["redução das desigualdades", "espécies normativas"]
+  ],
+  "39": [
+    ["mandado de segurança coletivo", "liberdade de expressão e sigilo da fonte", "cultura e patrimônio histórico", "livre iniciativa e livre concorrência"],
+    ["espécies normativas", "livre iniciativa e livre concorrência", "ação direta de inconstitucionalidade"],
+    ["iniciativa privativa e emenda parlamentar"],
+    ["iniciativa privativa e emenda parlamentar", "espécies normativas"],
+    ["funcionamento e fiscalização do Legislativo", "atribuições do chefe do Executivo", "ação direta de inconstitucionalidade"]
+  ],
+  "40": [
+    ["ação direta de inconstitucionalidade", "imunidades parlamentares", "competência dos tribunais", "funcionamento e fiscalização do Legislativo"],
+    ["crime de responsabilidade", "mandado de segurança"],
+    ["competências da União"],
+    ["educação", "arguição de descumprimento de preceito fundamental"],
+    ["assistência e seguridade social"]
+  ],
+  "41": [
+    ["ação declaratória de constitucionalidade", "ciência e tecnologia", "espécies normativas", "igualdade e não discriminação"],
+    ["imunidades parlamentares", "educação"],
+    ["comissão parlamentar de inquérito", "competências da União", "habeas corpus"],
+    ["liberdade de expressão e sigilo da fonte", "mandado de segurança", "recursos constitucionais"],
+    ["saúde"]
+  ],
+  "42": [
+    ["reclamação ao STF", "precatórios"],
+    ["liberdade de expressão e sigilo da fonte", "direito de informação e de petição"],
+    ["mandado de injunção", "ADI por omissão"],
+    ["competências da União", "competência dos tribunais"],
+    ["intervenção"]
+  ],
+  "43": [
+    ["mandado de segurança", "liberdade de religião, reunião e associação", "competências da União", "direitos sociais", "controle incidental"],
+    ["remuneração de agentes públicos", "sanção, veto e promulgação", "autonomia municipal e lei orgânica"],
+    ["direitos da pessoa presa", "arguição de descumprimento de preceito fundamental", "ação direta de inconstitucionalidade"],
+    ["competências dos Municípios", "livre iniciativa e livre concorrência"],
+    ["competência dos tribunais"]
+  ],
+  "44": [
+    ["ação popular", "princípios da administração pública"],
+    ["iniciativa e consulta popular", "iniciativa privativa e emenda parlamentar", "autonomia municipal e lei orgânica"],
+    ["direitos da pessoa presa"],
+    ["autonomia municipal e lei orgânica", "sanção, veto e promulgação", "arguição de descumprimento de preceito fundamental"],
+    ["competências da União", "competências dos Municípios"]
+  ],
+  "45": [
+    ["mandado de segurança", "competências da União", "livre iniciativa e livre concorrência"],
+    ["transportes", "igualdade e não discriminação"],
+    ["ação popular", "direitos políticos e inelegibilidades", "espécies normativas"],
+    ["intimidade, sigilo e provas ilícitas", "imunidades parlamentares"],
+    ["ação direta de inconstitucionalidade"]
+  ],
+  "46": [
+    ["arguição de descumprimento de preceito fundamental", "competências dos Municípios", "competências da União", "autonomia municipal e lei orgânica", "livre iniciativa e livre concorrência"],
+    ["igualdade e não discriminação", "competências dos Municípios"],
+    ["iniciativa privativa e emenda parlamentar", "sanção, veto e promulgação"],
+    ["nacionalidade e extradição", "competência dos tribunais"],
+    ["autonomia municipal e lei orgânica", "idioma oficial e símbolos", "competências dos Municípios", "controle estadual"]
+  ],
+  "47": [
+    ["ação popular", "remuneração de agentes públicos", "autonomia municipal e lei orgânica", "controle incidental"],
+    ["competências da União", "espécies normativas", "ação direta de inconstitucionalidade"],
+    ["recursos minerais e garimpo", "bens públicos"],
+    ["mandado de injunção", "recursos constitucionais"],
+    ["reclamação ao STF", "intervenção", "ação direta de inconstitucionalidade"]
+  ]
 }

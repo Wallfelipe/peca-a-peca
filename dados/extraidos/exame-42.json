@@ -14,7 +14,7 @@
       "valor_maximo": 5.0,
       "limite_linhas": 150,
       "temas": [
-        "súmula vinculante e reclamação",
+        "reclamação ao STF",
         "precatórios"
       ],
       "status_validacao": "pendente",
@@ -219,7 +219,8 @@
       "valor_maximo": 1.25,
       "limite_linhas": 30,
       "temas": [
-        "direitos fundamentais"
+        "liberdade de expressão e sigilo da fonte",
+        "direito de informação e de petição"
       ],
       "status_validacao": "pendente",
       "nota_atualizacao": null,
@@ -268,8 +269,8 @@
       "valor_maximo": 1.25,
       "limite_linhas": 30,
       "temas": [
-        "ações constitucionais",
-        "controle de constitucionalidade"
+        "mandado de injunção",
+        "ADI por omissão"
       ],
       "status_validacao": "pendente",
       "nota_atualizacao": null,
@@ -334,8 +335,8 @@
       "valor_maximo": 1.25,
       "limite_linhas": 30,
       "temas": [
-        "competências federativas",
-        "Poder Judiciário"
+        "competências da União",
+        "competência dos tribunais"
       ],
       "status_validacao": "pendente",
       "nota_atualizacao": null,

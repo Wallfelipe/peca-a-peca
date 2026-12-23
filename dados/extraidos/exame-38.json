@@ -14,8 +14,9 @@
       "valor_maximo": 5.0,
       "limite_linhas": 150,
       "temas": [
-        "ações constitucionais",
-        "direitos fundamentais"
+        "mandado de injunção",
+        "direitos sociais",
+        "igualdade e não discriminação"
       ],
       "status_validacao": "pendente",
       "nota_atualizacao": null,
@@ -240,8 +241,8 @@
       "valor_maximo": 1.25,
       "limite_linhas": 30,
       "temas": [
-        "nacionalidade",
-        "controle de constitucionalidade"
+        "idioma oficial e símbolos",
+        "arguição de descumprimento de preceito fundamental"
       ],
       "status_validacao": "pendente",
       "nota_atualizacao": null,
@@ -286,9 +287,9 @@
       "valor_maximo": 1.25,
       "limite_linhas": 30,
       "temas": [
-        "nacionalidade",
-        "direitos políticos",
-        "ações constitucionais"
+        "direitos políticos e inelegibilidades",
+        "nacionalidade e extradição",
+        "ação popular"
       ],
       "status_validacao": "pendente",
       "nota_atualizacao": null,
@@ -333,8 +334,8 @@
       "valor_maximo": 1.25,
       "limite_linhas": 30,
       "temas": [
-        "competências federativas",
-        "direitos fundamentais"
+        "competências da União",
+        "direitos sociais"
       ],
       "status_validacao": "pendente",
       "nota_atualizacao": null,
@@ -378,8 +379,8 @@
       "valor_maximo": 1.25,
       "limite_linhas": 30,
       "temas": [
-        "processo legislativo",
-        "ordem econômica"
+        "redução das desigualdades",
+        "espécies normativas"
       ],
       "status_validacao": "pendente",
       "nota_atualizacao": null,

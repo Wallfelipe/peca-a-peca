@@ -14,9 +14,10 @@
       "valor_maximo": 5.0,
       "limite_linhas": 150,
       "temas": [
-        "ações constitucionais",
-        "direitos fundamentais",
-        "cultura e patrimônio"
+        "mandado de segurança coletivo",
+        "liberdade de expressão e sigilo da fonte",
+        "cultura e patrimônio histórico",
+        "livre iniciativa e livre concorrência"
       ],
       "status_validacao": "pendente",
       "nota_atualizacao": null,
@@ -268,8 +269,9 @@
       "valor_maximo": 1.25,
       "limite_linhas": 30,
       "temas": [
-        "processo legislativo",
-        "controle de constitucionalidade"
+        "espécies normativas",
+        "livre iniciativa e livre concorrência",
+        "ação direta de inconstitucionalidade"
       ],
       "status_validacao": "pendente",
       "nota_atualizacao": null,
@@ -317,7 +319,7 @@
       "valor_maximo": 1.25,
       "limite_linhas": 30,
       "temas": [
-        "processo legislativo"
+        "iniciativa privativa e emenda parlamentar"
       ],
       "status_validacao": "pendente",
       "nota_atualizacao": null,
@@ -366,7 +368,8 @@
       "valor_maximo": 1.25,
       "limite_linhas": 30,
       "temas": [
-        "processo legislativo"
+        "iniciativa privativa e emenda parlamentar",
+        "espécies normativas"
       ],
       "status_validacao": "pendente",
       "nota_atualizacao": null,
@@ -412,8 +415,9 @@
       "valor_maximo": 1.25,
       "limite_linhas": 30,
       "temas": [
-        "Poder Legislativo",
-        "controle de constitucionalidade"
+        "funcionamento e fiscalização do Legislativo",
+        "atribuições do chefe do Executivo",
+        "ação direta de inconstitucionalidade"
       ],
       "status_validacao": "pendente",
       "nota_atualizacao": null,
