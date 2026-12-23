@@ -72,6 +72,7 @@ export type Resultado = {
   resumo: string;
   recomendacao: string | null;
   proxima: number | null;
+  enunciado: string;
   espelho: string;
   pecaEsperada: string | null;
   criterios: {
@@ -111,7 +112,7 @@ export async function buscarResultado(envio: Envio): Promise<Resultado> {
       "correcao_fontes(similaridade, documents!inner(id, content, metadata))")
     .eq("submissao_id", envio.id)
     .single(),
-    banco().from("questoes").select("texto_espelho, peca_esperada").eq("id", envio.questaoId).single(),
+    banco().from("questoes").select("enunciado, texto_espelho, peca_esperada").eq("id", envio.questaoId).single(),
   ]);
   if (gabarito.error) throw new Error(`Falha ao ler o espelho: ${gabarito.error.message}`);
   if (error) throw new Error(`Falha ao ler a correção: ${error.message}`);
@@ -127,6 +128,7 @@ export async function buscarResultado(envio: Envio): Promise<Resultado> {
     resumo: c.resumo,
     recomendacao: c.recomendacao,
     proxima: c.proxima_questao_id,
+    enunciado: gabarito.data.enunciado,
     espelho: gabarito.data.texto_espelho,
     pecaEsperada: gabarito.data.peca_esperada,
     criterios: c.correcao_criterios

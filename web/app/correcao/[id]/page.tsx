@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import type { ReactNode } from "react";
+import { Enunciado } from "@/componentes/enunciado";
 import { Icone } from "@/componentes/icone";
 import { Resposta } from "@/componentes/resposta";
 import {
@@ -208,6 +209,13 @@ async function TelaResultado({ envio, r, usuario }: { envio: Envio; r: Resultado
           </p>
         )}
       </section>
+
+      <details className="border-y border-linha">
+        <summary className="cursor-pointer py-4 text-titulo-p hover:bg-quente">Ver a pergunta</summary>
+        <div className="mb-6 rounded-md bg-quente p-4 md:p-6">
+          <div className="flex max-w-[65ch] flex-col gap-4 font-serif text-leitura"><Enunciado texto={r.enunciado} /></div>
+        </div>
+      </details>
 
       <div className="grid gap-10 lg:grid-cols-[3fr_2fr] lg:gap-12">
         <section aria-labelledby="criterios" className="flex min-w-0 flex-col gap-4">
