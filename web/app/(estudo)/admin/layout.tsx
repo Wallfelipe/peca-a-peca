@@ -11,6 +11,7 @@ export default async function Area({ children }: LayoutProps<"/admin">) {
         { href: "/admin/usuarios", nome: "Usuários", pendentes: n.usuarios },
         { href: "/admin/provas", nome: "Provas", pendentes: n.provas },
         { href: "/admin/revisao", nome: "Revisão", pendentes: n.revisoes },
+        { href: "/admin/monitoramento", nome: "Monitoramento", pendentes: 0 },
       ]} />
       {children}
     </>

@@ -8,7 +8,7 @@ import { buscarFundamentos } from "./busca";
 import { gerarEstruturado, MODELO, type Consumo } from "./ia";
 import { chaveCriterio, conferirFormato, consolidar, esquema, type Criterio, type Saida } from "./validar";
 
-const VERSAO_PROMPT = "corretor-v1";
+export const VERSAO_PROMPT = "corretor-v1";
 const MINIMO_CARACTERES = 80;
 
 type Etapa = "legislacao" | "correcao" | "conferencia";

@@ -1,0 +1,142 @@
+Ferramentas: buscar_fundamento, buscar_espelho, buscar_questoes_similares, consultar_historico, consultar_execucoes
+
+buscar_fundamento {"consulta":"quem pode propor ação direta de inconstitucionalidade"}
+{
+  "trechos": [
+    {
+      "norma": "Lei 9.868/1999",
+      "dispositivo": "art. 2º",
+      "texto": "Lei 9.868/1999, Art. 2º Podem propor a ação direta de inconstitucionalidade:\nI - o Presidente da República;\nII - a Mesa do Senado Federal;\nIII - a Mesa da Câmara dos Deputados;\nIV - a Mesa de Assembléia Legislativa ou a Mesa da Câmara Legislativa do Distrito Federal;\nV - o Governador de Estado ou o Governador do Distrito Federal;\nVI - o Procurador-Geral da República;\nVII - o Conselho Federal da Ordem dos Advogados do Brasil;\nVIII - partido político com representação no Congresso Nacional;\nIX - confederação sindical ou entidade de classe de âmbito nacional.\nParágrafo único. (VETADO)",
+      "fonte": "https://www2.camara.leg.br/legin/fed/lei/1999/lei-9868-10-novembro-1999-369587-normaatualizada-pl.html",
+      "similaridade": 0.757
+    },
+    {
+      "norma": "Lei 9.868/1999",
+
+…
+
+buscar_espelho {"exame":38,"ordem":4}
+{
+  "questao_id": 60,
+  "exame": 38,
+  "tipo": "questao",
+  "ordem": 4,
+  "valor_maximo": 1.25,
+  "peca_esperada": null,
+  "texto_espelho": "A) Não. A matéria disciplinada no Art. 1º deve ser veiculada em lei complementar, não em lei ordinária, nos termos do Art. 43, § 1º, inciso I, da CRFB/88.\nB) Não. A medida afronta o objetivo fundamental de reduzir as desigualdades regionais, nos termos do Art. 3º, inciso III, ou do Art. 43, caput, ou do Art. 43, § 2º, inciso III, ou do Art. 170, inciso VII, todos da CRFB/88.",
+  "temas": [
+    "redução das desigualdades",
+    "espécies normativas"
+  ],
+  "status_validacao": "pendente",
+  "criterios": [
+    {
+      "item": "A",
+      "ordem": 1,
+      "descricao": "A. Não. A matéria disciplinada no Art. 1º deve ser veiculada em lei complementar, não em lei ordinária (0,50), nos termos do Art. 43, § 1º, inciso I, da CRFB/88 (0,10).",
+      "fundament
+…
+
+buscar_questoes_similares {"questao_id":60,"limite":3}
+[
+  {
+    "questao_id": 70,
+    "exame": 40,
+    "tipo": "questao",
+    "ordem": 4,
+    "temas": [
+      "assistência e seguridade social"
+    ],
+    "status_validacao": "pendente",
+    "similaridade": 0.725
+  },
+  {
+    "questao_id": 53,
+    "exame": 37,
+    "tipo": "questao",
+    "ordem": 2,
+    "temas": [
+      "atribuições do chefe do Executivo",
+      "crime de responsabilidade",
+      "competências da União"
+    ],
+    "status_validacao": "pendente",
+    "similaridade": 0.72
+  },
+  {
+    "questao_id": 65,
+    "exame": 39,
+    "tipo": "questao",
+    "ordem": 4,
+    "temas": [
+      "funcionamento e fiscalização do Legislativo",
+      "atribuições do chefe do Executivo",
+      "ação direta de inconstitucionalidade"
+    ],
+    "status_validacao": "pendente",
+    "similaridade": 0.715
+  }
+]
+
+consultar_historico {}
+{
+  "escopo": "todas as pessoas",
+  "erros": [
+    {
+      "tipo_erro": "tese_incorreta",
+      "ocorrencias": 1,
+      "respostas_afetadas": 1,
+      "pontos_perdidos": 0.65
+    },
+    {
+      "tipo_erro": "fundamento_ausente",
+      "ocorrencias": 2,
+      "respostas_afetadas": 1,
+      "pontos_perdidos": 0.2
+    }
+  ]
+}
+
+consultar_execucoes {"dias":30}
+{
+  "periodo_dias": 30,
+  "desde": "2026-12-01T12:03:22.204Z",
+  "resumo_incompleto": false,
+  "resumo": [
+    {
+      "processo": "corrigir (avaliação)",
+      "execucoes": 12,
+      "sucessos": 11,
+      "falhas": 1,
+      "em_andamento": 0,
+      "taxa_sucesso": 0.917,
+      "mediana_segundos": 6.7,
+      "p95_segundos": 24.6,
+      "tokens": 154850,
+      "falhas_por_etapa": {
+        "legislacao": 1
+      }
+    },
+    {
+      "processo": "corrigir",
+      "execucoes": 2,
+      "sucessos": 2,
+      "falhas": 0,
+      "em_andamento": 0,
+      "taxa_sucesso": 1,
+      "mediana_segundos": 9.4,
+      "p95_segundos": 10.8,
+      "tokens": 16735,
+      "falhas_por_etapa": {}
+    },
+    {
+      "processo": "indexar",
+      "execucoes": 1,
+      "sucessos": 1,
+      "falhas": 0,
+      "em_andamento": 0,
+      "taxa_sucesso": 1,
+      "mediana_segundos": 26.1,
+      "p95_segundos": 26.1,
+    
+…

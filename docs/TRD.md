@@ -594,8 +594,8 @@ A migração `004_revisao.sql` cria `contestar_correcao`, `resolver_revisao` e a
 
 Recebe `correcao_id`, `decisao`, `comentario` e os pontos ajustados. Valida cada valor em `valores_permitidos`, recalcula a nota final, preserva `pontos_ia` e `nota_ia`, e muda a situação para `revisada`. Em `peca_inadequada` confirmada, a nota final é zero.
 
-### 7.7 Avaliar qualidade (a fazer)
-Percorre `casos_avaliacao`, corrige cada caso com `origem = 'avaliacao'`, compara a nota com a faixa esperada e grava em `resultados_avaliacao`. Rodar sempre que o prompt ou o modelo mudar.
+### 7.7 Avaliar qualidade
+`npm --prefix web run avaliar` carrega `avaliacao/casos.json`, corrige cada caso com `origem = 'avaliacao'`, compara a nota com a faixa esperada e grava em `resultados_avaliacao`. Rodar sempre que o prompt ou o modelo mudar.
 
 ---
 
@@ -679,7 +679,7 @@ Seguir `docs/DESIGN.md` e as telas do Stitch: Acesso, Início, Provas, Escrever,
 | Página `/admin/provas` | Conferir questão, espelho e critérios e marcar a situação (só admin) |
 | Página `/admin/revisao` | Fila e detalhe (só admin) |
 | Ação `resolver` | Grava a decisão (só admin) |
-| `GET /api/monitoramento` | Indicadores (só admin) |
+| Página `/admin/monitoramento` | Indicadores, com treinos e avaliação separados (só admin) |
 | `POST /api/mcp` | Servidor MCP, com token próprio em vez de sessão |
 
 Toda rota, menos as de acesso e a do MCP, confere a sessão e o papel em `perfis` no servidor. A estudante só lê as próprias submissões, correções e progresso. O `usuario_id` vem sempre da sessão, nunca do corpo do pedido.

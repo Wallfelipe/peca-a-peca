@@ -3,7 +3,7 @@ import { gerarEmbeddings } from "../motor/ia";
 import { SIMILARIDADE_MINIMA } from "../motor/busca";
 import { STATUS_VISIVEIS } from "../questoes";
 import { banco } from "../supabase";
-import { resumirExecucoes, segundos, somarErros, tokens, type Erro, type Execucao } from "./calculos";
+import { processo, resumirExecucoes, segundos, somarErros, tokens, type Erro, type Execucao } from "./calculos";
 
 // Tudo aqui só lê. Alterar nota depende de uma pessoa, na tela Revisão.
 
@@ -80,16 +80,17 @@ export async function consultarHistorico(usuarioId: string | undefined, limite: 
 
 export async function consultarExecucoes(dias: number, status: Execucao["status"] | undefined, limite: number) {
   const desde = new Date(Date.now() - dias * 86_400_000).toISOString();
-  const lista = ok(await banco().from("execucoes")
-    .select("workflow, status, etapa_erro, mensagem_erro, tokens_entrada, tokens_saida, iniciado_em, finalizado_em")
-    .gte("iniciado_em", desde).order("iniciado_em", { ascending: false }).limit(MAXIMO_EXECUCOES)) as Execucao[];
+  const linhas = ok(await banco().from("execucoes")
+    .select("workflow, status, etapa_erro, mensagem_erro, tokens_entrada, tokens_saida, iniciado_em, finalizado_em, submissoes(origem)")
+    .gte("iniciado_em", desde).order("iniciado_em", { ascending: false }).limit(MAXIMO_EXECUCOES)) as unknown as (Execucao & { submissoes: { origem: string } | null })[];
+  const lista: Execucao[] = linhas.map(({ submissoes, ...e }) => ({ ...e, origem: submissoes?.origem }));
   return {
     periodo_dias: dias, desde,
     // No limite, o resumo cobre só as mais recentes.
     resumo_incompleto: lista.length === MAXIMO_EXECUCOES,
     resumo: resumirExecucoes(lista),
     execucoes: lista.filter((e) => !status || e.status === status).slice(0, limite).map((e) => ({
-      processo: e.workflow, status: e.status, iniciado_em: e.iniciado_em, segundos: segundos(e),
+      processo: processo(e), status: e.status, iniciado_em: e.iniciado_em, segundos: segundos(e),
       tokens: tokens(e), etapa_erro: e.etapa_erro, mensagem_erro: e.mensagem_erro,
     })),
   };

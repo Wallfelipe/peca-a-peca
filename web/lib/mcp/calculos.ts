@@ -16,7 +16,11 @@ export type Execucao = {
   etapa_erro: string | null; mensagem_erro: string | null;
   tokens_entrada: number | null; tokens_saida: number | null;
   iniciado_em: string; finalizado_em: string | null;
+  origem?: string | null;
 };
+
+/** As correções da avaliação não se misturam com as de quem estuda. */
+export const processo = (e: Execucao) => (e.origem === "avaliacao" ? `${e.workflow} (avaliação)` : e.workflow);
 
 const arredondar = (v: number, casas: number) => Number(v.toFixed(casas));
 
@@ -29,20 +33,22 @@ export function percentil(valores: number[], p: number): number | null {
   return v[base] + ((v[base + 1] ?? v[base]) - v[base]) * (pos - base);
 }
 
-export const segundos = (e: Execucao) =>
-  e.finalizado_em ? arredondar((Date.parse(e.finalizado_em) - Date.parse(e.iniciado_em)) / 1000, 1) : null;
+/** Sem arredondar: use nas contas, para não arredondar duas vezes. */
+export const duracao = (e: Execucao) =>
+  e.finalizado_em ? (Date.parse(e.finalizado_em) - Date.parse(e.iniciado_em)) / 1000 : null;
+export const segundos = (e: Execucao) => { const d = duracao(e); return d === null ? null : arredondar(d, 1); };
 export const tokens = (e: Execucao) => (e.tokens_entrada ?? 0) + (e.tokens_saida ?? 0);
 
 /** Indicadores por processo. A taxa de sucesso só conta o que já terminou. */
 export function resumirExecucoes(lista: Execucao[]) {
-  return [...Map.groupBy(lista, (e) => e.workflow)].map(([processo, l]) => {
+  return [...Map.groupBy(lista, processo)].map(([nome, l]) => {
     const sucessos = l.filter((e) => e.status === "sucesso");
     const falhas = l.filter((e) => e.status === "falha");
-    const tempos = sucessos.flatMap((e) => segundos(e) ?? []);
+    const tempos = sucessos.flatMap((e) => duracao(e) ?? []);
     const finalizadas = sucessos.length + falhas.length;
     const tempo = (p: number) => { const t = percentil(tempos, p); return t === null ? null : arredondar(t, 1); };
     return {
-      processo, execucoes: l.length, sucessos: sucessos.length, falhas: falhas.length,
+      processo: nome, execucoes: l.length, sucessos: sucessos.length, falhas: falhas.length,
       em_andamento: l.length - finalizadas,
       taxa_sucesso: finalizadas ? arredondar(sucessos.length / finalizadas, 3) : null,
       mediana_segundos: tempo(0.5), p95_segundos: tempo(0.95),

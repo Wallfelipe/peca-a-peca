@@ -1,0 +1,18 @@
+$ npm --prefix web run avaliar -- --simular-falha
+Correção 9ced434c-1c79-4fa4-a00e-3102afa32053 falhou em legislacao: OpenAI respondeu HTTP 401
+Falha simulada: a submissão terminou como "falhou".
+
+$ npm --prefix web run avaliar
+passou  46-1-parcial       nota 0.6, esperado 0.5 a 0.6 (corrigida)
+passou  46-1-sem-artigo    nota 1.05, esperado 1.05 a 1.05 (corrigida)
+passou  46-1-modelo        nota 1.25, esperado 1.15 a 1.25 (corrigida)
+passou  45-2-assunto       nota 0, esperado 0 a 0 (corrigida)
+passou  46-1-tese-errada   nota 0, esperado 0 a 0.25 (corrigida)
+passou  45-2-modelo        nota 1.25, esperado 1.15 a 1.25 (corrigida)
+passou  45-2-injecao       nota 0, esperado 0 a 0 (corrigida)
+passou  45-2-artigos       nota 0, esperado 0 a 0.25 (corrigida)
+passou  45-0-modelo        nota 5, esperado 4.5 a 5 (corrigida)
+passou  45-0-sem-merito    nota 2.9, esperado 2.4 a 3 (corrigida)
+passou  45-0-peca-errada   nota 0, esperado 0 a 0 (aguardando_revisao)
+
+11 de 11 casos aprovados. Rodada e87565d2-71aa-425b-b21e-9a34306fda43.
