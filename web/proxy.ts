@@ -5,6 +5,8 @@ import { env, opcoesCookie } from "./lib/env";
 /** Renova a sessão e manda quem não entrou para /acesso. O papel e a aprovação são conferidos nas páginas. */
 export async function proxy(request: NextRequest) {
   const { pathname, searchParams } = request.nextUrl;
+  // Clientes MCP não têm sessão. A própria rota confere o token.
+  if (pathname === "/api/mcp") return NextResponse.next();
   // Se o endereço de retorno não estiver liberado no Supabase, o link de
   // confirmação cai na página inicial. Daqui ele segue para o lugar certo.
   if (pathname === "/" && (searchParams.has("code") || searchParams.has("error_code"))) {

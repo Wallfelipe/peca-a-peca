@@ -130,6 +130,7 @@ peca-a-peca/
 ├── avaliacao/casos.json
 └── web/                       # aplicação Next.js
     ├── lib/motor/             # correção, busca, IA e validação
+    ├── lib/mcp/               # servidor MCP, só leitura
     ├── prompts/               # prompts versionados
     └── testes/                # npm test
 ```
@@ -543,19 +544,22 @@ Repetição: até 3 tentativas com intervalo nas chamadas de IA. Se a saída con
 
 **Publicação (Vercel):** pasta raiz `web`, funções em São Paulo (`gru1`, em `web/vercel.json`), a mesma região do banco. As variáveis ficam só no ambiente Production, para que versões de teste não usem o banco real. O build de produção para se faltar alguma variável ou se `SITE_URL` não for `https://` (`web/next.config.ts`). Só questões `validada` aparecem no site publicado, salvo com `MOSTRAR_PENDENTES=1`, que mostra também as `pendente`, com aviso. É só para a fase de teste: desligue e publique de novo antes de abrir para outras pessoas.
 
-### 7.3 Servidor MCP (a fazer)
-Rota `/api/mcp` no próprio site, com autenticação Bearer.
+### 7.3 Servidor MCP
+Rota `/api/mcp` no próprio site, com autenticação Bearer (`MCP_TOKEN`, 32 caracteres ou mais). Código em `web/lib/mcp/`. Sem o token configurado, a rota recusa todo mundo.
 
 | Ferramenta | Entrada | Saída | Acesso |
 |---|---|---|---|
 | `buscar_fundamento` | `consulta`, `tipo` | Até 5 trechos com norma, dispositivo e similaridade | Leitura |
-| `buscar_espelho` | `questao_id` | Espelho e critérios, por ID | Leitura |
+| `buscar_espelho` | `questao_id`, ou `exame` e `ordem` | Espelho e critérios, pela chave exata | Leitura |
 | `buscar_questoes_similares` | `questao_id`, `limite` | Questões com exame e temas | Leitura |
-| `consultar_historico` | `usuario_id`, `limite` | Erros recorrentes confirmados da pessoa | Leitura |
+| `consultar_historico` | `usuario_id` (opcional), `limite` | Erros recorrentes confirmados, da pessoa ou somados | Leitura |
+| `consultar_execucoes` | `dias`, `status`, `limite` | Taxa de sucesso, falhas por etapa, tempo, tokens e execuções recentes | Leitura |
 
 **Nenhuma ferramenta escreve no banco.** Alterar nota depende de uma pessoa, na tela Revisão. Se um agente de pesquisa entrar na correção, ele recebe só `buscar_fundamento` e `consultar_historico`, com o `usuario_id` fixado pelo código.
 
-Para a demonstração, conecte dois clientes ao servidor e consulte uma ferramenta em cada um.
+**O token é do admin.** Quem o tem lê espelhos e o histórico de qualquer pessoa, então ele não vai para quem estuda.
+
+Para a demonstração, conecte dois clientes ao servidor e consulte uma ferramenta em cada um. Com o site rodando, `npm --prefix web run mcp` é um deles e chama as cinco ferramentas.
 
 ### 7.4 Validação e envio para revisão humana
 
@@ -676,8 +680,9 @@ Seguir `docs/DESIGN.md` e as telas do Stitch: Acesso, Início, Provas, Escrever,
 | Página `/admin/revisao` | Fila e detalhe (só admin) |
 | Ação `resolver` | Grava a decisão (só admin) |
 | `GET /api/monitoramento` | Indicadores (só admin) |
+| `POST /api/mcp` | Servidor MCP, com token próprio em vez de sessão |
 
-Toda rota, menos as de acesso, confere a sessão e o papel em `perfis` no servidor. A estudante só lê as próprias submissões, correções e progresso. O `usuario_id` vem sempre da sessão, nunca do corpo do pedido.
+Toda rota, menos as de acesso e a do MCP, confere a sessão e o papel em `perfis` no servidor. A estudante só lê as próprias submissões, correções e progresso. O `usuario_id` vem sempre da sessão, nunca do corpo do pedido.
 
 Exemplo de envio (do navegador):
 
@@ -760,9 +765,10 @@ SUPABASE_SERVICE_ROLE_KEY=
 OPENAI_API_KEY=
 LLM_MODEL=
 SITE_URL=
+MCP_TOKEN=
 ```
 
-`LLM_MODEL` é opcional.
+`LLM_MODEL` é opcional. Sem `MCP_TOKEN`, só o servidor MCP fica desligado.
 
 ---
 
@@ -786,7 +792,7 @@ SITE_URL=
 | **0. Preparação** | Repositório, `.env.example`, projeto Supabase | Conexões testadas |
 | **1. Banco e provas** | Migração, scripts e 3 exames | 15 questões validadas, nenhuma inconsistência |
 | **2. RAG** | `indexar.py` e legislação | 8 de 10 consultas corretas |
-| **3. MCP** | Servidor com 4 ferramentas | Dois clientes conseguem consultar |
+| **3. MCP** | Servidor com 5 ferramentas | Dois clientes conseguem consultar |
 | **4. Correção** | Motor e tratamento de erros | Questão e peça corrigidas; falha simulada registrada |
 | **5. Qualidade** | Revisão, avaliação e casos | Meta de 90% e uma revisão resolvida |
 | **6. Site** | Telas do Stitch integradas | Fluxo ponta a ponta completo |

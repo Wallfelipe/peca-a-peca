@@ -4,7 +4,7 @@ import { lerCitacoes, numeroArtigo, temInciso } from "./citacoes";
 import { gerarEmbeddings, type Consumo } from "./ia";
 
 // Ponto de partida do TRD. Ajuste depois de medir com 10 consultas.
-const SIMILARIDADE_MINIMA = 0.35;
+export const SIMILARIDADE_MINIMA = 0.35;
 const POR_CONSULTA = 5;
 const MAXIMO = 15;
 const MAXIMO_SEMELHANTES = 6;
